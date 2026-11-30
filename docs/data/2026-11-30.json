@@ -1,0 +1,916 @@
+{
+ "desks": [
+  {
+   "id": "business",
+   "name": "Business & markets",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "site": "ft.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.ft.com/companies?format=rss",
+      "https://www.ft.com/markets?format=rss",
+      "https://www.ft.com/global-economy?format=rss"
+     ],
+     "items": [
+      {
+       "title": "US tech stocks rise at end of bruising month",
+       "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+       "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
+       "image": null,
+       "time": "2026-11-30T14:38:18+00:00",
+       "id": "h1",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Anthropic delays next model launch to improve safety and security",
+       "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
+       "summary": "Chief executive Dario Amodei says work will be pushed back ‘at least’ six weeks",
+       "image": null,
+       "time": "2026-11-30T14:09:41+00:00",
+       "id": "h2",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Eni to build world’s largest floating LNG project in race to diversify supplies",
+       "link": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
+       "summary": "Argentina LNG could generate about $10bn a year in export revenues over two decades",
+       "image": null,
+       "time": "2026-11-30T14:06:07+00:00",
+       "id": "h3",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Iran’s currency falls to record low",
+       "link": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1",
+       "summary": "Rial weakens past 3mn to the dollar as US blockade pushes economic pain to historic levels",
+       "image": null,
+       "time": "2026-11-30T13:19:59+00:00",
+       "id": "h4",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Shares in Bovis Homes owner plunge as housebuilder races to raise cash",
+       "link": "https://www.ft.com/content/665f3045-1136-404e-84db-d09370345cce?syn-25a6b1a6=1",
+       "summary": "Embattled company plans to raise funds to reduce debt and fund operations as UK house market stagnates",
+       "image": null,
+       "time": "2026-11-30T12:44:42+00:00",
+       "id": "h5",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "The Fed should kill calendar-based forecasting, not forward guidance",
+       "link": "https://www.ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
+       "summary": "Ending the central bank’s seasonal affective disorder",
+       "image": null,
+       "time": "2026-11-30T12:43:38+00:00",
+       "id": "h6",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "UK commits extra £2.2bn on troubled Ajax programme after damning report",
+       "link": "https://www.ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1",
+       "summary": "Review identifies failures in quality control, safety oversight and military’s willingness to listen to its own personnel",
+       "image": null,
+       "time": "2026-11-30T12:42:39+00:00",
+       "id": "h7",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "All in all, it’s just Trump patching his wall",
+       "link": "https://www.ft.com/content/ca85eef3-1978-456d-9fb9-489e16216fc0?syn-25a6b1a6=1",
+       "summary": "The latest round of US tariffs does not mark a return to all-out trade war",
+       "image": null,
+       "time": "2026-11-30T12:31:04+00:00",
+       "id": "h8",
+       "desk": "business",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "name": "Wall Street Journal",
+     "site": "wsj.com",
+     "lang": "en",
+     "feeds": [
+      "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"
+     ],
+     "items": [
+      {
+       "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
+       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T15:00:19+00:00",
+       "id": "h9",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Sending My Suitcase on Its Own Flight to Rome Was a Pricey Treat",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbHY0WHREOWcxRXV0MUJHYUFDM3VwcmkwTmpEbTIyaXhqSW8wOGo3cGFaRGJocDRUaUQ0SFhrQjBRaXg4dlVUWnlvVUpxRTFnSm13WGxvLTFhRENFTGRKbDRjNm1mZGFQbXItVDBaVDFCT0U5WU52cUptS1hlbVp5VkZmZUVsaUZXbFo2UVNVem9rWXFKS1NGSGU1Wl9ZdmsxZXMydDMxWGE2ZmV1RURB?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T14:56:22+00:00",
+       "id": "h10",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "BOE Warns Scale and Breadth Of AI Financing Poses Threat to Financial Stability",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHotR2FRM0dVS0xOVjFsRDRqMWE2SVdPaTEyRkFEWmlIaG0zZ21HZ2hKS1JPUU1uWDE3SUlmSjE4LThhbEU1dDk4X2dqUDJMTElpakdmVnZZSUlWRlJjdVVYQXM2bUJrdm54S3o1ZnBqSnVNWXp2aXBvLXhuWWJfQ1JoZzhnNjZJSkhRdS0tWHR0a1E4V1pZOEY5VFVGaFBiTkhZQzJIZ2lCTk1XWDRzYzU3cXBnc3Z0?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T14:39:35+00:00",
+       "id": "h11",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Inside the Luxury Senior Community Where Everyone Lives Like Royals",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91TmtrUXNVYTQ0X1BpSy1tVThNam9RbkxlNThiY2M5UVY5QWZ5VmszSUdaUE1MQ0xENjVMLUx2ZGxsc0ZXVWpEb2t5R2pkWlZLTFRxN1NtUDUwTUJ1SVlyYWtHZ05IQks4cmJpUVhB?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T14:31:06+00:00",
+       "id": "h12",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "How Pegasystems’ Founder CEO Built a Culture for the ‘Long Haul’",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeTVhX24tV05Za3JtdDhsN2xxVEhvenhzZ3EzbUh1VjNmMFhrVlg0Sk5kajlKMlNoSzhMWlkxaDdaNWJUdkpLd1FhWEVIWTF1T2tXWWxHQWdPTUpPbHFvZWU0V2czNDRXWTNwNWpJNzA5eFN6aE41X0pKbmpvejZJeV9XcHlJTHljQUl2WHhFVTFUOUp3bUxaTm1HRUtZLWxn?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T13:57:05+00:00",
+       "id": "h13",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Canada’s Economy Grows Stronger-Than-Expected 2.2%",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWZfcm1iMzBVUi14cjBLSXY0SmdBTU9XVUhaSzF5SHBHUmREdFZrVDYxeWtlck1Xd0Ywc0NIcDJNRkVtSWZkWFc2Tmd6cVU3SUl1RUFFVXhzN2N0c1lmelJnVU43VldKVGpLNU4zMkJqS2VFTnJNRDlEQXEwdjYyWkFJRUNkVGdqQUtUdjRwcTZ5aWFySnl2NmszY1ExeW5BRldN?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T13:49:00+00:00",
+       "id": "h14",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "How Southwest, Target and AT&T Finance Chiefs Think About the Human in the Loop",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTc2X01BVWJNeGM1XzZuaXlhMzFGMGVkS1l5Nk9Xa0pBLXI3RXFSc2Fxa0lNQkFEcjYyQTFRdjR5UzE5bFVCRmdNTkJaekxiRmJONzhidHRRT2pFSnBxRmJVdGJTRERZWkp2NE1oTFhndFFadmNJOXpqT3NnNUlRNWR3TzVDelZnNDE3dlNoQnNleXRoSnRMakFhSmRnMG1rN2E3ZTE2YTB5dzMwaTMxV0RuZXNvcjhWcExB?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T13:45:52+00:00",
+       "id": "h15",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "It’s Beginning to Look a Lot Like Branded Holiday Rom-Coms",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkFYQV9ERm5maERtV2E3eWRVNlFuV1RaVEdneHNTcldyZ3ViM0E2V1lZTXdSWHVGcWxFbG1nTW1NVHR1LVIxSHY4VE41Q2hmcV9uS01pUnF4bUVQRUlIMWRfVVUzTUFBY240Wl8yYjJCa3VRUDdRVzczOHRJTHZFS1FSTmxWZ05NUUd5VWF5dHhqMy11UlFZeDFxWUo?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T13:36:00+00:00",
+       "id": "h16",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      }
+     ]
+    },
+    {
+     "name": "Les Echos",
+     "site": "lesechos.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://syndication.lesechos.fr/rss/rss_une.xml"
+     ],
+     "items": []
+    },
+    {
+     "name": "Challenges",
+     "site": "challenges.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://www.challenges.fr/rss.xml"
+     ],
+     "items": [
+      {
+       "title": "Seule une poignée de pilotes maîtrise ces engins à 600 km/h : plongée dans l’usine secrète des drones intercepteurs d’Alta Ares",
+       "link": "https://www.challenges.fr/entreprise/defense/seule-une-poignee-de-pilotes-maitrise-ces-engins-a-600-kmh-plongee-dans-lusine-secrete-des-drones-intercepteurs-dalta-ares_647287",
+       "summary": "Quelque part près de Toulouse, Alta Ares, qui vient de remporter un important contrat de l’OTAN, a installé son usine de drones intercepteurs, qui produit ses X-Lock et Black Bird, et travaille sur des drones d’attaque. Visite exclusive.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-11%2F65612.HR_1.jpg%3FVersionId%3Dv.l9vWu4lQuSRyc4ohVptc8b4xBVKH0m",
+       "time": "2026-11-30T13:36:00+00:00",
+       "id": "h17",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Livres à lire ou à offrir pour Noël 2026 : la sélection de la rédaction de beaux ouvrages entre photographie, art, architecture, gastronomie et voyages",
+       "link": "https://www.challenges.fr/luxe/livres-a-lire-ou-a-offrir-pour-noel-2026-la-selection-de-la-redaction-de-beaux-ouvrages-entre-photographie-art-architecture-gastronomie-et-voyages_647285",
+       "summary": "Photographie, gastronomie, BD, voyages ou luxe… Les choix par la rédaction de beaux ouvrages pour tous les goûts, à lire ou à offrir.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-11%2F65559.HR_1.jpg%3FVersionId%3DIzd_156fMBzA9w1NdOm5i08ALYOwgaUB",
+       "time": "2026-11-30T11:49:00+00:00",
+       "id": "h18",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "ÉDITO. 7 mois à la retraite pour 1 an travaillé : travailler plus ou s’appauvrir, le vrai choix de la présidentielle 2027",
+       "link": "https://www.challenges.fr/economie/edito-7-mois-a-la-retraite-pour-1-an-travaille-travailler-plus-ou-sappauvrir-le-vrai-choix-de-la-presidentielle-2027_647282",
+       "summary": "À l’approche de la présidentielle, la question de l’âge de départ à la retraite ne peut se réduire à un simple rééquilibrage financier. Le partage de notre temps de vie entre activité et retraite détermine directement notre prospérité…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-11%2F65529.HR_0.jpg%3FVersionId%3DAkWFMF5Wx4WTHsGny9sPnGOkqsNXaK0J",
+       "time": "2026-11-30T11:30:00+00:00",
+       "id": "h19",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "« Les frais restent insuffisamment abordés » : ce que les visites mystères de l’AMF révèlent sur la qualité des conseils en épargne dans les banques",
+       "link": "https://www.challenges.fr/argent-et-placements/les-frais-restent-insuffisamment-abordes-ce-que-les-visites-mysteres-de-lamf-revelent-sur-la-qualite-des-conseils-en-epargne-dans-les-banques_647180",
+       "summary": "Meilleurs conseils épargne. À l’occasion de la dernière campagne de visites mystères auprès des grands réseaux bancaires, Florence Corne, directrice adjointe des relations avec les épargnants et de leur protection à l’AMF pointe toujours…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-11%2F65231.HR_0.jpeg%3FVersionId%3DElsv43OtNR62zA2qXJVWXkPcNHd3B15M",
+       "time": "2026-11-30T11:00:00+00:00",
+       "id": "h20",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "URBANBEAST : le parfum pour hommes ambitieux",
+       "link": "https://www.challenges.fr/partenaires/urbanbeast-le-parfum-pour-hommes-ambitieux_647157",
+       "summary": "Bâtir le leader mondial de la parfumerie de niche pour homme : telle est l’ambition de Caroline Tronel, fondatrice d’URBANBEAST, la première maison de parfumerie de niche exclusivement pour homme. Alors que le marché mise sur le non-genré,…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-11%2FURBANBEAST-Logo.jpg%3FVersionId%3DKUrUkQvYOvOq5w_9CrgXCuCRfGGDP_CK",
+       "time": "2026-11-30T10:00:00+00:00",
+       "id": "h21",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "PER : combien verser avant le 31 décembre pour réduire ses impôts ?",
+       "link": "https://www.challenges.fr/partenaires/meilleurtaux-placement/per-combien-verser-avant-le-31-decembre-pour-reduire-ses-impots_647254",
+       "summary": "Décembre a ses rituels, et pour les épargnants imposables, le versement sur un plan d'épargne retraite (PER) en fait partie. Les sommes versées en 2026 se déduisent du revenu imposable de l'année : avec une tranche à 30%, 1 000 € versés…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-11%2Fcalculator-money-pencil-closeup-blurred-background.jpg%3FVersionId%3DjG3A5zegxx9Px_z2vNHX8qIqt5f6Bj7Y",
+       "time": "2026-11-30T10:00:00+00:00",
+       "id": "h22",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Hypercroissance : c’est d’abord une histoire d’humains",
+       "link": "https://www.challenges.fr/partenaires/hypercroissance-cest-dabord-une-histoire-dhumains_647156",
+       "summary": "Pour beaucoup, l’hypercroissance évoque des chiffres qui explosent. Pour Cléo Maheux, c’est tout autre chose : c’est la capacité de croître sans se dénaturer, de développer une entreprise solide sans perdre son âme.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-11%2F1-hypercroissance.jpg%3FVersionId%3DaucAuxNNYj3b1WgnVi53VS2LoD392edj",
+       "time": "2026-11-30T09:00:00+00:00",
+       "id": "h23",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Collection PIA : un club d'investisseurs qui conjugue l'art et la finance",
+       "link": "https://www.challenges.fr/partenaires/vision-dexperts/collection-pia-un-club-dinvestisseurs-qui-conjugue-lart-et-la-finance_647222",
+       "summary": "Créée à l'été 2025 par deux anciennes cadres de la finance, Hélène Deldycke et Stéphanie Buzzo, Collection PIA réunit un cercle de collectionneurs investisseurs autour d'une collection d'art moderne et contemporain. Les membres la…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-11%2F1%20(12).png%3FVersionId%3D9oGnNidErWJERTFnP6XQZZERWDYbI1cY",
+       "time": "2026-11-30T09:00:00+00:00",
+       "id": "h24",
+       "desk": "business",
+       "source": "Challenges"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World & politics",
+   "sources": [
+    {
+     "name": "New York Times",
+     "site": "nytimes.com",
+     "lang": "en",
+     "feeds": [
+      "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+      "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+     ],
+     "items": [
+      {
+       "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
+       "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+       "summary": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.",
+       "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg",
+       "time": "2026-11-30T14:37:58+00:00",
+       "id": "h25",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
+       "link": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+       "summary": "The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.",
+       "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-markets-qbgc/30biz-markets-qbgc-mediumSquareAt3X.jpg",
+       "time": "2026-11-30T14:35:59+00:00",
+       "id": "h26",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+       "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+       "summary": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+       "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg",
+       "time": "2026-11-30T14:29:09+00:00",
+       "id": "h27",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+       "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+       "summary": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
+       "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-gaza-bop-photo1-clbh/29int-gaza-bop-photo1-clbh-mediumSquareAt3X.jpg",
+       "time": "2026-11-30T14:17:37+00:00",
+       "id": "h28",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Our 2026 Cookie Week Recipes Are Here",
+       "link": "https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes",
+       "summary": "Dazzling tiramisù bars, hypnotizing peppermint pinwheels and sweet-tart blood orange shortbreads: It’s time to get baking.",
+       "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30FD-COOKIE-WEEK-PROMO-mbwk/30FD-COOKIE-WEEK-PROMO-mbwk-mediumSquareAt3X.jpg",
+       "time": "2026-11-30T14:15:30+00:00",
+       "id": "h29",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "French Former President Loses Appeal in Graft Case",
+       "link": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
+       "summary": "Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.",
+       "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-france-sarkozy-01-bqmt/30int-france-sarkozy-01-bqmt-mediumSquareAt3X.jpg",
+       "time": "2026-11-30T14:04:31+00:00",
+       "id": "h30",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
+       "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+       "summary": "The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.",
+       "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-assess-cmlq/30int-spain-assess-cmlq-mediumSquareAt3X.jpg",
+       "time": "2026-11-30T13:55:29+00:00",
+       "id": "h31",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.",
+       "link": "https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html",
+       "summary": "A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.",
+       "image": "https://static01.nyt.com/images/2026/11/30/us/30nat-firing-squad-1/30nat-firing-squad-1-mediumSquareAt3X.jpg",
+       "time": "2026-11-30T13:38:40+00:00",
+       "id": "h32",
+       "desk": "world",
+       "source": "New York Times"
+      }
+     ]
+    },
+    {
+     "name": "Le Monde",
+     "site": "lemonde.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://www.lemonde.fr/rss/une.xml",
+      "https://www.lemonde.fr/rss/en_continu.xml"
+     ],
+     "items": [
+      {
+       "title": "OM-Levski Sofia : une enquête ouverte par le parquet bulgare pour tentatives de meurtre",
+       "link": "https://www.lemonde.fr/societe/article/2026/11/30/om-levski-sofia-une-enquete-ouverte-par-le-parquet-bulgare-pour-tentatives-de-meurtre_6816642_3224.html",
+       "summary": "Quelques minutes avant le coup d’envoi, jeudi soir, de cette rencontre de Ligue Europa, des violences ont éclaté entre supporteurs. Au total, onze ressortissants bulgares ont été blessés.",
+       "image": "https://img.lemde.fr/2026/11/30/301/0/3605/1802/644/322/60/0/02b966d_ftp-1-du7aweujid1w-afp-d92u8g3.jpg",
+       "time": "2026-11-30T14:27:28+00:00",
+       "id": "h33",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Rodrigo Duterte, l’ancien président des Philippines, plaide non coupable devant la CPI à l’ouverture de son procès pour crimes contre l’humanité",
+       "link": "https://www.lemonde.fr/international/article/2026/11/30/rodrigo-duterte-l-ancien-president-des-philippines-plaide-non-coupable-devant-la-cpi-a-l-ouverture-de-son-proces-pour-crimes-contre-l-humanite_6816636_3210.html",
+       "summary": "Alors que la Cour pénale internationale entend des dizaines de témoins, les familles des victimes espèrent que ce procès inédit marquera un tournant dans la lutte contre l’impunité aux Philippines.",
+       "image": "https://img.lemde.fr/2026/11/30/191/0/3875/1937/644/322/60/0/e8ad55c_ftp-1-oebtu80tch1o-2026-11-30t113010z-1104090674-rc2ayoay6bb4-rtrmadp-3-warcrimes-philippines-duterte-reax.JPG",
+       "time": "2026-11-30T13:36:42+00:00",
+       "id": "h34",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
+       "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html",
+       "summary": "Dépassé par le maire de Cannes dans les intentions de vote, le candidat Les Républicains se donne jusqu’en février pour faire bouger les choses. Lundi soir, lors de la réunion organisée par Gérard Larcher avec les trois autres candidats de…",
+       "image": "https://img.lemde.fr/2026/11/13/1000/0/6000/3000/644/322/60/0/233cf7b_upload-1-6398gn5w3vhj-cbi1356091.jpg",
+       "time": "2026-11-30T13:30:05+00:00",
+       "id": "h35",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Louis Bielle-Biarrey victime d’une fracture du péroné après son choc lors de France-Afrique du Sud",
+       "link": "https://www.lemonde.fr/sport/article/2026/11/30/louis-bielle-biarrey-victime-d-une-fracture-du-perone-apres-son-choc-lors-de-france-afrique-du-sud_6816634_3242.html",
+       "summary": "L’ailier du XV de France, contraint de céder sa place après trente minutes de jeu lors de la finale du Championnat des nations remportée par les Bleus dimanche, devrait être absent des terrains pendant plusieurs mois suite à cette blessure.",
+       "image": "https://img.lemde.fr/2026/11/29/472/0/2245/1122/644/322/60/0/e11f0a3_ftp-1-e0m53qzvls1f-2026-11-29t190757z-665723073-up1embt1h58wr-rtrmadp-3-rugby-union-nationschamp-fra-zaf.JPG",
+       "time": "2026-11-30T13:09:52+00:00",
+       "id": "h36",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "En images : ce que contient le disque d’or à l’attention des « extraterrestres » arrimé à Voyager 1",
+       "link": "https://www.lemonde.fr/sciences/article/2026/11/30/en-images-ce-que-contient-le-disque-d-or-a-l-attention-des-extraterrestres-arrime-a-voyager-1_6816633_1650684.html",
+       "summary": "Lors de son lancement, en 1977, la sonde a embarqué des sons de la Terre, des salutations en 55 langues, de la musique, mais aussi 116 illustrations et photographies… Les clichés choisis, voulus comme une présentation de la planète Terre,…",
+       "image": "https://img.lemde.fr/2026/11/27/0/0/2389/1194/644/322/60/0/2c58092_upload-1-es258cf1hc41-voyager-record-cover-446eb9.jpg",
+       "time": "2026-11-30T13:00:05+00:00",
+       "id": "h37",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "EN DIRECT, procès en appel de Nicolas Sarkozy dans l’affaire du financement libyen : l’ancien président, condamné à cinq ans d’emprisonnement ferme, souhaite se pourvoir en cassation",
+       "link": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html",
+       "summary": "Nicolas Sarkozy est, comme en première instance, reconnu coupable d’« association de malfaiteurs ». La cour a aussi estimé qu’il a bien conclu « un pacte corruptif » avec les autorités libyennes mais a prononcé sa relaxe, jugeant qu’il est…",
+       "image": "https://img.lemde.fr/2026/11/30/515/0/6181/3090/644/322/60/0/806a6fb_ftp-1-3vhcyr8l50ql-c4bb70581258453dbec3266704b08611-1-d6b44107c5e24674a6e0b0231de318cd.jpg",
+       "time": "2026-11-30T12:53:13+00:00",
+       "id": "h38",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Nicolas Sarkozy est condamné en appel à cinq ans de prison ferme, comme en première instance",
+       "link": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html",
+       "summary": "La cour d’appel de Paris a relevé l’« exceptionnelle gravité des faits », notamment « l’association de malfaiteurs » dont l’ancien président est le « seul bénéficiaire ». La cour ne prononce pas de mandat de dépôt.",
+       "image": "https://img.lemde.fr/2026/11/30/515/0/6181/3090/644/322/60/0/806a6fb_ftp-1-3vhcyr8l50ql-c4bb70581258453dbec3266704b08611-1-d6b44107c5e24674a6e0b0231de318cd.jpg",
+       "time": "2026-11-30T12:53:13+00:00",
+       "id": "h39",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Kim Jong-un, dirigeant nord-coréen, va réaliser sa première « visite d’Etat » en Chine",
+       "link": "https://www.lemonde.fr/international/article/2026/11/30/le-dirigeant-nord-coreen-kim-jong-un-va-realiser-sa-premiere-visite-d-etat-en-chine_6816630_3210.html",
+       "summary": "Son homologue chinois, Xi Jinping, se prépare à le recevoir, lundi. Le niveau cérémoniel sera plus élevé que les cinq fois précédentes, les deux dirigeants prévoyant d’échanger sur les relations bilatérales et « des questions d’intérêt…",
+       "image": "https://img.lemde.fr/2026/11/30/92/0/6526/3263/644/322/60/0/2ee0545_ftp-1-khsr6gvdal9p-afp-d8zn99e.jpg",
+       "time": "2026-11-30T11:56:20+00:00",
+       "id": "h40",
+       "desk": "world",
+       "source": "Le Monde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "defense",
+   "name": "Space & defense",
+   "sources": [
+    {
+     "name": "Payload",
+     "site": "payloadspace.com",
+     "lang": "en",
+     "feeds": [
+      "https://payloadspace.com/feed/"
+     ],
+     "items": [
+      {
+       "title": "Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance",
+       "link": "https://payloadspace.com/exclusive-orbitinsure-and-sector88-are-building-a-black-box-for-space-insurance/",
+       "summary": "ORBITInsure and sovereign AI platform Sector88 are building a black box for space insurance—an independent record of when a satellite or ground station goes down and when it comes back. The post Exclusive: ORBITInsure and Sector88 Are…",
+       "image": "https://payloadspace.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-1.13.35-PM-200x200.png",
+       "time": "2026-11-30T13:59:00+00:00",
+       "id": "h41",
+       "desk": "defense",
+       "source": "Payload"
+      },
+      {
+       "title": "Kepler Raises $430M Series D as Sovereign Demand Grows",
+       "link": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
+       "summary": "Kepler closed a $430M Series D to help the Toronto company scale its space infrastructure—bringing its total raised to $650M+. The post Kepler Raises $430M Series D as Sovereign Demand Grows appeared first on Payload .",
+       "image": "https://payloadspace.com/wp-content/uploads/2026/11/260623_T1-Floating_Post_Launch_Image_1920px-200x200.jpg",
+       "time": "2026-11-30T12:22:24+00:00",
+       "id": "h42",
+       "desk": "defense",
+       "source": "Payload"
+      }
+     ]
+    },
+    {
+     "name": "Tectonic",
+     "site": "tectonicdefense.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.tectonicdefense.com/feed/"
+     ],
+     "items": [
+      {
+       "title": "Poland Signs $300M Deal with Palantir for MSS",
+       "link": "https://www.tectonicdefense.com/poland-signs-300m-deal-with-palantir-for-mss/",
+       "summary": "In case anyone was worried about Palantir’s bottom line, well, fret not. There’s a whole bunch more cash money coming in from Eastern Europe now. On Friday, Poland announced that it’s signed a deal worth about $300M over five years with…",
+       "image": "https://www.tectonicdefense.com/wp-content/uploads/2026/11/035_Para-Prezydencka_Defilada_Swieto-Wojska-Polskiego_15-08-2026_MB_26276.jpg.jpeg",
+       "time": "2026-11-30T14:41:44+00:00",
+       "id": "h43",
+       "desk": "defense",
+       "source": "Tectonic"
+      },
+      {
+       "title": "Icarus Raises $25M to Build the “Modern-Day U-2 Spy Plane”",
+       "link": "https://www.tectonicdefense.com/icarus-raises-25m-to-build-the-modern-day-u-2-spy-plane/",
+       "summary": "Like the Greek myth of the same name, Icarus is planning on flying pretty close to the sun, minus the wax-melting and falling part. The El Segundo-based startup (because where else) is building what founder and CEO Henry Kwan calls the…",
+       "image": "https://www.tectonicdefense.com/wp-content/uploads/2026/11/icarus1.jpeg",
+       "time": "2026-11-30T14:29:35+00:00",
+       "id": "h44",
+       "desk": "defense",
+       "source": "Tectonic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "sources": [
+    {
+     "name": "L'Équipe",
+     "site": "lequipe.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://dwh.lequipe.fr/api/edito/rss?path=/"
+     ],
+     "items": [
+      {
+       "title": "À quelle heure et sur quelle chaîne suivre le tirage des 32es de finale de la Coupe de France ?",
+       "link": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-suivre-le-tirage-de-la-coupe-de-france-de-football/1747485#at_medium=RSS_feeds",
+       "summary": "Le tirage des 32es de finale de la Coupe de France aura lieu ce lundi soir (19 heures). Les 64 équipes, de la Ligue 1 à la R3 connaîtront leur prochain adversaire. Retrouvez ici toutes les informations concernant la diffusion du tirage.",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/seulement-deux-clubs-de-regional-sont-encore-en-lices-pour-les-32es-de-finale-de-la-110e-edition-de-la-coupe-de-france-p-lahalle-l-equipe/1500000002664138/159:179,1834:1296-828-552-75/d659a.jpg",
+       "time": "2026-11-30T14:45:00+00:00",
+       "id": "h45",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Succès d'audience pour le lancement de la saison de biathlon sur la chaîne L'Équipe",
+       "link": "https://www.lequipe.fr/Medias/Actualites/Succes-d-audience-pour-le-lancement-de-la-saison-de-biathlon-sur-la-chaine-l-equipe/1747500#at_medium=RSS_feeds",
+       "summary": "Marquée notamment par la victoire d'Éric Perrot sur le sprint dimanche, l'étape d'ouverture de la saison de la Coupe du monde de biathlon, à Kontiolahti en Finlande, a rassemblé 863 000 téléspectateurs en moyenne pour les six courses sur…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/eric-perrot-a-remporte-le-premier-sprint-de-la-saison-a-kontiolahti-en-finlande-s-boue-l-equipe/1500000002664200/0:0,2000:1333-828-552-75/05625.jpg",
+       "time": "2026-11-30T14:32:36+00:00",
+       "id": "h46",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "« Retrouver cette équipe le plus vite possible » : les 3 enseignements de France - Afrique du Sud",
+       "link": "https://www.lequipe.fr/Rugby/Video/Championnat-des-nations-retrouver-cette-equipe-le-plus-vite-possible-les-3-enseignements-de-france-afrique-du-sud/20246665#at_medium=RSS_feeds",
+       "summary": "",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-11-30T14:17:00+00:00",
+       "id": "h47",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Thibault Tricole ne participera pas au Championnat du monde de fléchettes 2027",
+       "link": "https://www.lequipe.fr/Flechettes/Actualites/Thibault-tricole-ne-participera-pas-au-championnat-du-monde-de-flechettes-2027/1747493#at_medium=RSS_feeds",
+       "summary": "Engagé dans un tournoi de qualification de la dernière chance pour le Championnat du monde 2027, Thibault Tricole a été battu ce lundi dès son entrée en lice par le Néerlandais Marvin Van Velzen (5-7). Le Français s'était qualifié pour les…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/thibault-tricole-ici-en-2023-a-reau-l-equipe/1500000002664168/0:0,1999:1332-828-552-75/e8066.jpg",
+       "time": "2026-11-30T14:13:01+00:00",
+       "id": "h48",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Dylan Nahi (Kielce) risque gros après son coup de coude contre un joueur de Plock",
+       "link": "https://www.lequipe.fr/Handball/Actualites/Dylan-nahi-kielce-risque-gros-apres-son-coup-de-coude-contre-un-joueur-de-plock/1747491#at_medium=RSS_feeds",
+       "summary": "L'ailier gauche des Bleus et de Kielce a écopé d'un carton rouge avec rapport pour un coup de coude sur le Russe Sergei Kosorotov (Plock) qui s'apprêtait à tirer au but, dimanche lors du sommet du Championnat de Pologne.",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/dylan-nahi-a-commis-une-faute-violente-sur-la-derniere-action-du-match-contre-plock-dimanche-j-b-autissier-l-equipe/1500000002664164/0:0,2000:1333-828-552-75/998af.jpg",
+       "time": "2026-11-30T14:10:17+00:00",
+       "id": "h49",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Un triplé pour Ngoura, Koné et Fofana en patrons",
+       "link": "https://www.lequipe.fr/Football/Article/L-equipe-type-des-francais-du-week-end-ngoura-voit-triple-kone-et-fofana-maitres-au-milieu/1747412#at_medium=RSS_feeds",
+       "summary": "",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-11-30T14:07:00+00:00",
+       "id": "h50",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Plus fort que Ronaldo et d'autres légendes : Donyell Malen est le joueur le plus prolifique après 30 matches de Serie A sur les 40 dernières années",
+       "link": "https://www.lequipe.fr/Football/Actualites/Plus-fort-que-ronaldo-et-d-autres-legendes-donyell-malen-est-le-joueur-le-plus-prolifique-apres-30-matches-de-serie-a-sur-les-40-dernieres-annees/1747490#at_medium=RSS_feeds",
+       "summary": "Encore une fois buteur face à Monza (4-0) dimanche, l'attaquant de l'AS Rome Donyell Malen est le joueur le plus prolifique après ses 30 premiers matches de Serie A sur les quarante dernières années. Il fait mieux que Ronaldo et d'autres…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/donyell-malen-affole-les-compteurs-depuis-son-arrivee-a-l-as-rome-en-janvier-2026-s-mantey-l-equipe/1500000002664158/0:0,2000:1333-828-552-75/cebe6.jpg",
+       "time": "2026-11-30T14:00:27+00:00",
+       "id": "h51",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Randal Kolo Muani présente ses excuses après son expulsion avec la Juventus en Serie A",
+       "link": "https://www.lequipe.fr/Football/Actualites/Randal-kolo-muani-presente-ses-excuses-apres-son-expulsion-avec-la-juventus-en-serie-a/1747488#at_medium=RSS_feeds",
+       "summary": "Expulsé dès la 5e minute face à Côme dimanche, Randal Kolo Muani a reconnu son erreur et présenté ses excuses aux supporters ainsi qu'à ses coéquipiers, après un geste qui a lourdement pénalisé la Juventus.",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-11-30T13:55:33+00:00",
+       "id": "h52",
+       "desk": "sport",
+       "source": "L'Équipe"
+      }
+     ]
+    },
+    {
+     "name": "The Athletic",
+     "site": "nytimes.com/athletic",
+     "lang": "en",
+     "feeds": [
+      "https://www.nytimes.com/athletic/rss/news/"
+     ],
+     "items": [
+      {
+       "title": "Browns' Deshaun Watson out for remainder of season with knee injury: Source",
+       "link": "https://www.nytimes.com/athletic/7824911/2026/11/30/browns-deshaun-watson-injury-torn-acl/",
+       "summary": "The 31-year-old Watson was 6-4 as a starter this season, leading game-winning drives in each of Cleveland's six victories.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/11/30092111/AP26334175007874-scaled.jpg",
+       "time": "2026-11-30T14:58:59+00:00",
+       "id": "h53",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Premier League news live updates: Latest reaction to weekend matches after controversial Arsenal-Man City draw",
+       "link": "https://www.nytimes.com/athletic/live-blogs/premier-league-news-reaction-live-updates/ytCQctSTNYl6/",
+       "summary": "Follow live reaction as we assess the storylines from the weekend action.",
+       "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/ytCQctSTNYl6_gTuurMO0rXAw_1440x959.png",
+       "time": "2026-11-30T14:52:21+00:00",
+       "id": "h54",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "NFL coaches aren't infallible, and they've left us scratching our heads plenty this season",
+       "link": "https://www.nytimes.com/athletic/7824074/2026/11/30/nfl-week-12-head-coach-mistakes/",
+       "summary": "Coaches are fallible, and sometimes, even you can make a better call.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/09/14203257/GettyImages-2295096183-scaled.jpg",
+       "time": "2026-11-30T14:51:11+00:00",
+       "id": "h55",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "College football coaching carousel live updates: Latest moves with Lincoln Riley staying at USC for sixth season",
+       "link": "https://www.nytimes.com/athletic/live-blogs/college-football-coaches-fired-live-updates-news-hiring-candidates/HPg2QIdg9ujl/",
+       "summary": "Follow our live coverage of the latest college football news leading into championship weekend.",
+       "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/HPg2QIdg9ujl_yEzNEvAxnOEZ_1440x960.jpg",
+       "time": "2026-11-30T14:51:04+00:00",
+       "id": "h56",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Heisman Trophy odds: Jeremiah Smith huge favorite to win award after OSU rolls Michigan",
+       "link": "https://www.nytimes.com/athletic/7823514/2026/11/30/heisman-trophy-college-odds-jeremiah-smith-dampier/",
+       "summary": "Jeremiah Smith is viewed as a near-lock to win the Heisman Trophy. Can any other contenders flip things in the final week?",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29214758/GettyImages-2307283548-scaled.jpg",
+       "time": "2026-11-30T14:47:46+00:00",
+       "id": "h57",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "NFL live updates: Latest news, injury updates including Deshaun Watson, and Week 12 results reaction",
+       "link": "https://www.nytimes.com/athletic/live-blogs/nfl-live-updates-news-week-12-results/E8r7eBYIwK3O/",
+       "summary": "Follow live as our reporters detail the fallout from the NFL’s Thanksgiving weekend slate.",
+       "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/E8r7eBYIwK3O_UzPBPNqw7rq4_1440x960.jpg",
+       "time": "2026-11-30T14:45:05+00:00",
+       "id": "h58",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "NBA season live updates: Latest news, game schedule and more as calendar turns to December",
+       "link": "https://www.nytimes.com/athletic/live-blogs/nba-news-scores-cup-schedule-standings-live-updates-2026/FmdGmEMn0m9F/",
+       "summary": "Follow along for all the latest as the 2026-27 NBA season approaches the beginning of December.",
+       "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/FmdGmEMn0m9F_rJiDCUv4RiDe_1440x960.jpg",
+       "time": "2026-11-30T14:41:19+00:00",
+       "id": "h59",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Minnesota Wild lose to Blackhawks: Live updates from Michael Russo and Joe Smith",
+       "link": "https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog/",
+       "summary": "Michael Russo and Joe Smith bring you the ultimate fan spot for news, discussion and access to the Wild.",
+       "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/y2Xyq3gsFEog_NNsidFfuDEvr_1440x960.jpg",
+       "time": "2026-11-30T14:20:32+00:00",
+       "id": "h60",
+       "desk": "sport",
+       "source": "The Athletic"
+      }
+     ]
+    },
+    {
+     "name": "Sports Illustrated",
+     "site": "si.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.si.com/.rss/full/"
+     ],
+     "items": [
+      {
+       "title": "10 Players Purdue Football Needs to Retain For the 2027 Season",
+       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd3BIMFk4cVk4d2dVVV93N0hZWlltNUFaQVE3YUllNkt6LV92ekZaYjRxWHpZMFgxQllMTzNrT25oNkVGcjJDWUtNdUpZYklJUTk5cGUtZklDd1U2eVIxdjA4TlJjSnJUV0lZUnFoeVdxY25fU0JsM3U3QnhaVFhyeGVRclVjaEFmVW03bmpjQTctaUxOSXBvVTJlaVg4enlqRTNqNFM3X1lyVDc2MmE2M0FHUXVhQXhCWnBsV1JfOEoyQUxENW9iTHlYTFJrZG5xNG9n?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T14:51:35+00:00",
+       "id": "h61",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "4 of College Football’s 5 Most Expensive Rosters Expected to Miss CFP",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXpxWVRYZDNHV1A5Q1YwcVhSd25DNGNKemZrRUM3VlhXSkRGd19WYlFCWEpPRDl3WXRhcTlPVkczdjdDUDBCemlRQlhOZlFoRFhONTRtUEtWUWFhd2M3d29WM3YtV284M05DRUFyNl80WGYyWEdMYlR2bmdTMVY2TkFTSU04Q3dyN1hNNU1McTBJczRkSEgtOHF1UU1JYTIzVUhyZTQ3Ymx4eExqNUE?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T14:38:16+00:00",
+       "id": "h62",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "3 Studs & 2 Duds From Vikings' Decisive Week 12 Home Victory Over Falcons",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTWdUNV9LZDNHNDFwTmY0UUw1ZDhHQ19hZUFtdE5GbmxfWk50T20zdEtkY3l3VUhWY0w1MUs4S3BuM0hCVWRhalJXdmV1dHBvT3lRaDFJLTZlZ2E4VUJvNlAzaEM0b0p6cjJ5bzc0SFI5LTc3MWNRTnRYMUNhSVZMWUpBN25vb09fYThXS0hTSEc3dDIwRElheDhSRXRsSlV1NGdpZjRmWXplX1FydFRlbVM1Wnk?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T14:22:32+00:00",
+       "id": "h63",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Hanich Panic Meter: Seahawks Need to Move on From Brian Fleury",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGxPc3ZOcmpubGs5Sklqdkh0TFJPQ1RnbWZYam5scmFKd0pJQ0hQazc2bjhLNXRJZVBGaG9zdG45NksxUnVJQ2tkVTA3NmlmMHBBaEZyNjMwbmFlSXBnbktUNXJRQm95aG5fcUo3VFMyUmlIa0tOUXktUnp3aXg2SG9LWUQtU2ltenBlOHROME1IRWRNQUtCemlDUExuU3c?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T14:00:02+00:00",
+       "id": "h64",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "3 Overreactions to Raiders Primetime Upset Against Browns",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMlY0bUJOZUYtY01LbEx3Z1FBaklEaHVXeG0yZk4tcWpUM1ZTU0MyUTN5bS1YUlZwLWxTVVQ0LV9SRWU0RzVrd09HZTNyU1g4Y0h6S3pfSG1rYWI5RGRWMzZWQzlMZEVWd1BudWJKNjBsdEt5NFM1Y2lITTlHNUV3M3BpZkJYVUZGZGF2cFdPSWxva0NoQ25B?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T14:00:01+00:00",
+       "id": "h65",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Re-Signing with Braves Was Easy Decision for Starting Pitcher Tyler Mahle",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSDE3OWp3d2VQc3Q5OUFxZzlVY1RmaTdWSExVb1cwWXZycXhrMFI2dVJ5bTdod2xLUWdobWZoN3JnRVRQd2JWRGRRMGIzc3ZYLVdPNUVJREpUZEdld0Yyc3F6ZmNIN1I1YWlGNW5PYk91QU9PMThfRGpOeGdUMDRTQ1JDN05GRFBGcmhucjFjSWZlSHJCRnlGQ0hfZmJyU3d0QnhHeEFOVE1WRFM5?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T14:00:01+00:00",
+       "id": "h66",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Cowboys' Updated NFL Playoff, Wild-Card Chances For Week 13: Season On Life Support",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc3hVMVppa0hHbHUtNzNYbVdRZWF5R3VDMTRTSS1iRWIxX2gzamw3QkYxMkxLOUFrNHFlZGxtLWZncl9yLU13SGd5SXdvSnpFY3NKWWRXbnEtdW1rbFFFWkhSWkk1Z1FGVkJ2ZjVmblF0UVlzTmdUUkJzOVRBMjVJcWRmbDhuYVhwQnhuQWc1aFpkR3JtR1hoRm9oR1loSENXRHB3empZYzMzdnVqMUhPLVM3OHJpX0k?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T13:51:13+00:00",
+       "id": "h67",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Browns Injury Makes Bengals Even Bigger Opening Betting Favorites in AFC North Battle",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTmczVlgtSEVES1UwN0hoYkVZSzFZRjlaanpnNjVNU3ZRWWhoRnVWeFI5a2N2MTNTVXZ0dlNDYVlZb1BRNDV0Wm0tQlpRUWRMN2RjYU9uY3V6bHpWWU1LdWRVZGdUVF9VcWJGTkc5cVRFZ2NVUFJDbVllU1F2LTUzcmcyYmp4dmgyMWJEU0lNX05JeUhXY21vcUppY1o1b2xzZ3lyS19vbzZHc25kUzZCTFViRTExdGhsNzZFZE90eE9HY21sZjJPVUFxNzFWTGs?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-11-30T13:03:33+00:00",
+       "id": "h68",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      }
+     ]
+    },
+    {
+     "name": "The Hockey News",
+     "site": "thehockeynews.com",
+     "lang": "en",
+     "feeds": [
+      "https://thehockeynews.com/.rss/full/"
+     ],
+     "items": [
+      {
+       "title": "Canadiens' Slide Continues With Long-Term Concerns Mounting: The Hockey News Morning Skate",
+       "link": "https://thehockeynews.com/news/latest-news/canadiens-slide-continues-with-long-term-concerns-mounting-the-hockey-news-morning-skate",
+       "summary": "In this edition of The Hockey News Morning Skate, Eric Cruikshank and Ryan Kennedy break down the Montreal Canadiens' four-game losing streak, the Toronto Maple Leafs' frustrating overtime loss to the Pittsburgh Penguins, and more.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/ea5cfe76-aa87-451b-91ad-fcb9860ca1d1.jpeg",
+       "time": "2026-11-30T14:20:47+00:00",
+       "id": "h69",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Canucks Prospect Caleb Malhotra Continues To Shutout Outside Noise And Improve His Game",
+       "link": "https://thehockeynews.com/news/latest-news/canucks-prospect-caleb-malhotra-continues-to-shutout-outside-noise-and-improve-his-game",
+       "summary": "Caleb Malhotra doesn’t always act like a top prospect – or the son of the coach from the team that drafted him early. But that’s a great thing about the promising pivot who’s trying to rebound from an unexpected end to last season.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/30cbdbf6-972f-4f9f-83bf-c19383d269f5.png",
+       "time": "2026-11-29T22:21:23+00:00",
+       "id": "h70",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Utah Mammoth's Goaltending Problems Will Put Their Playoff Hopes At Risk",
+       "link": "https://thehockeynews.com/news/latest-news/utah-mammoths-goaltending-problems-will-put-their-playoff-hopes-at-risk",
+       "summary": "The Utah Mammoth have had a roller-coaster season thus far this year, but one consistent problem is their lack of consistently above-average goaltending. Should the Mammoth stand pat with Karel Vejmelka and Sebastian Cossa? Or is it time…",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/0ecbddec-c5db-4d86-93f5-d01f1faf99df.jpeg",
+       "time": "2026-11-29T21:57:30+00:00",
+       "id": "h71",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Five NHL Teams With The Best Center Depth",
+       "link": "https://thehockeynews.com/news/latest-news/five-nhl-teams-with-the-best-center-depth",
+       "summary": "Dylan Larkin's arrival gives the Montreal Canadiens exceptional depth down the middle of the ice, but who are the five teams with the best center depth in the NHL?",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/37141b42-c264-4eb4-a913-2ed15de9fe61.jpeg",
+       "time": "2026-11-29T19:14:12+00:00",
+       "id": "h72",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Which NHL Teams Are Due For Positive Or Negative Regression In The Months Ahead?",
+       "link": "https://thehockeynews.com/news/latest-news/which-nhl-teams-are-due-for-positive-or-negative-regression-in-the-months-ahead",
+       "summary": "Due to PDO, which teams are expected to show positive or negative regression in the coming months?",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/41867ee1-92e1-417e-b7a6-f4a4ce25a331.jpeg",
+       "time": "2026-11-29T17:55:24+00:00",
+       "id": "h73",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Columbus Blue Jackets Coach Rick Bowness To Step Away From Team Again Due To Health Reasons",
+       "link": "https://thehockeynews.com/news/latest-news/columbus-blue-jackets-coach-rick-bowness-to-step-away-from-team-again-due-to-health-reasons",
+       "summary": "After missing three games earlier this month, the Columbus Blue Jackets have announced that coach Rick Bowness will be away from the team again due to a setback in his undisclosed ailment.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/156b6d9c-f5d5-4b57-96a5-609650cc1508.jpeg",
+       "time": "2026-11-29T16:41:22+00:00",
+       "id": "h74",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Is An NHL Trade The Best Course Of Action For Matvei Michkov And The Philadelphia Flyers?",
+       "link": "https://thehockeynews.com/news/latest-news/is-an-nhl-trade-the-best-course-of-action-for-matvei-michkov-and-the-philadelphia-flyers",
+       "summary": "Philadelphia Flyers star winger Matvei Michkov was a healthy scratch Friday, and controversy around the decision has enveloped the Flyers organization. What should Philadelphia GM Daniel Briere and coach Rick Tocchet do with their young…",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/c8bf469a-1f51-4394-a319-bafd32e5a0a0.jpeg",
+       "time": "2026-11-29T15:43:11+00:00",
+       "id": "h75",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Matvei Michkov Reportedly Has Second Altercation With Flyers Teammate; Situation Considered 'Volatile'",
+       "link": "https://thehockeynews.com/news/latest-news/matvei-michkov-reportedly-has-second-altercation-with-flyers-teammate-situation-considered-volatile",
+       "summary": "Matvei Michkov has been in the spotlight for all the wrong reasons lately, and Elliotte Friedman's latest report reveals that Michkov had another altercation with a Philadelphia Flyers teammate, this time with fellow youngster Porter…",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/ba49d6a4-5eaa-40d8-8e72-d321358692f6.jpeg",
+       "time": "2026-11-29T14:42:56+00:00",
+       "id": "h76",
+       "desk": "sport",
+       "source": "The Hockey News"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ai": {
+  "briefing": [],
+  "upcoming": []
+ }
+}
