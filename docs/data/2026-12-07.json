@@ -1,0 +1,967 @@
+{
+ "desks": [
+  {
+   "id": "business",
+   "name": "Business & markets",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "site": "ft.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.ft.com/companies?format=rss",
+      "https://www.ft.com/markets?format=rss",
+      "https://www.ft.com/global-economy?format=rss"
+     ],
+     "items": [
+      {
+       "title": "How can Burnham fund the BBC?",
+       "link": "https://www.ft.com/content/fbbdc0e9-7609-4e25-975d-a17107afea48?syn-25a6b1a6=1",
+       "summary": "Britain’s public service broadcaster says it is being forced to cut services as the rise of streaming eats into its income",
+       "image": null,
+       "time": "2026-12-07T14:34:06+00:00",
+       "id": "h1",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Nvidia shares fall 7% after delay to quarterly report",
+       "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+       "summary": "Chipmaker’s decline puts pressure on tech stocks in early trading",
+       "image": null,
+       "time": "2026-12-07T14:32:01+00:00",
+       "id": "h2",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Risks ahead in 2027",
+       "link": "https://www.ft.com/content/ec56949f-7365-47e0-bb84-e0f80b5d26d4?syn-25a6b1a6=1",
+       "summary": "From the labour market to shifting political winds, we are in a strange and dynamic environment",
+       "image": null,
+       "time": "2026-12-07T14:00:08+00:00",
+       "id": "h3",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Tesla and SpaceX end talks over blockbuster merger",
+       "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1",
+       "summary": "Elon Musk’s companies failed to agree on terms including valuation",
+       "image": null,
+       "time": "2026-12-07T13:36:15+00:00",
+       "id": "h4",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Crypto companies accelerate plans to tackle AI security threat",
+       "link": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
+       "summary": "Coinbase, Binance and OKX step up move to post-quantum cryptography after NSA warning",
+       "image": null,
+       "time": "2026-12-07T13:21:48+00:00",
+       "id": "h5",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
+       "link": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+       "summary": "Companies are racing to assess just how vulnerable they are to advances in hacking capabilities",
+       "image": null,
+       "time": "2026-12-07T13:00:08+00:00",
+       "id": "h6",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Man City executives probed by football regulator after damning ruling",
+       "link": "https://www.ft.com/content/55f85c32-d171-453d-b2e5-9f99db8095c2?syn-25a6b1a6=1",
+       "summary": "Watchdog finds ‘grounds for concern’ about suitability of some individuals identified in decision published on Sunday",
+       "image": null,
+       "time": "2026-12-07T12:58:02+00:00",
+       "id": "h7",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Ballooning AI debt could crowd out weak government borrowers, BIS warns",
+       "link": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af?syn-25a6b1a6=1",
+       "summary": "Basel-based body found small ‘shortlived’ rise in Treasury yields but says bond issuance will be higher in future",
+       "image": null,
+       "time": "2026-12-07T12:51:54+00:00",
+       "id": "h8",
+       "desk": "business",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "name": "Wall Street Journal",
+     "site": "wsj.com",
+     "lang": "en",
+     "feeds": [
+      "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"
+     ],
+     "items": [
+      {
+       "title": "Print Edition | Wall Street Journal",
+       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11ZndjSWFucF9VeTkxeFh6YTBlZE9qeUF4S1pyNS1vWmdUaU11cDJWNXh2d25YOEI0Z0ZwamNlcy1mV0ZtaXhSbmMySFBVVVpIajZPakNENWt4ODBLbklLZ3ln?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:49:54+00:00",
+       "id": "h9",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Fort Hood Shooter Executed by Military Firing Squad",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ3ByNjhzUWJsbG9WRXJLY1NtdDJ0d0NpMVZmYTBxNmJPQmMyNDV0Y3JFTkNzaXIwRlFUNUpaZkFHRkFwSkRJRHk3Q1Vyekk4cWY1RHRTMGFnV1NZVnB5UV9rWndxaEVFUlRVQ0ljVWlWbFNfbm1UckJ5SWFNTFhWd21tWlpGWWs5UG1saWExcjloUQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:46:40+00:00",
+       "id": "h10",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "New York Times Signs $330 Million Deal to Buy Letterboxd",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbndWdFZSNFBIMGRfOWVrU0RKZnhoSS1xYUdYU2pLN2wxR0lmUFJwSnJuc1NIUGZ2TFJHZGY5WHhhTWNlN2x4eVRoSENxUXU4aFFwQnJDdzJGb05mdzMtaXJnWkZyajJZU3Nvc2dBN0ZPUW0tSDBqQVVUUlNXY19saVMwTGpsYWt0ZVY5Wk10Ti1kZzBvdmtNaEdHcHZIYmtN?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:42:00+00:00",
+       "id": "h11",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "The Fake Scholarship Offers Clouding the Wild World of College Football Recruiting",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd0R6WHRxTWZLYmV2TXEtMWlpQ21BckhqWXo4T29UdlFjNFpwSUFsMU5Sck5OdUZUZjBOeVBXWEFueGtJajEyRnR1SHBFcDNSZFJCMDRCRmFnNFVwRzY5VmwyZHNBeU5CMGNaZlNCZmtwaWJidHZ3NnlZbHdsaHVFSlB5aGRNandJSUFIaDQzR18xYWlpUGpURkVYdG0?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:41:53+00:00",
+       "id": "h12",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Rubio Navigates Nvidia Scandal as Both China Hawk and Trump Loyalist",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0JHSG44b0tBOGxCWldJelBhc0s0TFV4VHZxOTBHekZ2bHBzWHNGbFZEaHFNU054LW1LY3cya1hSNTdHYklGby01SE5kQTVKTFJzYnhGcDN1eWFzTXhucjJnaTY1Y1ZrdUtNdE1RWi1LOExzcUxoQzZvNUFaNzBORWxhYmlqQ0JDaW14NGpiQ0w4V080WWx3cWo0eGVpc016em1ZUEw5MXZic1N0SE4zYUNBZw?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:19:07+00:00",
+       "id": "h13",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "CoreWeave Seeks Nearly $3 Billion in Stock-and-Warrant Offering",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHU5dFlSVDNGZUtHMm9HRU92dFFSMUlWR3NXNzBINzl2Y0pudWZueW5PSkZZUEd1ZUpnM2JHZXZ2QUVDY1o5TmU5T2NlQnJITG4xN3p4djVLMy16VFo4U1VKT2g0MFpRVTBaZG1reVp4S3dNQ3BvelBfajZMTHpLYzBaY0ZRUGl1Sm4tT05uQ3dqaTVKeUNaZmpsemsxSTFZanc?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:02:00+00:00",
+       "id": "h14",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Tracking Your Child Lets You Keep Tabs on Your Ex Too. Should You?",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLW1ud1VfX0ZEMWtDV1l5YXJOVEtEc2c0T00wWnNza3M4QWI0a0ZOWXBQalp0WThmRXBkMHpZcENhTjNvRFVqODAyTXllMXpPLWVZR2tJcXRlX1A5U1lsYkRYeXBVQjR1Z05aSkdrWUwyS2RIRWdjUGJyVnVfUjhKbW5KdGNHT3RwSHVLMlpR?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:01:05+00:00",
+       "id": "h15",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Biogen’s Litifilimab Hits Goals in Phase 3 Cutaneous Lupus Erythematosus Study",
+       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVnBTcEZiSU0zdGQ0VFZweWRGV2FhTHVsRDRQQmxyZm5mWjRuaVlpRTBidDMzZHFaV1lWaU1xWThJa0w1Q3p2WGVvYlhxVmNDVUtBU0ZkbWRKSlVnTlg4cW0td0x3SEJ5V1F5VlFUM1BVaDBPZkw2MXVMRmQ2UUhoQkVBVlBNeWJPalpkbG9GWGxDSy1BQ3RpaDNfYmM3MUZFR2JCeTJhaWtiVmkycE50cFNUNHY4bXJWYUhicg?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T13:47:13+00:00",
+       "id": "h16",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      }
+     ]
+    },
+    {
+     "name": "Les Echos",
+     "site": "lesechos.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://syndication.lesechos.fr/rss/rss_une.xml"
+     ],
+     "items": [
+      {
+       "title": "Malgré la course aux métaux critiques, les entreprises minières « sous pression immédiate »",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYlNCaVlhZEx6LWlnUF9va0xJRFhCMi12NERteGtuQUhpTThuYndhLUZmdjdTdWg5YmdSS0lac3ZHU3VHcndSZk1zNnNldk81cEk3Q3ZnY3NVb1E5SFhERkMzazlKcUI1b0syMFY2T0ZaU1FIMS1WSnFBeGhsYVUzT1YzczZ1Ykg0MHNURTZ2akNpSTRvLXliSkx6NHQ3TVRjQmpzSUMwMk1nclI1YkZzUTlPLW1sWGlzZ01pWFVMVWxLWlNoaGVrblI5MUJfY2xaSm1NYzZHcEZqMWV4VWowd2ZaU0xkdXVY?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:43:35+00:00",
+       "id": "h17",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Fusions-acquisitions : comment l'Europe veut faire émerger des champions mondiaux sans sacrifier la concurrence",
+       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOekJHZUhPcTdsalJFU2g4LV9UeGxMaVpBQTNNa0xsOXBSS1E3QWlHalJxdXBId2o1Y3AzSjlRZVktYXZPbnhpejFFOFZvN2cyTnhLNjdreUUxd00yOGNsd1RhR3hjRUttV05ud1pjWkVjOWt0Q0JDTGhFQ2loYmtMcjNzejBRSGhpV3FQaUN1OTdoWl9JMmxTZDNySkM1TWlyTGFzdURzQ1JERVJDOVJ1eEZlZzAzN1ZDSEpHRFJ3bXhIdy1FTTZSdndHTHlBbkFWWnhFb09DVzlMWjBGTk9pdFNQVW5kWGNwX2twQm02bEgyV21sSTgyNjllMG1iTkVxY1VPVHp3UQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:40:53+00:00",
+       "id": "h18",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Cryptomonnaies : « L'ambition de Société Générale-Forge est d'être l'émetteur européen de référence des stablecoins », revendique Jean-Marc Stenger, le directeur général",
+       "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOOVhwa2JUSXVXQTNhVmhWMnBxMjkwX2E2dVItY0diWW84QWxndVFkeEFKT0VTU2JCTzRJNER6UmZFSG4wSEJXNVZ1NWFMY1NCU2l0OHpra2k1ZzlNNW9UMi1qb2lQUndBRl9SY0E0R1NLVlAxTl9qMng0cUI2a29PM1dvUVRFNXdWeEp1M1lYNktIcnBReGRzN3JaT3lfWHhIMmJiVkcyZk1EVm9EQnFIdmFydVNFMTROTUFESUktN0dST2FXMnRWLVBLRkNOUUxzNWVSS0I0eWlLSlhfT0FDQTRYcDhJNlNZcTF2V2tWMDRmNmVnM1BGQ2xNMzljeXFRVXV5UXhINGphQ1k3SmNwTm5BYi11LUpacm5ERHMyLVpRbGdzcnB5RFZEVjNQWUdvdmJqdXZmemZsVGxoTU0yZ1NmVlFLWVUzX1pVbkduOHJJYzJ0?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:35:34+00:00",
+       "id": "h19",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Osanna Orlowski, stratège de la seconde de main de luxe",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWg4QU5saWQyWmszQnNPeC1lNVpSc0FiemJJNXlsVV9nWU1pWkFLdUhFSURUX2tkM19ZYl9MSmFfaEN1aVJ1ZnZSZmR4SFpXeG1GZXlhM0JXMDZYX3AwNjhPSDAyc1lqZmJXSXh0R3hvYU1wTks5bzBweHNtRXdMYnoxUlYyLWZiVXlHRUFKeDFTazhOcW43MnlBUFhnYm5CRXJsbVpxZDNxV2tFVU11WkF1SmNVQQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:35:11+00:00",
+       "id": "h20",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Pour Biofournil, la tartine n'a pas dit son dernier mot au petit déjeuner",
+       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT2NaejZCNWdfamsxRTdBb1FOXzZ4cVBNQXI2NVBEOGlHT3E4U2pjdGJtTDduZzhxNF9La1FaWHlvUVRsTHNodGlmcEUyRHVTeWtCOWNHRGJBVXZuUlRXYVpiWnVYRHNTR2ZuUXcwZWZuaVk4Um9EenM5RjhfTzJIQndqcW1yYlJlZWNmY1ppVWNIbnItdV9BNzdiaG5VOWNfWUptNXluYi1pZ3BpcUxKQWJaVHdmQk9Tc0pQTVpmREc1TUJySERWRFRFTEE?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:29:53+00:00",
+       "id": "h21",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "« Only Murders in the Building » saison 6 : London calling",
+       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRkNlR2p0WUM1bmF5Y0o3VUp2cUx1dUZtSnBqVjlEUUFobXJ6OGEwSWVlOXpPNzlSeFJEa1dVd0dxMzJEdUtPdjNfRE1vMFhmWkZWeVFJMU5SWFQySmV4UVJrVTBTWWRCZkU0amNoaGJTdld1OGNFLVMxdUdVdm1vYmpwZHFmd3l5NmVydnVOVEJ5Z2lMZWZoRlVUd21CNmV6N20zai15TmNIUQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:25:09+00:00",
+       "id": "h22",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Le retour de la Turquie dans le programme des F-35 suspendu à l'abandon des S-400 russes",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZXFuekZqUm9rQzlJb2FYQVB2Sk9OWWFnVkZGNjhvcjRNVndsc3llbHh6TGxreUNzM2t5NnpEMXBwS1Rqa013WDlXOTVfZGJtQVhrQXlrX0MyQjFNN1EwakVjY2pFWk0xVXpnYmJaOVh6bEpmb2lfVE5Sb3JURGdQalAxUmVfVVVHdmlLZ1Q5ZW5wRjBBWk04RV9LcWJGb1lpYXhHWVpJY2dKWHVHblBGdFFsTlZRcTVTa2xFS3dOcUhUbjFpX2prMXZTVktSZ1RuaVdLUHpaQmxqeXZiU1BF?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T14:10:58+00:00",
+       "id": "h23",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Daniel Küpper",
+       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvRmcxUzdOOUZjQU9zNm9FT01xZ1A4azU1TmxaV3o5TF80UUhfVURFZWtqRGlvUllBam5GTEl6dkRWa2FqcERRLU94S3FmblN1aUJRdXJHQQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T13:58:03+00:00",
+       "id": "h24",
+       "desk": "business",
+       "source": "Les Echos"
+      }
+     ]
+    },
+    {
+     "name": "Challenges",
+     "site": "challenges.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://www.challenges.fr/rss.xml"
+     ],
+     "items": [
+      {
+       "title": "EDITO. Le loup d’Intermarché a gagné la bataille de la mondialisation. David Lisnard peut-il gagner celle de la présidentielle ?",
+       "link": "https://www.challenges.fr/politique/edito-le-loup-dintermarche-a-gagne-la-bataille-de-la-mondialisation-david-lisnard-peut-il-gagner-celle-de-la-presidentielle_647430",
+       "summary": "Du loup d’Intermarché à David Lisnard, notre éditorialiste Nicolas Domenach analyse les débats politiques français face aux défis de la mondialisation et du libéralisme.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66025.HR_0.jpg%3FVersionId%3DXfDq.fK1dU.0LUtI2kXCbaPRIZyvbO_f",
+       "time": "2026-12-07T13:00:00+00:00",
+       "id": "h25",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "« Nous transformons les déchets dangereux en ressources chimiques essentielles » : la « sécurité écologique », le pari de Veolia pour grandir en Asie",
+       "link": "https://www.challenges.fr/entreprise/nous-transformons-les-dechets-dangereux-en-ressources-chimiques-essentielles-la-securite-ecologique-le-pari-de-veolia-pour-grandir-en-asie_647429",
+       "summary": "REPORTAGE – Pour conquérir de nouveaux marchés dans la région asiatique, le géant français de l’eau et des déchets Veolia surfe sur les besoins en ressources critiques des industries à forte croissance, microélectronique, data centers ou…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66010.HR_1.jpeg%3FVersionId%3Dm7brNPlne63QKm3mOEnCknBF.sw0kDFb",
+       "time": "2026-12-07T12:10:00+00:00",
+       "id": "h26",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "« Je ne me souviens pas d’une période où j’avais aussi peu de visibilité » : le marché boursier est devenu impossible à évaluer",
+       "link": "https://www.challenges.fr/argent-et-placements/je-ne-me-souviens-pas-dune-periode-ou-javais-aussi-peu-de-visibilite-le-marche-boursier-est-devenu-impossible-a-evaluer_647428",
+       "summary": "Entre bénéfices record et chutes brutales, le marché boursier américain est plus instable que jamais et les entreprises et leurs performances particulièrement dures à évaluer. Une situation inédite doublée d’une visibilité très faible et…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66022.HR_0.jpg%3FVersionId%3D1ThVZlqZ4fp3d0QrvXD3edlNObQ510iW",
+       "time": "2026-12-07T12:10:00+00:00",
+       "id": "h27",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "« Des annonces qui changent finalement les choses » : lycéens et étudiants dans l’attente des nouvelles mesures du gouvernement",
+       "link": "https://www.challenges.fr/education/des-annonces-qui-changent-finalement-les-choses-lyceens-et-etudiants-dans-lattente-des-nouvelles-mesures-du-gouvernement_647426",
+       "summary": "Confronté à une équation budgétaire complexe, le gouvernement présente lundi des « annonces importantes » pour tenter de répondre à la colère des lycéens et étudiants, mobilisés depuis deux mois.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66018.HR_0.jpg%3FVersionId%3DlvsWmIl9t833EGtpngHmVjZD1RFjyZtI",
+       "time": "2026-12-07T09:52:00+00:00",
+       "id": "h28",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Comment les solutions mobiles transforment la gestion financière des TPE et PME",
+       "link": "https://www.challenges.fr/partenaires/vision-dexperts/comment-les-solutions-mobiles-transforment-la-gestion-financiere-des-tpe-et-pme_647400",
+       "summary": "Encaisser, facturer, suivre sa trésorerie : pour les dirigeants de petites entreprises, le terminal de paiement ne se limite plus à sa fonction première d'encaissement. Il devient un véritable centre de gestion financière.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F1.png%3FVersionId%3DUksmPKflIABKGp7unnB4SRjAVntIdEl4",
+       "time": "2026-12-07T09:00:00+00:00",
+       "id": "h29",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Les Voix de l’immobilier 2026 : comment les dirigeants les plus influents du secteur s’adaptent à un marché toujours en crise",
+       "link": "https://www.challenges.fr/immobilier/les-voix-de-limmobilier-2026-comment-les-dirigeants-les-plus-influents-du-secteur-sadaptent-a-un-marche-toujours-en-crise_647344",
+       "summary": "Face à des financements en recul, les opérateurs misent sur la transformation de l’existant et des projets mixtes. Seul le commerce résiste.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F65837.HR_0.jpeg%3FVersionId%3DDVmhzm0BfPofiFYeCQvhu5HSGekdxoUA",
+       "time": "2026-12-07T08:00:00+00:00",
+       "id": "h30",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "De 50 000 à 500 000 voitures en quatre ans : pourquoi le constructeur chinois Xpeng mise tout sur le marché européen",
+       "link": "https://www.challenges.fr/automobile/de-50-000-a-500-000-voitures-en-quatre-ans-pourquoi-le-constructeur-chinois-xpeng-mise-tout-sur-le-marche-europeen_647411",
+       "summary": "Au Salon de Guangzhou, dans son fief, le concurrent chinois de Tesla a annoncé le lancement de deux nouveaux modèles en Europe d’ici à 2027. Ce n’est qu’un début pour une marque qui se veut spécialiste de l’IA mais dont la croissance…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F65954.HR_2.jpg%3FVersionId%3DfU59jfnsDR1B6Cqu2kGig4ylCKCLPWdB",
+       "time": "2026-12-07T07:30:00+00:00",
+       "id": "h31",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "« L’entrepreneuriat pour faire bouger les lignes » : pourquoi la France aurait tort de négliger les ambitions entrepreneuriales de 500 000 habitants des quartiers populaires",
+       "link": "https://www.challenges.fr/economie/lentrepreneuriat-pour-faire-bouger-les-lignes-pourquoi-la-france-aurait-tort-de-negliger-les-ambitions-entrepreneuriales-de-500-000-habitants-des-quartiers-populaires_647425",
+       "summary": "Quelque 500 000 habitants des quartiers prioritaires envisagent de créer ou de reprendre une entreprise. Un potentiel économique encore largement sous-exploité, sur lequel l’État a décidé de miser 456 millions d’euros.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66009.HR_1.jpg%3FVersionId%3DkjZjMCrlBbMJv1IWans1lxuIhDln_YwZ",
+       "time": "2026-12-07T07:00:00+00:00",
+       "id": "h32",
+       "desk": "business",
+       "source": "Challenges"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World & politics",
+   "sources": [
+    {
+     "name": "New York Times",
+     "site": "nytimes.com",
+     "lang": "en",
+     "feeds": [
+      "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+      "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+     ],
+     "items": [
+      {
+       "title": "Golden Globes 2027 Nominations: Full List of Nominees",
+       "link": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html",
+       "summary": "The movies and TV series competing for the 84th Golden Globes. The ceremony will air on Jan. 10.",
+       "image": null,
+       "time": "2026-12-07T14:47:41+00:00",
+       "id": "h33",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+       "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+       "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
+       "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-vietnam-trump-01-kbtq/07int-vietnam-trump-01-kbtq-mediumSquareAt3X.jpg",
+       "time": "2026-12-07T14:41:32+00:00",
+       "id": "h34",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "The Hottest Destination Wedding of 2027: Stonehenge",
+       "link": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
+       "summary": "The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year.",
+       "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07uk-stonehenge-weddings-01-ltmk/07uk-stonehenge-weddings-01-ltmk-mediumSquareAt3X.jpg",
+       "time": "2026-12-07T14:40:06+00:00",
+       "id": "h35",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+       "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+       "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+       "image": "https://static01.nyt.com/images/2026/12/07/multimedia/biz-tesla-spacex-fmhc/biz-tesla-spacex-fmhc-mediumSquareAt3X.jpg",
+       "time": "2026-12-07T14:39:08+00:00",
+       "id": "h36",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+       "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+       "summary": "Gadi Eisenkot’s new government must survive a critical vote in Parliament within the next week while facing potential unrest from within his own coalition.",
+       "image": "https://static01.nyt.com/images/2026/12/07/multimedia/Israel-Eisenkot-ljkf/Israel-Eisenkot-ljkf-mediumSquareAt3X.jpg",
+       "time": "2026-12-07T14:27:55+00:00",
+       "id": "h37",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+       "link": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+       "summary": "The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.",
+       "image": "https://static01.nyt.com/images/2026/12/03/multimedia/LETTERBOXD-nyt-kpgv/LETTERBOXD-nyt-kpgv-mediumSquareAt3X.jpg",
+       "time": "2026-12-07T14:26:44+00:00",
+       "id": "h38",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "‘The Odyssey’ Leads Golden Globe Nominations",
+       "link": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
+       "summary": "Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” received seven nominations each.",
+       "image": null,
+       "time": "2026-12-07T14:19:34+00:00",
+       "id": "h39",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
+       "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+       "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
+       "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
+       "time": "2026-12-07T14:01:59+00:00",
+       "id": "h40",
+       "desk": "world",
+       "source": "New York Times"
+      }
+     ]
+    },
+    {
+     "name": "Le Monde",
+     "site": "lemonde.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://www.lemonde.fr/rss/une.xml",
+      "https://www.lemonde.fr/rss/en_continu.xml"
+     ],
+     "items": [
+      {
+       "title": "Etats-Unis : vif émoi après le tabassage à mort d’un immigré chinois à New York ; trois adolescents arrêtés",
+       "link": "https://www.lemonde.fr/international/article/2026/12/07/etats-unis-vif-emoi-apres-le-tabassage-a-mort-d-un-immigre-chinois-a-new-york-trois-adolescents-arretes_6819124_3210.html",
+       "summary": "Deux garçons, de 17 et 12 ans, ont été inculpés de « tentative de meurtre », et une fille de 15 ans est poursuivie pour « agression en bande ». Le procureur de Brooklyn va demander la requalification en « meurtre » des accusations contre…",
+       "image": "https://img.lemde.fr/2026/12/05/549/0/6588/3294/644/322/60/0/44738a0_ftp-1-rwebb9vmgajt-2307850749.jpg",
+       "time": "2026-12-07T14:39:39+00:00",
+       "id": "h41",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Au Qatar, l’Iran affiche son assurance malgré les menaces d’une nouvelle guerre",
+       "link": "https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html",
+       "summary": "Au Forum de Doha, le chef de la diplomatie iranien a assuré que son pays était prêt à faire face à une nouvelle offensive américaine, tout en plaidant pour une solution négociée. Sa visite témoigne de la place incontournable que Téhéran…",
+       "image": "https://img.lemde.fr/2026/12/05/241/0/2891/1445/644/322/60/0/28ef84b_ftp-1-g5e6d536ykta-2026-12-05t071221z-1667245016-rc2i1paugrxn-rtrmadp-3-qatar-forum-opening.JPG",
+       "time": "2026-12-07T14:27:12+00:00",
+       "id": "h42",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Affaire Grégory : l’ex-journaliste Marie-France Lefèvre-Bezzina, condamnée pour diffamation, devra verser des dommages et intérêts à Christine Villemin",
+       "link": "https://www.lemonde.fr/societe/article/2026/12/07/affaire-gregory-l-ex-journaliste-marie-france-lefevre-bezzina-condamnee-pour-diffamation-devra-verser-des-dommages-et-interets-a-christine-villemin_6819121_3224.html",
+       "summary": "L’ancienne chroniqueuse du meurtre de Grégory Villemin, petit garçon retrouvé noyé et ligoté dans la Vologne en 1984, avait accusé Christine Villemin d’avoir assassiné son fils.",
+       "image": "https://img.lemde.fr/2026/12/07/354/0/4300/2150/644/322/60/0/52a77b0_upload-1-1vh52lxnf4l2-maxnewsworldthree588539.jpg",
+       "time": "2026-12-07T14:25:29+00:00",
+       "id": "h43",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Yémen : les houthistes accusent l’Arabie saoudite de nouvelles frappes, au lendemain d’une attaque du mouvement pro-iranien sur Riyad",
+       "link": "https://www.lemonde.fr/international/article/2026/12/07/yemen-les-houthistes-accuse-l-arabie-saoudite-de-nouvelles-frappes-au-lendemain-d-une-attaque-du-mouvement-pro-iranien-sur-riyad_6819120_3210.html",
+       "summary": "Les échanges de frappes entre les houthistes et la coalition militaire menée par le royaume saoudien sont quasiment quotidiens depuis octobre, après la reprise des hostilités cet été.",
+       "image": "https://img.lemde.fr/2026/12/07/364/0/4368/2184/644/322/60/0/1e2280c_ftp-1-g1bnahpki1xv-afp-d9pv363.jpg",
+       "time": "2026-12-07T14:09:43+00:00",
+       "id": "h44",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Jean-Paul Jean, magistrat honoraire : « La condamnation en appel de Nicolas Sarkozy fera date dans l’histoire »",
+       "link": "https://www.lemonde.fr/idees/article/2026/12/07/jean-paul-jean-magistrat-honoraire-la-condamnation-en-appel-de-nicolas-sarkozy-fera-date-dans-l-histoire_6819117_3232.html",
+       "summary": "La condamnation à cinq ans de prison de l’ancien président de la République par la cour d’appel de Paris n’a pas de précédent dans l’histoire récente de la France, juge le magistrat honoraire, qui déplore néanmoins la faiblesse des moyens…",
+       "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/20323ff_upload-1-hdyaafygvbv8-frame-987.jpg",
+       "time": "2026-12-07T13:30:06+00:00",
+       "id": "h45",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo",
+       "link": "https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html",
+       "summary": "« Vous êtes un voleur. Vous avez volé Michel Rocard », a déclaré, lundi 7 décembre, Michel Bosio, l’auteur de la gifle.",
+       "image": "https://img.lemde.fr/2026/12/07/155/0/5158/2579/644/322/60/0/8be4c2b_ftp-1-0ny7z3enlpg3-afp-d9q728j.jpg",
+       "time": "2026-12-07T13:24:53+00:00",
+       "id": "h46",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "EN DIRECT, discours de Sébastien Lecornu : suivez les annonces du premier ministre pour la jeunesse",
+       "link": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-discours-de-sebastien-lecornu-suivez-les-annonces-du-premier-ministre-sur-la-jeunesse_6819113_823448.html",
+       "summary": "Après plusieurs semaines de mobilisations dans les lycées, le chef du gouvernement doit dévoiler la réponse du gouvernement aux revendications des lycéens.",
+       "image": "https://img.lemde.fr/2026/11/19/208/0/7905/3952/644/322/60/0/d73973d_ftp-1-lrqcqqtvz7ju-2026-11-19t163944z-1148327356-rc24roaluk4z-rtrmadp-3-france-cybercrime.JPG",
+       "time": "2026-12-07T12:50:55+00:00",
+       "id": "h47",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Dans le Gard, des militants s’introduisent dans une usine de pesticides pour dénoncer le projet européen Omnibus X et la loi d’urgence agricole",
+       "link": "https://www.lemonde.fr/societe/article/2026/12/07/dans-le-gard-des-militants-s-introduisent-dans-une-usine-de-pesticides-pour-denoncer-le-projet-europeen-omnibus-x-et-la-loi-d-urgence-agricole_6819112_3224.html",
+       "summary": "Une centaine de militants, parmi lesquels des agriculteurs et des malades du sud-est de la France, ont bloqué l’accès du site avec des tracteurs, lundi, avant de s’y introduire pour épandre du « purin d’orties sur les ordinateurs ».",
+       "image": "https://img.lemde.fr/2026/12/07/462/0/7958/3979/644/322/60/0/d7ecb0e_upload-1-qeoqui1m2a8t-afp-20261003-d26l24e-v1-highres-franceagricultureenvironmentpesticidesdemo.jpg",
+       "time": "2026-12-07T12:35:20+00:00",
+       "id": "h48",
+       "desk": "world",
+       "source": "Le Monde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "defense",
+   "name": "Space & defense",
+   "sources": [
+    {
+     "name": "Payload",
+     "site": "payloadspace.com",
+     "lang": "en",
+     "feeds": [
+      "https://payloadspace.com/feed/"
+     ],
+     "items": [
+      {
+       "title": "US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test",
+       "link": "https://payloadspace.com/us-admiral-cites-brazenness-of-chinese-space-weapon-test/",
+       "summary": "US military officials have publicly confirmed that China recently tested a new kind of space weapon, designed to intercept a ground-launched missile from orbit. The post US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test appeared…",
+       "image": "https://payloadspace.com/wp-content/uploads/2026/12/HYtte2qaYAAV90v-200x200.jpeg",
+       "time": "2026-12-07T13:00:08+00:00",
+       "id": "h49",
+       "desk": "defense",
+       "source": "Payload"
+      }
+     ]
+    },
+    {
+     "name": "Tectonic",
+     "site": "tectonicdefense.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.tectonicdefense.com/feed/"
+     ],
+     "items": [
+      {
+       "title": "Exclusive: Signal Intelligence Startup Sky Spy Raises $6.7M",
+       "link": "https://www.tectonicdefense.com/exclusive-signal-intelligence-startup-sky-spy-raises-6-7m/",
+       "summary": "Over the past nearly five years, drones have saturated the skies above Ukraine. Estonian-American signal intelligence startup Sky Spy has quickly made a name for itself detecting them, and it just raised $6.7M in a seed round to take…",
+       "image": "https://www.tectonicdefense.com/wp-content/uploads/2026/12/Sky-Spy-3-scaled.jpg",
+       "time": "2026-12-07T06:00:00+00:00",
+       "id": "h50",
+       "desk": "defense",
+       "source": "Tectonic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "sources": [
+    {
+     "name": "L'Équipe",
+     "site": "lequipe.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://dwh.lequipe.fr/api/edito/rss?path=/"
+     ],
+     "items": [
+      {
+       "title": "L'Angleterre accueillera le Final Four de la Ligue des nations en cas de qualification, la France et l'Espagne en plan B",
+       "link": "https://www.lequipe.fr/Football/Actualites/L-angleterre-accueillera-le-final-four-de-la-ligue-des-nations-en-cas-de-qualification-la-france-et-l-espagne-en-plan-b/1749097#at_medium=RSS_feeds",
+       "summary": "L'UEFA a annoncé ce lundi que l'Angleterre accueillera le Final Four de la Ligue des nations si elle parvient à éliminer la Norvège en quarts de finale. En cas d'élimination des Three Lions, c'est le vainqueur de la confrontation entre…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/l-everton-stadium-pourrait-accueillir-des-rencontres-du-final-four-de-ligue-des-nations-simon-stacpoole-offside/1500000002670488/0:0,2000:1333-828-552-75/e1c87.jpg",
+       "time": "2026-12-07T14:41:23+00:00",
+       "id": "h51",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Marcel Hirscher annonce son retour à la compétition et sera au départ du géant de Val-d'Isère samedi : « Il est temps »",
+       "link": "https://www.lequipe.fr/Ski/Actualites/Marcel-hirscher-annonce-son-retour-a-la-competition-et-sera-au-depart-du-geant-de-val-d-isere-samedi-il-est-temps/1749096#at_medium=RSS_feeds",
+       "summary": "Freiné par des blessures depuis son inattendu retour sur le circuit en 2024, sous les couleurs des Pays-Bas, Marcel Hirscher (37 ans) va reprendre la compétition ce week-end à Val-d'Isère. L'octuple vainqueur du général de la Coupe du…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/marcel-hirscher-etait-sorti-de-sa-retraite-en-2024-apres-cinq-ans-sans-porter-de-dossard-s-boue-l-equipe/1500000002670482/0:0,2000:1333-828-552-75/69b66.jpg",
+       "time": "2026-12-07T14:39:26+00:00",
+       "id": "h52",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Finales ATP Next Gen : Moïse Kouame connaît ses adversaires en phase de groupes",
+       "link": "https://www.lequipe.fr/Tennis/Actualites/Finales-atp-next-gen-moise-kouame-connait-ses-adversaires-en-phase-de-groupes/1749091#at_medium=RSS_feeds",
+       "summary": "Mieux classés des participants aux Finales ATP Next Gen, l'Espagnol Martin Landaluce et le Français Moïse Kouame sont logiquement en tête des groupes Rouge et Bleu du Masters Next Gen qui débute mercredi à Reggio de Calabre (Italie).",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/moise-kouame-va-decouvrir-les-finales-atp-next-gen-p-lahalle-l-equipe/1500000002670462/0:0,2000:1333-828-552-75/12ce7.jpg",
+       "time": "2026-12-07T14:09:26+00:00",
+       "id": "h53",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Disney+ a aussi rehaussé son offre et présenté un plan pour élargir le public de la Ligue 1",
+       "link": "https://www.lequipe.fr/Medias/Actualites/Disney-a-aussi-rehausse-son-offre-et-presente-un-plan-pour-elargir-le-public-de-la-ligue-1/1749089#at_medium=RSS_feeds",
+       "summary": "La palteforme américaine Disney+ a soumis une offre rehaussée ce lundi midi à la Ligue de football professionnel (LFP) pour les droits de la Ligue 1 et présenté plusieurs projets pour mettre en avant le Championnat sur les écrans mais…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/a-martin-l-equipe/1500000002670459/0:0,1999:1333-828-552-75/068e3.jpg",
+       "time": "2026-12-07T14:01:16+00:00",
+       "id": "h54",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Digne, récit d'un déclassement",
+       "link": "https://www.lequipe.fr/Football/Article/Perte-de-rythme-confiance-en-berne-defiance-de-certains-decideurs-comment-lucas-digne-est-passe-a-cote-de-ses-premiers-mois-au-psg/1748931#at_medium=RSS_feeds",
+       "summary": "",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-12-07T13:57:00+00:00",
+       "id": "h55",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Blessé à une cuisse avec l'AC Milan, Adrien Rabiot ne devrait pas rejouer avant début janvier",
+       "link": "https://www.lequipe.fr/Football/Actualites/Blesse-a-une-cuisse-avec-l-ac-milan-adrien-rabiot-sera-absent-au-moins-dix-jours/1749086#at_medium=RSS_feeds",
+       "summary": "Sorti en cours de match dimanche soir, lors de la victoire de l'AC Milan face à Parme (1-0) en Serie A, Adrien Rabiot souffre d'une lésion du biceps fémoral de la cuisse gauche et devrait revenir sur les terrains le premier week-end de…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/adrien-rabiot-n-a-pas-termine-le-match-contre-parme-touche-a-la-cuisse-gauche-p-bona-foto-ipp/1500000002670434/0:0,2000:1333-828-552-75/44b3d.jpg",
+       "time": "2026-12-07T13:34:40+00:00",
+       "id": "h56",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Paul Seixas sur sa participation au Tour : « La décision devrait être tranchée assez tôt, ça nous évitera d'en parler pendant six mois »",
+       "link": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Paul-seixas-sur-sa-participation-au-tour-la-decision-devrait-etre-tranchee-assez-tot-ca-nous-evitera-d-en-parler-pendant-six-mois/1749084#at_medium=RSS_feeds",
+       "summary": "Paul Seixas (Decathlon-CMA CGM) a indiqué, ce lundi, à Lille qu'il ne savait pas encore s'il disputerait le Giro en mai ou le Tour de France en juillet, mais qu'une décision serait prise assez rapidement.",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/paul-seixas-sur-le-tour-de-lombardie-en-octobre-dernier-bettini-luca-pool-l-equipe/1500000002670431/0:0,2000:1333-828-552-75/49029.jpg",
+       "time": "2026-12-07T13:33:24+00:00",
+       "id": "h57",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Mike Krach quitte Aston Martin",
+       "link": "https://www.lequipe.fr/Formule-1/Actualites/Mike-krach-quitte-aston-martin/1749083#at_medium=RSS_feeds",
+       "summary": "L'ingénieur luxembourgeois Mike Krach quitte à son tour l'écurie britannique. Il devrait être remplacé par le Britannique Jonathan Wheatley.",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/l-ecurie-de-fernando-alonso-se-reorganise-encore-s-mantey-l-equipe/1500000002670429/0:0,1998:1332-828-552-75/57320.jpg",
+       "time": "2026-12-07T13:29:57+00:00",
+       "id": "h58",
+       "desk": "sport",
+       "source": "L'Équipe"
+      }
+     ]
+    },
+    {
+     "name": "The Athletic",
+     "site": "nytimes.com/athletic",
+     "lang": "en",
+     "feeds": [
+      "https://www.nytimes.com/athletic/rss/news/"
+     ],
+     "items": [
+      {
+       "title": "Fury-Joshua: Thousands of tickets still available for Friday's heavyweight fight",
+       "link": "https://www.nytimes.com/athletic/7844984/2026/12/07/fury-joshua-tickets-cardiff/",
+       "summary": "Cardiff's Principality Stadium has a capacity of 77,000 for the fight, with 3,000-4,000 tickets estimated to still be available.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07094304/fury-joshua-scaled.jpg",
+       "time": "2026-12-07T14:47:29+00:00",
+       "id": "h59",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Ethiopian Athletics 'great hope' Frehiwot Gesese found dead at 20, police investigating",
+       "link": "https://www.nytimes.com/athletic/7844751/2026/12/07/frehiwot-gesese-ethiopia-athletics-death-police-investigation/",
+       "summary": "The female steeplechase athlete's death was confirmed in a statement on Sunday afternoon and local reports named her husband as a suspect.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07085830/GettyImages-2277497647-scaled-e1796651929811.jpg",
+       "time": "2026-12-07T14:46:43+00:00",
+       "id": "h60",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Manchester City latest news and reaction to Premier League results: Live updates",
+       "link": "https://www.nytimes.com/athletic/live-blogs/premier-league-news-live-updates-manchester-city-reaction/bbcus3qUCu4Y/",
+       "summary": "Follow reaction to Manchester City case developments and more news across the league.",
+       "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/bbcus3qUCu4Y_k4CigB6VUgtq_1440x960.jpg",
+       "time": "2026-12-07T14:46:32+00:00",
+       "id": "h61",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "NFL live updates: The latest news, injury updates and reaction to all the results from Week 13",
+       "link": "https://www.nytimes.com/athletic/live-blogs/nfl-live-updates-news-week-13-results/fkvFL0zyWmpE/",
+       "summary": "Follow our live NFL coverage, as we bring you all the news and fallout from Sunday’s games.",
+       "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/fkvFL0zyWmpE_AURBcU44aIYX_1440x960.jpg",
+       "time": "2026-12-07T14:45:01+00:00",
+       "id": "h62",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "NBA season live updates: Lakers get road win vs. OKC; Wizards stun Knicks on an action-packed Sunday",
+       "link": "https://www.nytimes.com/athletic/live-blogs/nba-season-cup-scores-schedule-highlights-2026/ntKS18OXZeRB/",
+       "summary": "Follow along for all the latest as the 2026-27 NBA season resumes and the NBA Cup reaches its conclusion.",
+       "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/ntKS18OXZeRB_BpBVkr8Jvu3S_1440x960.jpg",
+       "time": "2026-12-07T14:38:06+00:00",
+       "id": "h63",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Graham Scott Q&A: Ask ex-referee about any of the weekend's officiating decisions",
+       "link": "https://www.nytimes.com/athletic/7844967/2026/12/07/graham-scott-referee-var-questions/",
+       "summary": "Send your questions to The Athletic's refereeing expert about the big weekend talking points and anything else that's on your mind",
+       "image": null,
+       "time": "2026-12-07T14:36:39+00:00",
+       "id": "h64",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Enzo Maresca says he did not talk to Manchester City about charges before taking job",
+       "link": "https://www.nytimes.com/athletic/7844420/2026/12/07/man-city-charges-enzo-maresca/",
+       "summary": "Maresca, who re-joined the club in June, also says he continues to trust those in charge.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07092118/GettyImages-2308156325-scaled-e1796653297496.jpg",
+       "time": "2026-12-07T14:33:11+00:00",
+       "id": "h65",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Soccer Scorigami: How scoreline history was made in Spain on Sunday",
+       "link": "https://www.nytimes.com/athletic/7844733/2026/12/07/atletico-madrid-5-real-betis-6-analysis/",
+       "summary": "Real Betis' 6-5 away win against Atletico Madrid was the first such scoreline in Europe's major leagues for more than 50 years",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/07083655/GettyImages-2308064200-scaled.jpg",
+       "time": "2026-12-07T14:30:00+00:00",
+       "id": "h66",
+       "desk": "sport",
+       "source": "The Athletic"
+      }
+     ]
+    },
+    {
+     "name": "Sports Illustrated",
+     "site": "si.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.si.com/.rss/full/"
+     ],
+     "items": [
+      {
+       "title": "Contracts, Transfers, Takeover: What Next for Liverpool After Jeff Bezos Investment Made Official?",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0thV2RwckR6Y0pPRFpxRXBQakViMzgwaG50OVNsZV9iT1IyVDZqUUd2UkxUUDlYVnJ0VXdRWnVrblpoZXpab0NTMHhMOGJfYlAtZ0xkVXFxMGdRdnh3cEhvV2xOUVZWRWZfNUhFODR5UzhWSFl5eDhhcGtHeWhsUzcxMmUwWlREcXU0amRmTmt1ajlpUVM2aGNfUWpKWEJNVjFZSFNZRjI3UVBfdWZV?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T13:20:00+00:00",
+       "id": "h67",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "How to Watch No. 18 Nebraska Men’s Basketball at Penn State with Preview, Breakdown, TV Channel",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR3ZFdVNWcmhiSW96NkptOVdzY29ZZzRMdk9LZkZSTXNJcVZrRmN3YXprcVp6eU5HLUstcmlHS2xuWEJidVozS2trU05MTjFseXN5bXZEaVVDdThqTTR0c0pDcXlvNG9hRzRGc2xTby1yQmU4WG14YjE1dWJGZENRSUFGUW5uU29kLVFSRG1keEJJVXVWZmJEdEVwTmhqUHJSZTNlY2Qyek56c0xZX1Z6SUhjTjRVWHEyMVJ5RUMzQnhoMmZDQjZ6LWZ3VmFDM29hTkE5VmpSTlZZcTZ4?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T12:00:04+00:00",
+       "id": "h68",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Ben Johnson's Bears Victory Formation Move Stunned Cairo Santos",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmxxRWtrTnRhVHdGYUVUc05udzlUeVZGdlJvdWxkRmVYRkoxQXlISDk3LTIzSjFfbjJfcFgxc0pVMkJyOHZaY011UWJvVTdhWW9TVUZlN0FTZkpRbUVCRVplbGk2ZjlLdmVSZlNEbUVhN1FoQWx5cnFoOVFoV2V0NDNqal9uQ200bWc?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T12:00:00+00:00",
+       "id": "h69",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Andy Robertson Sends Trent Alexander-Arnold Cheeky Message After Matching Huge Record",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWGZwblFILTExQVBqQS1pVnN0T1JaamlKVlcxX1lvc3k5dGlHN1lJc0tmNVBadGpudHA2bnVCUHdCenlFdUZqcm1CS2xuRUlzMFk4SlVNNmxEeF9pc0FDY05yYzdQaU1DRmlaampJYmsyTTNsWkstVWRMRWg0RnpHVlhfR2VROWk5eU5OLWVMYXBpNFpsbndtdjROUEFWdm1z?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T12:00:00+00:00",
+       "id": "h70",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Vikings Report Card Week 13: Plenty of A's and B's to Celebrate After 13-Point Win Over Panthers",
+       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeU9mOGJsRDhPZEotZGlhNnNSTkFGaENXcm9icEVFcjNTakc2V1dvaGVqVEhDVWJoUU1xM3VpdE1xcnNoblF3UVJhYTlwbEpsbnFYM0N1NkpDZ1V1R084NnNiZi1GX3pfZV9qdEVjcUNvc0hFZ29NbGlEb3ZZWGw3QWN2Z1NDYUxtZ01JcG9pYVp5V01la0VRRTRpR1pnRUxMcUQ5TGEwR0N0bENPenVUYmxUQmJNZTNsVDNmNXRGdFpqc0Vyd3hzNDFzQQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T12:00:00+00:00",
+       "id": "h71",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Week 14 Fantasy Waiver Wire: Time for the Playoff Push",
+       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EYWM5OWhHdGZmaDdtcjZCZWdvN1o1SkFucTJCam8xay1NSkJ2U3FYNGVyNUk5NGYySFBjLWZ4bGRickR1WTU2dEdsWGhCRWlkbm5zUUFfSGVOVUdKeE1QZ0FfQkU?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T11:10:43+00:00",
+       "id": "h72",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "NFL Week 13 Winners and Losers: The Bills Can’t Get Past the Patriots",
+       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa1RtQ0luUDhKM3YtZUU4UU1LSUNIVExxbTdiYU9JcXFrazZWV1kyMEtIUkRoRzdxajJvczYyQ2pBVXhLSGZ1UkdTT3NpdDBpOGxNdnZqOC1XSXhQdEk2RXJ1QVJ0Ti1TZ2dlZkMwajd2dDVabzVVcEowUDNUVERoZEJZU2dhd2oxM2c?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T11:08:00+00:00",
+       "id": "h73",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "NFL Week 13 Lessons: Justin Jefferson Erases Any Doubt About Whether He’s Lost a Step",
+       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVppYjZaTVVRUWdaT2M3YURsNDRzUVlFTml1enlhU3ZwWW1TajFpVm96V3B5bnZNT0JOemh6UnB5YmtfdERYeGN6enlnNjVIaHpCUkZWQ3dLb3BpUTdrQ2FyVE90bWpCTjczOU9SanBYNk9EU0E1b1BFLXhURE9RUnNWUjRpNG9QMWJXblRpTmdFLVNXN0x2QjMzN2x6YmI3?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-07T11:00:01+00:00",
+       "id": "h74",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      }
+     ]
+    },
+    {
+     "name": "The Hockey News",
+     "site": "thehockeynews.com",
+     "lang": "en",
+     "feeds": [
+      "https://thehockeynews.com/.rss/full/"
+     ],
+     "items": [
+      {
+       "title": "Senators Stay Hot With Back-To-Back Wins Against Atlantic Rivals: The Hockey News Morning Skate",
+       "link": "https://thehockeynews.com/news/latest-news/senators-stay-hot-with-back-to-back-wins-against-atlantic-rivals-the-hockey-news-morning-skate",
+       "summary": "In this edition of The Hockey News Morning Skate, Eric Cruikshank and Michael Traikos break down the Ottawa Senators' back-to-back wins against some divisional rivals, the New Jersey Devils' seven-game winning streak, and more.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/f3762110-d36e-456c-94de-a2a0acf34a6b.jpeg",
+       "time": "2026-12-07T14:22:20+00:00",
+       "id": "h75",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "What's Next For The Kraken After Failing To Acquire Simon Edvinsson And Other NHL Stars?",
+       "link": "https://thehockeynews.com/news/latest-news/whats-next-for-the-kraken-after-failing-to-acquire-simon-edvinsson-and-other-nhl-stars",
+       "summary": "The Seattle Kraken tried to acquire defenseman Simon Edvinsson via an offer sheet, but the Detroit Red Wings matched the offer, leaving the Kraken without their targeted player. With no upgrade coming anytime soon, where do the Kraken go…",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/094e00d3-757b-48ee-a06f-a0ba57886046.jpeg",
+       "time": "2026-12-06T22:10:26+00:00",
+       "id": "h76",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Is It Possible For Predators' Steven Stamkos To Maintain His High-Scoring Pace In The NHL?",
+       "link": "https://thehockeynews.com/news/latest-news/is-it-possible-for-predators-steven-stamkos-to-maintain-his-high-scoring-pace-in-the-nhl",
+       "summary": "Nashville Predators veteran Steven Stamkos is scoring at an incredible pace for a 36-year-old. Is it possible for him to maintain this scoring pace?",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/0f98470e-b154-4310-bff7-38615c702517.jpeg",
+       "time": "2026-12-06T21:02:23+00:00",
+       "id": "h77",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Why It’s Too Early For The Montreal Canadiens To Hit The Panic Button",
+       "link": "https://thehockeynews.com/news/latest-news/why-it-s-too-early-for-the-montreal-canadiens-to-hit-the-panic-button",
+       "summary": "With the Montreal Canadiens snapping their six-game winless streak, here's why it's too early to hit the panic button for the Habs.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/77834f6b-0dd9-417c-bfa8-cf4bebc67a41.jpeg",
+       "time": "2026-12-06T19:56:37+00:00",
+       "id": "h78",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Three AHL Rookies Who Are Pushing For NHL Call-Ups",
+       "link": "https://thehockeynews.com/news/latest-news/three-ahl-rookies-who-are-pushing-for-nhl-call-ups",
+       "summary": "These AHL rookies are already making real cases to be called up to the NHL.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/216bc9c2-5baf-4106-a237-f94645367f00.jpeg",
+       "time": "2026-12-06T17:38:24+00:00",
+       "id": "h79",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Hurricanes GM Eric Tulsky Says He's Still Trying To Improve NHL His Roster, But What's Left To Improve?",
+       "link": "https://thehockeynews.com/news/latest-news/hurricanes-gm-eric-tulsky-says-hes-still-trying-to-improve-nhl-his-roster-but-whats-left-to-improve",
+       "summary": "The Carolina Hurricanes are the NHL's best team in points percentage. It would be easy for the Hurricanes to rest on their laurels, but Canes GM Erik Tulsky has made it clear – he's still looking to improve his group. What areas do the…",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/d9fd267d-7ab0-4d74-ad92-6977e3daddab.jpeg",
+       "time": "2026-12-06T16:00:20+00:00",
+       "id": "h80",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Three NHL Rookies Who Have Surprised This Season",
+       "link": "https://thehockeynews.com/news/latest-news/three-nhl-rookies-who-have-surprised-this-season",
+       "summary": "Here are three NHL rookies who have been pleasant surprises to their teams this season.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/61f7f613-ec7a-43b3-8c3d-ac54ced107b1.jpeg",
+       "time": "2026-12-06T15:36:21+00:00",
+       "id": "h81",
+       "desk": "sport",
+       "source": "The Hockey News"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ai": {
+  "briefing": [],
+  "upcoming": []
+ }
+}
