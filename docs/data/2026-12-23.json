@@ -1,0 +1,1007 @@
+{
+ "desks": [
+  {
+   "id": "business",
+   "name": "Business & markets",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "site": "ft.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.ft.com/companies?format=rss",
+      "https://www.ft.com/markets?format=rss",
+      "https://www.ft.com/global-economy?format=rss"
+     ],
+     "items": [
+      {
+       "title": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
+       "link": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
+       "summary": "Also in today’s newsletter: Trump-Eisenkot meeting, and the stock market winners of 2026",
+       "image": null,
+       "time": "2026-12-23T10:38:42+00:00",
+       "id": "h1",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Toyota makes more hybrids than petrol cars for first time",
+       "link": "https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02?syn-25a6b1a6=1",
+       "summary": "Hybrids help profits hold up at world’s biggest automaker despite US tariffs and plunging sales in China",
+       "image": null,
+       "time": "2026-12-23T07:31:55+00:00",
+       "id": "h2",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Looking back at our 2026 predictions",
+       "link": "https://www.ft.com/content/7f96e45d-efb8-495e-a2c6-3e523a57a58a?syn-25a6b1a6=1",
+       "summary": "And a few for 2027",
+       "image": null,
+       "time": "2026-12-23T06:30:02+00:00",
+       "id": "h3",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Bank of England to raise rates in February and then pause in a central scenario",
+       "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
+       "summary": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team",
+       "image": null,
+       "time": "2026-12-23T05:30:02+00:00",
+       "id": "h4",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "It’s December, and coats stay on the racks as warmer temperatures leave retailers cold",
+       "link": "https://www.ft.com/content/68636b3b-2172-4769-a69f-285fe5175d4c?syn-25a6b1a6=1",
+       "summary": "Companies are adjusting materials, product mix and stock calendars to account for changes in the climate",
+       "image": null,
+       "time": "2026-12-23T05:00:23+00:00",
+       "id": "h5",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Imperial Brands is right to mount a spirited defence",
+       "link": "https://www.ft.com/content/70c1f229-28e0-415c-964c-b3aa3f3a0acd?syn-25a6b1a6=1",
+       "summary": "Altria and Japan Tobacco’s offer is still on the low side",
+       "image": null,
+       "time": "2026-12-23T05:00:22+00:00",
+       "id": "h6",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Marston’s could give shareholders a bigger splash of cash",
+       "link": "https://www.ft.com/content/13a7efad-7399-4046-8689-84f06bd76fa2?syn-25a6b1a6=1",
+       "summary": "While the pub operator has focused on paying back debt, investors deserve something for their patience",
+       "image": null,
+       "time": "2026-12-23T05:00:22+00:00",
+       "id": "h7",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+       "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+       "summary": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
+       "image": null,
+       "time": "2026-12-23T05:00:22+00:00",
+       "id": "h8",
+       "desk": "business",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "name": "Wall Street Journal",
+     "site": "wsj.com",
+     "lang": "en",
+     "feeds": [
+      "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"
+     ],
+     "items": [
+      {
+       "title": "Exclusive | LaGuardia Controllers Suspended, Not Fired, for Leaving Work Before Deadly Crash",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbktrbGpFMWlBbG9Fb0lEZWp6cmRSVGtvWlpHUm5mV3VxeGxxbUZEMENNNjFnWkRBTzZ1czdhOHotVVFfU1hpR09KSE52QzMzRkotMThFNGlDWS1lODdldzczOEwydmwzOVMzcHlUdDFRYUNZWmdRYWlVLVdKLWJzU1lOYTd2MXhRdER2cUNPVUtudjM5LVZoZzBZWFRPSmt0WGQ0bVU4Nm9tazc0VXUtQjNvdGtYbkNMWEVwVHg4MUZtRTQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T11:01:42+00:00",
+       "id": "h9",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WZWk1ZldFaV96dFBQVXdTcXQ1NVRxVU16cF81TFlMRThhSWp4azM5TU96dVdiX3Nzc3d2SEQ4cFhENVZMTUtUS2VoaFlYY3Z5dkFkSVV6VWVXUU9wX2hVTktIa3V4UzFjS0VxMDd3?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T11:00:35+00:00",
+       "id": "h10",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Royal Philips Reaches $335 Million Settlement With DOJ Over Medical Device Risks",
+       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFBEeTR0RGJLSFlxVEJCTC1NR0NSRm1tX3FGTEwza0V3X0VzSVBCQnhpdXFYdmtBaWpSUTdLcDc0QmVVdW1UTnZ5bVEyZTRVbnI3eV9aejZPMjExQ3VtV3dGVjNINE9udGtUQ2pERjBmQW1VWHE2dHBmU3UycWRRdjRpZU5hUllDOFZqSlJQcXlRN2VleTFWSlJDajVob0NRWTdLb0xiR194TUxyd0hFSUJhbEwxLWFKbGh5Z2VXWmtPbEta?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:58:54+00:00",
+       "id": "h11",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjVUNEwzZ0ZKM1NZRWdGN2d6UXpxNjBQVDJueFNPVXlydTVuQldTMWJGSGM1VDRHNUZMYTVvSnVCSXk1OWpicnhLMnRQU3VSZXYxeXptX2doZTdYSW1CWldJMkI2d2o1M0ozeklFcWNyekE5dnNsT3ZTZTNNODlsSzlEc0x0RVJqVm0yQjVzRWVvVjdCdV9lcHhoMFpUamM?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:56:05+00:00",
+       "id": "h12",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "U.S. Stocks Rise as Tech Bounces Back",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:48:30+00:00",
+       "id": "h13",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Europe’s Booze Makers Can Keep the Good Times Going",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc0lIUGNSV2tkUTVscXRPQUxBOTB1aEFzaDB5eXVvajNfdU9kcFVnMTAyQnc1azNyOW9iU2lsMnF0ajJQNk1RRmRxeVR6WDdmZ3FKNGhXdWI3cXlBMXhzRFhUWU5MUEJIczEwOEw4YVdkVm1SQW41T0doVEJTTHU4T2hLUlR2bEJneER0OXRpV2lUbEc4amc?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:29:00+00:00",
+       "id": "h14",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Dow Drifts Into Red Amid Inflation Fears While Oracle Stock Jumps | Markets P.M. for Dec. 15",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTGlXVXNSLWR4T1p2UXJ5dzJyaVV2MXAtSlVYU3F2UHBRSVA0Wl81OWY2anJkMVZZY1Y5dE1SdkxkNkk1OTRkcS1lNmZrUmNyZmMydXBUVmNWNklMaFRHTFRYS0ZwUXlVT1ZiQ25VNE5Oa282eDdyeURQY0tCNUtlUFVxQTZhbHRaR2RjLQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:27:26+00:00",
+       "id": "h15",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhIQ2ZxYnBHWEVHRHU5RmRsNmZHOVk2WEtsQTVKUVR6ZDhDOWw1UzM5VTVlU1QwT2k5VHp6YWRUSkRiaVpUUjhneDhFMkFERHQtZWgxZEdLdlQxR0JpY2lQWlJNc0dJazU0QmJJaEpBNllQVzFRaGZ1S2RTRFRmbUVNdGhqWjBMNS1LR0s2VDFFU1FGSHBnTnFFb2Z0UHRRZWVfdk44OXAzTkN6cGE2aXBn?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:26:55+00:00",
+       "id": "h16",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      }
+     ]
+    },
+    {
+     "name": "Les Echos",
+     "site": "lesechos.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://syndication.lesechos.fr/rss/rss_une.xml"
+     ],
+     "items": [
+      {
+       "title": "Cryptographie, trous noirs, mathématiques… « La course à la preuve devient la nouvelle frontière de l'IA",
+       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRUw4NG9IT0ZLWlI4bDNKcVduWF9JNDRGMVU4dTlPWk9KemVPWGRQM2E2QlNGZDJOOExnS0VEVE1Yb0pEajhmZjJsb2dCZlpRaXRnMUtMcVNFUkQ0ZkktSDdmRW1SSWg3ZmFqcWt0VE9kbDRFbVVCdVo0YXd5YVpiUnJOZUVJcWJKUWtWQm5UenlfTWtxcGVmdjQxd2xJUHR2RlVPZ3ZoN0lqUGdiLUpPTFVNRkpkb3lXUnB5NVJWM3ZPaV93X1U0eTg3WmZBazhIbjU3OHFLUEkwMkdGSHpzRTlfS08?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T11:00:08+00:00",
+       "id": "h17",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "« Un démembrement croisé pour nous protéger mutuellement » : ce couple nous détaille la stratégie de leur SCI",
+       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQy0zc29RX0RleW5xNGJvMkdWUjI4M1lOV2d2WVlmU3puUWZsSEQyckRqZFZJaXhUbUtpZ3ZhaVJINmdOZEhsRkpMNGFjQ3pwNFdpMlZaNm9oTE9kajlXTUNvQTFKQXZyYjU4NDRTZm1ETGFudi1lSFNUdG4tZWdKb1ZKWnNCbldFOThfUFdFdGFtQkNnQkNCUHNkWm9WVGJPTm0tM1pYLXJPVy1pNGtSSjQtRW41YzloWTZDLURCWXhNbEhRLS1wYjZFdXZaOE1SbF9sR2MwQnJMLUxXZTNBRTRRWEYxTDVwYWhuUGFTMDdDMXRH?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:55:08+00:00",
+       "id": "h18",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "L'inflation américaine pourrait encourager le rally de Noël... ou le ruiner",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPelo4UmFZRVV6RTJGRGphX0FNU1M3TUszNUNRWVpxNGE0WXhvUHZ3MTlRUUVrc3RoRzZYN3FTR3ptS3ozcU5nczBGM1p6NU0wbmVMalo0eTN4YWpPT2JvR3liSGgtbkVWbG9QZjhybEI3VmhJUlhjWGxLcDBaQVA5dE9LTTM5MVJNTElFT2ZMRE1oYmNmNU9FVVJkQWQ0VEp0aXJrdUF1TUVpM2t6WE9DQlhDUmU2eUlaUHpINks1RkkxMkUtTFFDSWVUbUNpdFV3ZXo3NVZPVDgzQQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:47:02+00:00",
+       "id": "h19",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "« A bas les éléments de langage, vive les éléments de pensée ! » : quand les discours formatés oscillent entre protection de l'entreprise et perte de sa crédibilité",
+       "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPemt6eVZiY2ZiNlZZaE50dE51cWpWcWU3WE1pVXhpc2xoSjd4S0Y3Y0tyNWdXbUx4VzlMcTI0NzBvaVhiU29rX3NiQUNHOEtzODlJcEdHMUtqWGpKR2ROMnF3VkpWdHJfZm9IOWxhUW93RnN0WFhfYVFxZWxLNkNLMmxDeWlMMzJvTlpOS0tZRmlDQUtuYmM5RjFrTHV1U2k4TG91cVZSeTl3UnJRSmtxQ3F1R1VxUWJHSVdiMXZGNXJWOGV3Q2RPQ09jS2E1ZGZ4RXJJeXgwT1U5Wks3amdMWWZCM1MtSS1OMHpjZ3FfRUlEUGdvVXBfeEF5Ykl0am95REx1ZHFXLVJSWXJZaUtWQ3dwck9Kb3I2aER6bmtHVnFZdEZnalBRemZZVUg3REV6cXpZTUdnVUU4Rm9NMnNsRTktRQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:31:08+00:00",
+       "id": "h20",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "« Il y a un véritable engouement » : ce beurre d'Isigny qui fait le tour du monde",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVFRmVlN2UU1oN05WNkZESFRUX3lpTFdsWGJYNEdfelJXUG9HbXJUY1RKdjB6dEVTdk5BOVg1QThOTFRUUUlGTXU3RjBRS0FXcjBseDVQQjRldG8yeWNUZ1pXbXN4Sy03TlVtOEVMMWxEMzRBQ2Q5WTlaaFpySVZjcFdmY0lFWGxDZVp6Z0ZGbzBGTG9YdkVjWjd4ZFg1RlBUdjVZekJ0VjBvWm5acnE0ZERtNUNPeXhDcnNfTk1vc1U5NUJyRGVB?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:30:08+00:00",
+       "id": "h21",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "« Réussir à apparaître comme un 'radical crédible', c'est peut-être une des clés de la présidentielle »",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUzRTcDF4UTFhcjJJTGh3em9BdHdHNkV3WExzUm1XOUtSZmxKTXdYY2FNQVBXR1NCLU5sa01pbzh5TGdhamxqbHNCVFVxQVdmSG9COGNPZERXbTI1QmZhMzNfS1VKclZBYklSbW84RktmeG5VUkFYT0dNWmFsRkszSTVaSENaZkVLLTgta3NoU2gtSXQtOWJoRURCUHVJbVVaT05XRkV1NzRJUzdDYXR1LXdRa2FIR3RSbk1ZS25SQlVTSEpDSkVfeGNnR25CaDh4UlF0OGVCRWJyTFZtc2Vr?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:29:24+00:00",
+       "id": "h22",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Sur les tables de Noël, l'irrésistible percée des spécialités italiennes",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSllPRmc5WjBqbEtwczNDd0VvWElkWUZlOEZ4UFI5LXY1eW90aTNMLUVqaC0tOXBwajR0YWlRTmhmMF80bThUTU5SWEs4cEl5WWNtci1DODZ1aTBIbHpxNmV6NVFyQ0o4VktPOUJpTmNBQmJvcjBMejgwT0hybkQ3M3o2YjhFWUdkRWpnTVJSWHNZY2c2eGZfa0N2NTFOQTI5S0RJMU9PUFlnWl9INmFqSUpRMWVlZFBwMTBtbjZLc24wVmZ4RTl5bG1SV1UtXzJFbHpQWjc2cw?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:24:51+00:00",
+       "id": "h23",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Comment la Pologne se positionne en porte d'entrée des champions taïwanais en Europe",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb180cjkyeEdqbTZ1ajVzSVBJZ01FMzg0ZGYyT1JzYVc2VG5OdGJ6ZUxOdWpFTGNKd1NiMjBYeVVRWnpQMWNiUUY1bEhXdEx2bm1qcWg4ZUR0Qm5TS0gxZHlLVUhGOE5mQWhiQVdsYnBWdGJEUjFEMlgxYmxJZTFqR2thWjh2WnJMMFNCUFVtREVibmFpOURFUTZCaVRDa0dtYTNhb0Exc1U1TDRPemhJSmNRQ2sxLXVOZHZHMVlBMl9HVzBJNFgwTW5KblhiX0xud3c?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T10:19:56+00:00",
+       "id": "h24",
+       "desk": "business",
+       "source": "Les Echos"
+      }
+     ]
+    },
+    {
+     "name": "Challenges",
+     "site": "challenges.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://www.challenges.fr/rss.xml"
+     ],
+     "items": [
+      {
+       "title": "« Dans tous ces domaines, le sous-financement est énorme » : en Russie, l’effort de guerre pèse de plus en plus lourd sur la population",
+       "link": "https://www.challenges.fr/monde/dans-tous-ces-domaines-le-sous-financement-est-enorme-en-russie-leffort-de-guerre-pese-de-plus-en-plus-lourd-sur-la-population_647684",
+       "summary": "Impôts en hausse, baisse des aides publiques, pénuries diverses… La population civile est toujours plus affectée par la guerre avec l’Ukraine et tente de s’adapter.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66745.HR_0.jpeg%3FVersionId%3DWFg3xhr_EkPxpgutDUH2TO7uqS.yAnFi",
+       "time": "2026-12-23T11:00:00+00:00",
+       "id": "h25",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "À Val d'Isère, un Relais & Châteaux à taille humaine et un champion olympique en piste",
+       "link": "https://www.challenges.fr/luxe/a-val-disere-un-relais-chateaux-a-taille-humaine-et-un-champion-olympique-en-piste_647771",
+       "summary": "Ouverture de saison, ciel bleu sur Bellevarde et skis aux pieds dès la sortie de l’hôtel. Aux Barmes de l’Ours, seul Relais & Châteaux de la station, la montagne se vit sans cérémonie, avec un champion olympique et des skis signés Wenna en…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66905.HR_0.jpg%3FVersionId%3DfiWRgZJT1jEtTf_Ojm4MHw.KoIrHB1i2",
+       "time": "2026-12-23T11:00:00+00:00",
+       "id": "h26",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "« Grâce à Poutine, la ville est revenue dans la lumière » : comment ce port stratégique propulse la Pologne en puissance maritime",
+       "link": "https://www.challenges.fr/monde/grace-a-poutine-la-ville-est-revenue-dans-la-lumiere-comment-ce-port-strategique-propulse-la-pologne-en-puissance-maritime_647774",
+       "summary": "En Pologne, le miracle économique sous les radars 3/3 - Pour la première fois, la Pologne était invitée au G20. Une reconnaissance de la croissance continue que connaît le pays. À l’image de ses villes qui figurent parmi les plus…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66917.HR_0.jpg%3FVersionId%3DymHvFjA5u2mlW8MkiyhlMjEYXxB6aT0y",
+       "time": "2026-12-23T09:03:00+00:00",
+       "id": "h27",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Medtech, biotech, santé : le prochain grand rendez-vous des investisseurs",
+       "link": "https://www.challenges.fr/partenaires/portraits-dentreprises/medtech-biotech-sante-le-prochain-grand-rendez-vous-des-investisseurs_647759",
+       "summary": "Prévention, innovation, objets connectés : la santé change d'échelle. Investisseur privé installé à Genève, Alexis Kuperfis y voit l'un des secteurs d'avenir pour les patrimoines qui pensent à long terme.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2FPhoto%201%20KUPER%20challenges.jpg%3FVersionId%3DOz7CI3oiHxx_lvg0eQawvvH6pDdHoJHE",
+       "time": "2026-12-23T08:30:00+00:00",
+       "id": "h28",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Des taux d’intérêt à 16 % mais des prix plus bas : était-il vraiment plus simple de devenir propriétaire à l’époque de nos parents ?",
+       "link": "https://www.challenges.fr/immobilier/des-taux-dinteret-a-16-mais-des-prix-plus-bas-etait-il-vraiment-plus-simple-de-devenir-proprietaire-a-lepoque-de-nos-parents_647769",
+       "summary": "Si les taux d’emprunt atteignaient des sommets dans les années 1980, les prix immobiliers étaient alors bien moins élevés au regard des revenus des Français. Quarante ans plus tard, l’allongement des durées de crédit et le recul de l’âge…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66900.HR_0.jpg%3FVersionId%3DYJyJ5199cFWQAfp90YjpS7KZcRUqkO9s",
+       "time": "2026-12-23T08:00:00+00:00",
+       "id": "h29",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "De la chaussure masculine aux collections femme, Finsbury célèbre 40 ans d’histoire et prépare son avenir à l’international",
+       "link": "https://www.challenges.fr/luxe/de-la-chaussure-masculine-aux-collections-femme-finsbury-celebre-40-ans-dhistoire-et-prepare-son-avenir-a-linternational_647772",
+       "summary": "Quatre décennies après ses premiers souliers, Finsbury entend bien poursuivre sa route. Entre travail de la patine, collections homme et femme et collaboration annoncée avec Richard Orlinski, la maison prépare un nouveau chapitre.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66912.HR_0.jpg%3FVersionId%3DP7MDi8Z5tsKxwlubOKrADGRSwAtkTQZi",
+       "time": "2026-12-23T07:30:00+00:00",
+       "id": "h30",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "« Inutile de réinventer la roue pour faire plaisir aux gens » : des bouillons Chartier aux restaurants Les Routiers, les restaurateurs renouent avec les recettes de grands-mères",
+       "link": "https://www.challenges.fr/entreprise/inutile-de-reinventer-la-roue-pour-faire-plaisir-aux-gens-des-bouillons-chartier-aux-restaurants-les-routiers-les-restaurateurs-renouent-avec-les-recettes-de-grands-meres_647373",
+       "summary": "Pour séduire une clientèle attirée par les spécialités françaises, une ambiance authentique et des prix raisonnables, les restaurateurs jouent la carte du souvenir réconfortant en misant sur les bouillons et Les Routiers.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F65880.HR_1.jpeg%3FVersionId%3D2c_63dQ35oWHTneOsNTbnV8bMmHyoOQa",
+       "time": "2026-12-23T07:00:00+00:00",
+       "id": "h31",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Chômage partiel, action en chute de 70 %, économies à tous les étages : pourquoi rien ne va plus chez Stellantis",
+       "link": "https://www.challenges.fr/entreprise/chomage-partiel-action-en-chute-de-70-economies-a-tous-les-etages-pourquoi-rien-ne-va-plus-chez-stellantis_647768",
+       "summary": "Deux mois après avoir affiché ses ambitions de reconquête au Mondial de l’automobile, Stellantis multiplie les mauvaises nouvelles. Le propriétaire de Peugeot, Citroën, Fiat et Jeep doit réduire sa production, préserver sa trésorerie et…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66901.HR_3.jpeg%3FVersionId%3DPQTBs1nk8If8oQH8i.SuPW6yIj.Ejpt5",
+       "time": "2026-12-23T06:00:00+00:00",
+       "id": "h32",
+       "desk": "business",
+       "source": "Challenges"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World & politics",
+   "sources": [
+    {
+     "name": "New York Times",
+     "site": "nytimes.com",
+     "lang": "en",
+     "feeds": [
+      "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+      "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+     ],
+     "items": [
+      {
+       "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+       "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+       "summary": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
+       "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-taliban-1-jvgb/23int-taliban-1-jvgb-mediumSquareAt3X.jpg",
+       "time": "2026-12-23T11:01:04+00:00",
+       "id": "h33",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+       "link": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+       "summary": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
+       "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00dc-venezuela-TOP1-hjcw/00dc-venezuela-TOP1-hjcw-mediumSquareAt3X.jpg",
+       "time": "2026-12-23T11:00:21+00:00",
+       "id": "h34",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+       "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+       "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+       "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg",
+       "time": "2026-12-23T10:59:23+00:00",
+       "id": "h35",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+       "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+       "summary": "Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+       "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg",
+       "time": "2026-12-23T10:50:00+00:00",
+       "id": "h36",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+       "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+       "summary": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+       "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-lebanon-hezbollah-0-mwzp/23int-lebanon-hezbollah-0-mwzp-mediumSquareAt3X.jpg",
+       "time": "2026-12-23T10:27:36+00:00",
+       "id": "h37",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+       "link": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+       "summary": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
+       "image": "https://static01.nyt.com/images/2026/11/18/multimedia/18syria-sects-top-01-pqgk/18syria-sects-top-01-pqgk-mediumSquareAt3X.jpg",
+       "time": "2026-12-23T10:19:19+00:00",
+       "id": "h38",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+       "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+       "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+       "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
+       "time": "2026-12-23T10:16:02+00:00",
+       "id": "h39",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+       "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+       "summary": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+       "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23ukraine-zaporizhzhia-01-wvfh/23ukraine-zaporizhzhia-01-wvfh-mediumSquareAt3X.jpg",
+       "time": "2026-12-23T10:12:22+00:00",
+       "id": "h40",
+       "desk": "world",
+       "source": "New York Times"
+      }
+     ]
+    },
+    {
+     "name": "Le Monde",
+     "site": "lemonde.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://www.lemonde.fr/rss/une.xml",
+      "https://www.lemonde.fr/rss/en_continu.xml"
+     ],
+     "items": [
+      {
+       "title": "EN DIRECT, guerre en Ukraine : le premier ministre ukrainien dénonce des attaques russes « cyniques et perfides » contre les infrastructures civiles",
+       "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html",
+       "summary": "Des bombardements nocturnes russes ont fait au moins dix morts dans le pays, à quelques heures de la trêve de Noël.",
+       "image": "https://img.lemde.fr/2026/12/23/306/0/6000/3000/644/322/60/0/2baf8ac_ftp-1-yn9w5lpknxv0-e3b2b5bbc7c2483dbfaefb8d30030597-1-13e7b5001ffe4dd7af4e2da8e86dcf1f.jpg",
+       "time": "2026-12-23T10:24:57+00:00",
+       "id": "h41",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+       "link": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
+       "summary": "Les Français ont retiré 590 millions d’euros de plus qu’ils n’en ont déposé sur les Livrets A le mois dernier. Cette situation dite de « décollecte nette » frappe désormais presque chaque mois ce produit d’épargne réglementée pourtant très…",
+       "image": "https://img.lemde.fr/2025/09/19/125/0/1500/750/644/322/60/0/15f944d_upload-1-r6csypvgv2me-energie-07.png",
+       "time": "2026-12-23T10:23:50+00:00",
+       "id": "h42",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Joan Chelimo, marathonienne : « En Afrique de l’Est, les athlètes féminines sont des cibles parce qu’elles remettent en cause les normes de genre »",
+       "link": "https://www.lemonde.fr/afrique/article/2026/12/23/joan-chelimo-marathonienne-en-afrique-de-l-est-les-athletes-feminines-sont-des-cibles-parce-qu-elles-remettent-en-cause-les-normes-de-genre_6824860_3212.html",
+       "summary": "La championne kényano-roumaine, vainqueure du semi-marathon de Paris en 2024, revient, dans un entretien au « Monde », sur les raisons qui expliquent la surreprésentation de cas de féminicides dans la région. Début décembre, une nouvelle…",
+       "image": "https://img.lemde.fr/2026/12/10/215/0/4149/2074/644/322/60/0/a52ab4d_upload-1-edutbj90wkve-2024-06-09t085613z-218109625-up1ek690otn1t-rtrmadp-3-athletics-european.JPG",
+       "time": "2026-12-23T10:00:05+00:00",
+       "id": "h43",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Les images de SpaceX qui a réussi à récupérer les deux étages de sa mégafusée",
+       "link": "https://www.lemonde.fr/sciences/video/2026/12/23/les-images-de-spacex-qui-a-reussi-a-recuperer-les-deux-etages-de-sa-megafusee_6824859_1650684.html",
+       "summary": "L’entreprise d’Elon Musk est parvenue, mardi 22 décembre, à faire atterrir le deuxième étage de sa mégafusée Starship, une étape majeure dans la conception de fusées entièrement réutilisables.",
+       "image": "https://img.lemde.fr/2026/12/23/565/0/8694/4347/644/322/60/0/1ee9480_ftp-1-efm41xedr4db-2026-12-23t055028z-1086373598-rc27dpa75uzr-rtrmadp-3-spacex-starship.JPG",
+       "time": "2026-12-23T09:59:18+00:00",
+       "id": "h44",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
+       "link": "https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html",
+       "summary": "Le taux de participation des 5,3 millions d’agents est de 45,8 %, légèrement en hausse comparé aux chiffres de 2022.",
+       "image": "https://img.lemde.fr/2026/12/02/169/0/3071/1535/644/322/60/0/12b7414_upload-1-nfj8tbjb0bs4-036-5h9a2667-millerand.jpg",
+       "time": "2026-12-23T09:46:29+00:00",
+       "id": "h45",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "EN DIRECT, mort de Clint Eastwood : « C’était un loup solitaire, mais il avait un langage commun avec ses acteurs et son équipe », déclare Steven Spielberg",
+       "link": "https://www.lemonde.fr/culture/live/2026/12/23/en-direct-mort-de-clint-eastwood-hilary-swank-l-actrice-de-million-dollar-baby-salue-la-bienveillance-l-humilite-et-la-grace-discrete-du-geant-d-hollywood_6824844_3246.html",
+       "summary": "L’acteur et cinéaste américain, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi 22 décembre à l’âge de 96 ans. Il comptait plus d’une centaine de films à son actif, dont certains ont…",
+       "image": "https://img.lemde.fr/2026/12/23/1191/0/4724/2362/644/322/60/0/7494725_upload-1-emvm5pmtftfh-1227812552.jpg",
+       "time": "2026-12-23T09:07:22+00:00",
+       "id": "h46",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Gadi Eisenkot met en garde l’Iran, Donald Trump écarte une reprise de la guerre",
+       "link": "https://www.lemonde.fr/international/article/2026/12/23/gadi-eisenkot-a-dit-a-donald-trump-que-l-iran-paierait-un-prix-tres-lourd-s-il-utilisait-des-armes-non-conventionnelles_6824857_3210.html",
+       "summary": "Lors de cette visite, qui constituait la première du dirigeant israélien aux Etats-Unis, les deux hommes ont convenu de s’opposer au développement d’armes chimiques par l’Iran.",
+       "image": "https://img.lemde.fr/2026/12/23/236/0/5616/2808/644/322/60/0/0f9fcfa_ftp-1-grlaaaubxnaf-42feddebd1584eceb1e54dedecb9bcf9-0-c8a2a52be04244f29e1bf95de44317c4.jpg",
+       "time": "2026-12-23T09:05:51+00:00",
+       "id": "h47",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Liban : des partisans du Hezbollah bloquent des routes dans Beyrouth, notamment celle menant à l’aéroport",
+       "link": "https://www.lemonde.fr/international/article/2026/12/23/liban-routes-bloquees-et-fumees-a-beyrouth-la-mobilisation-du-hezbollah-s-intensifie_6824856_3210.html",
+       "summary": "Le Liban s’est engagé à désarmer le mouvement chiite. Le Hezbollah est mobilisé contre la décision du gouvernement de saisir une juridiction pénale spéciale après la saisie d’une demi-tonne d’explosifs lui appartenant.",
+       "image": "https://img.lemde.fr/2026/12/23/519/0/6000/3000/644/322/60/0/1173699_ftp-1-umjbyomtirhi-3843fd98f6574757b323d4b28bfc64e7-0-003957716b81482bb543c636c02db309.jpg",
+       "time": "2026-12-23T09:05:03+00:00",
+       "id": "h48",
+       "desk": "world",
+       "source": "Le Monde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "defense",
+   "name": "Space & defense",
+   "sources": [
+    {
+     "name": "Payload",
+     "site": "payloadspace.com",
+     "lang": "en",
+     "feeds": [
+      "https://payloadspace.com/feed/"
+     ],
+     "items": [
+      {
+       "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+       "link": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
+       "summary": "Move over Odell Beckham Jr., there’s a new contender for catch of the century. The post SpaceX Starship’s First Double Catch Marks Start of Full Reusability appeared first on Payload .",
+       "image": "https://payloadspace.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-2.54.07-PM-200x200.png",
+       "time": "2026-12-22T19:58:01+00:00",
+       "id": "h49",
+       "desk": "defense",
+       "source": "Payload"
+      },
+      {
+       "title": "Exclusive: Xona Loses Test Sat, Says Service Still on Track",
+       "link": "https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/",
+       "summary": "Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona Loses Test Sat, Says Service Still on Track appeared first on Payload .",
+       "image": "https://payloadspace.com/wp-content/uploads/2026/12/Copy-of-DSC09212-200x200.jpg",
+       "time": "2026-12-22T13:55:00+00:00",
+       "id": "h50",
+       "desk": "defense",
+       "source": "Payload"
+      },
+      {
+       "title": "2026 Wrapped: Launch Crunch",
+       "link": "https://payloadspace.com/2026-wrapped-launch-crunch/",
+       "summary": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on…",
+       "image": "https://payloadspace.com/wp-content/uploads/2026/07/HMniYakXgAAcYb--200x200.jpeg",
+       "time": "2026-12-22T13:45:00+00:00",
+       "id": "h51",
+       "desk": "defense",
+       "source": "Payload"
+      }
+     ]
+    },
+    {
+     "name": "Tectonic",
+     "site": "tectonicdefense.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.tectonicdefense.com/feed/"
+     ],
+     "items": [
+      {
+       "title": "Valarian to Work with the UK MoD on Ukraine Data",
+       "link": "https://www.tectonicdefense.com/valarian-to-work-with-the-mod-on-ukraine-data/",
+       "summary": "Nothing like cracking open a little bit of digital sovereignty and secure data analysis to ring in the holidays. Over the weekend, UK-based digital sovereignty and infrastructure startup Valarian announced that it’s inked a deal with the…",
+       "image": "https://www.tectonicdefense.com/wp-content/uploads/2026/12/britisharmycomputer.jpeg",
+       "time": "2026-12-22T14:54:00+00:00",
+       "id": "h52",
+       "desk": "defense",
+       "source": "Tectonic"
+      },
+      {
+       "title": "Covenant Inks Cruise Missile Deal With the German Military",
+       "link": "https://www.tectonicdefense.com/covenant-inks-cruise-missile-deal-with-the-german-military/",
+       "summary": "For anyone doubting whether Europe can adopt new defense technologies fast enough, Germany has one thing to say: “Halt mein Bier.” The German government confirmed yesterday that it’s inked a deal with pond-hopping deep-strike startup…",
+       "image": "https://www.tectonicdefense.com/wp-content/uploads/2026/12/anthemcovenantleipzig.webp",
+       "time": "2026-12-22T14:53:30+00:00",
+       "id": "h53",
+       "desk": "defense",
+       "source": "Tectonic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "sources": [
+    {
+     "name": "L'Équipe",
+     "site": "lequipe.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://dwh.lequipe.fr/api/edito/rss?path=/"
+     ],
+     "items": [
+      {
+       "title": "« Il nous laissait jouer au rugby sans interruption » : quand Matt Damon incarnait François Pienaar, capitaine des Boks 1995, dans le film « Invictus » de Clint Eastwood",
+       "link": "https://www.lequipe.fr/Rugby/Article/Grand-recit--il-nous-laissait-jouer-au-rugby-sans-interruption-quand-matt-damon-incarnait-francois-pienaar-capitaine-des-boks-1995-dans-le-film-invictus-de-clint-eastwood/1752864#at_medium=RSS_feeds",
+       "summary": "Disparu mardi, Clint Eastwood racontait dans « Invictus » comment Nelson Mandela avait misé sur les Springboks pour tenter de souder l'Afrique du Sud autour de la Coupe du monde de rugby 1995. Avant sa sortie, en 2009, « L'Équipe » avait…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/francois-pienaar-capitaine-des-springboks-1995-et-matt-damon-qui-l-incarne-dans-invictus-s-moore-alamy-stock-photo-icon-sport/1500000002690544/0:0,2000:1333-828-552-75/730b9.jpg",
+       "time": "2026-12-23T11:00:37+00:00",
+       "id": "h54",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Pourquoi il faut regarder « La bascule », notre première série documentaire",
+       "link": "https://www.lequipe.fr/Football/Video/Documentaire-pourquoi-il-faut-regarder-la-bascule-notre-premiere-serie-documentaire/20248191#at_medium=RSS_feeds",
+       "summary": "",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-12-23T11:00:00+00:00",
+       "id": "h55",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "« Le tir arrive » : comment Zaccharie Risacher a pris une nouvelle dimension avec les Dallas Mavericks",
+       "link": "https://www.lequipe.fr/Basket/Article/-le-tir-arrive-comment-zaccharie-risacher-a-pris-une-nouvelle-dimension-avec-les-dallas-mavericks/1752863#at_medium=RSS_feeds",
+       "summary": "Arrivé l'été dernier à Dallas, Zaccharie Risacher s'était d'abord fait une place par sa défense. Depuis cinq matches, l'ancien numéro un de la Draft 2024 brille aussi en attaque, avec 15,6 points de moyenne à 64 % aux tirs, une éclosion…",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-12-23T10:57:00+00:00",
+       "id": "h56",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Et si le vrai héros de « Maman j'ai raté l'avion » n'était pas Macaulay Culkin ?",
+       "link": "https://www.lequipe.fr/Respire/Va-savoir/Actualites/Et-si-le-vrai-heros-de-maman-j-ai-rate-l-avion-n-etait-pas-macaulay-culkin/1751868#at_medium=RSS_feeds",
+       "summary": "Vous l'avez vu 100 fois et êtes incollable sur le film de Noël culte. Mais saviez-vous que la soeur du héros cachait dans son placard une sacrée collection de médailles et deux billets pour les Jeux Olympiques ?",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/hillary-wolf-saba-en-bas-a-gauche-avec-sa-celebre-famille-de-cinema-notamment-macaulay-culkin-en-haut-a-droite/1500000002679143/0:0,1500:1000-828-552-75/64c98.jpg",
+       "time": "2026-12-23T10:54:00+00:00",
+       "id": "h57",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Qui a volé la vague ? La mystérieuse disparition d'un mythe du surf",
+       "link": "https://www.lequipe.fr/explore/wf171-qui-a-vole-la-vague/#at_medium=RSS_feeds",
+       "summary": "",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-12-23T10:45:00+00:00",
+       "id": "h58",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Le bilan de la première partie de saison en chiffres",
+       "link": "https://www.lequipe.fr/Football/Video/Bundesliga-le-bilan-de-la-premiere-partie-de-saison-en-chiffres/20248196#at_medium=RSS_feeds",
+       "summary": "",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-12-23T10:42:00+00:00",
+       "id": "h59",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Maximilian Schachmann signe chez Netcompany-Ineos",
+       "link": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Maximilian-schachmann-signe-chez-netcompany-ineos/1752859#at_medium=RSS_feeds",
+       "summary": "D'abord sur le point de s'engager chez XEFI, Maximilian Schachmann a finalement signé dans la formation Netcompany-Ineos, comme l'a annoncé la formation britannique ce mercredi.",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/la-derniere-victoire-de-maximilian-schachmann-remonte-au-championnat-d-allemagne-2025-b-papon-l-equipe/1500000002690530/0:0,2000:1333-828-552-75/aafdc.jpg",
+       "time": "2026-12-23T10:41:44+00:00",
+       "id": "h60",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "« J'irai en NBA quand je serai prêt » : Roman Domon, la « licorne » française qui prend son temps en NCAA",
+       "link": "https://www.lequipe.fr/Basket/Article/-j-irai-en-nba-quand-je-serai-pret-roman-domon-la-licorne-francaise-qui-prend-son-temps-en-ncaa/1752791#at_medium=RSS_feeds",
+       "summary": "Avec la mise en place des droits d'image (NIL) et du partage des revenus, le basket universitaire américain attire de plus en plus de jeunes Français. Parti de Gravelines-Dunkerque en 2025, Roman Domon, 21 ans, est devenu la star de Murray…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/roman-domon-brille-avec-l-universite-de-murray-state-cal-sport-media-alamy-stock-photo-icon-sport/1500000002690324/46:40,1987:1334-828-552-75/94568.jpg",
+       "time": "2026-12-23T10:36:00+00:00",
+       "id": "h61",
+       "desk": "sport",
+       "source": "L'Équipe"
+      }
+     ]
+    },
+    {
+     "name": "The Athletic",
+     "site": "nytimes.com/athletic",
+     "lang": "en",
+     "feeds": [
+      "https://www.nytimes.com/athletic/rss/news/"
+     ],
+     "items": [
+      {
+       "title": "How does Blake Baker fit at Ohio State? What I learned studying the Buckeyes' new DC",
+       "link": "https://www.nytimes.com/athletic/7884397/2026/12/23/blake-baker-ohio-state-defensive-coordinator-lsu/",
+       "summary": "Ohio State played too passively at times under Matt Patricia. How will the defense change after Ryan Day hired Baker from LSU?",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22155551/GettyImages-2304418861-scaled.jpg",
+       "time": "2026-12-23T11:10:23+00:00",
+       "id": "h62",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "The most memorable moments of the 2026 MLB season, from 2 stunning title runs to a lockout",
+       "link": "https://www.nytimes.com/athletic/7874088/2026/12/23/mlb-2026-season-memorable-moments/",
+       "summary": "From World Baseball Classic history to World Series history and everything in between, we have the top moments from 2026.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11084629/GettyImages-2302470687-scaled.jpg",
+       "time": "2026-12-23T11:10:17+00:00",
+       "id": "h63",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Meet Wake Forest’s Justin Kramer, the unlikeliest Rose Bowl coach: ‘How lucky am I?’",
+       "link": "https://www.nytimes.com/athletic/7883778/2026/12/23/justin-kramer-wake-forest-interim-head-coach/",
+       "summary": "Kramer has never even been a coordinator at the FBS level. Now he’s in charge of the No. 4 seed in the College Football Playoff.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22113933/GettyImages-2306208754-scaled.jpg",
+       "time": "2026-12-23T11:10:16+00:00",
+       "id": "h64",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "NBA season live updates: Cooper Flagg, Mavs beat Warriors; Jaylen Brown chimes in on Nike",
+       "link": "https://www.nytimes.com/athletic/live-blogs/nba-news-scores-schedule-christmas-games-2026/0Qy7oFukjeL5/",
+       "summary": "Follow along for all the latest on the NBA's Las Vegas expansion, the Kevin Durant and Nike fallout and Tuesday's games.",
+       "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/0Qy7oFukjeL5_EqCD7zcbnZyS_1440x972.jpg",
+       "time": "2026-12-23T11:09:00+00:00",
+       "id": "h65",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Laiatu Latu is finishing strong for Colts. Will they pick up his fifth-year option?",
+       "link": "https://www.nytimes.com/athletic/7884717/2026/12/23/colts-laiatu-latu-fifth-year-option/",
+       "summary": "The 2024 first-round pick has been a rare bright spot on Indianapolis' defense as it heads into a rebuild this offseason.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22204113/GettyImages-2309195631-scaled.jpg",
+       "time": "2026-12-23T11:07:13+00:00",
+       "id": "h66",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Fantasy football team matchup rankings for playoff Weeks 16 and 17",
+       "link": "https://www.nytimes.com/athletic/7884234/2026/12/23/fantasy-football-playoffs-team-matchup-rankings-strength-of-schedule/",
+       "summary": "Do you have tough start/sit decisions? Wondering who to add for final rounds of the playoffs? Jake Ciely's team matchup rankings can help.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22174005/2026-12-20T174635Z_1775690198_MT1USATODAY30634807_RTRMADP_3_NFL-JACKSONVILLE-JAGUARS-AT-HOUSTON-TEXANS-scaled.jpg",
+       "time": "2026-12-23T11:04:43+00:00",
+       "id": "h67",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "MLS offseason team needs: What all 30 clubs must do before 2027 sprint season",
+       "link": "https://www.nytimes.com/athletic/7883540/2026/12/23/mls-offseason-team-needs-30-clubs-transfers-signings/",
+       "summary": "The sprint season wrinkle should change how MLS teams approach the winter, but all could use a boost — some far more than others",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/22232704/GettyImages-2286613570-scaled.jpg",
+       "time": "2026-12-23T11:02:52+00:00",
+       "id": "h68",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "LeBron's Nike? Ant's Adidas? Which shoe company has the best roster of stars?",
+       "link": "https://www.nytimes.com/athletic/7885254/2026/12/23/shoe-brands-nike-adidas-nba-stars-durant/",
+       "summary": "Nike has Michael Jordan. Adidas has Lionel Messi. But who has the best roster of ambassadors?",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23001811/GettyImages-2310271170-scaled.jpg",
+       "time": "2026-12-23T11:01:44+00:00",
+       "id": "h69",
+       "desk": "sport",
+       "source": "The Athletic"
+      }
+     ]
+    },
+    {
+     "name": "Sports Illustrated",
+     "site": "si.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.si.com/.rss/full/"
+     ],
+     "items": [
+      {
+       "title": "Week 16 Start ’Em, Sit ’Em Quarterbacks",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UUEdaMzhoY2U5N3U5U2VMd0hzZjdIVTA3YnJHLVZpdmFUTm5VSWtiZVcxb3BtOUNrOWhPZDEwMU9IakhoWXc0UXdCZFd3d1NMMHBlMWdlS0NuWUEwWGRFM1EzdVg1SHphREhaMXd4WEI?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T04:19:25+00:00",
+       "id": "h70",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Week 16 Start ’Em, Sit ’Em Running Backs",
+       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fVTFhR2xWUWRFWm9KalZkQnBpNEFwcEc4RVhBTFFKcTdHbHJhZFg3bkgxN1NfZU1FS1MxeGRsOGJqdUFqYnd4X0JqZU9ZYzJEcE10ZkU4alA4ektscjN2aFd5eWZEMXoza0kzaWJDRWI0QQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T04:18:04+00:00",
+       "id": "h71",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Week 16 Start ’Em, Sit ’Em Wide Receivers",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90UHBjWGlhOTd1ZkVNU3pjeHVvbTkzX0NWWW1oTmM2X28tcEdVWnJIQzRqelhfRzliaTZ3RzA4NndBS0FhWldDY2FncXdZNnp5aHZvTC1MNTlvQ2M2OVpkM0RoVmtRMWZXVzhwRFN0a2tGN3c?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T04:15:55+00:00",
+       "id": "h72",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Week 16 Start ’Em, Sit ’Em Tight Ends",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tUFh3ZTlrOTVMTzhVNEM1WTVkRGtpQmNsaTZJU2dLdS1zT0FKQXg0QzI3eHA0ekRRRmNfQTZ5ckpoN3JzTUtfQXBORUs5U3JNTUZjNmxLSDBxV0NVQ3ppREQzX3U5VERVMFF3RGxR?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T04:14:37+00:00",
+       "id": "h73",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Week 16 Start ’Em, Sit ’Em Team Defenses and Kickers",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NU2ZRZ2toV1pQRl9vamRWRmpoZWtfR0ZOUEZjTTZZRm1CMzdURUJhSlY3S05ZTnlseHl0bFRsempyTlZOTUh3blh6QnJPd0d3Ykw1eXN6Rjgtb1NmN3hiUFhCNlRKWVVNbjFGTHFKYUpUdVpxdkg4RklicFc?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T04:13:33+00:00",
+       "id": "h74",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Nick Loftin Could Be a Valuable Piece for the Royals Again in 2027",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWU0ydl9XVElkenc3LWVGQVNULXkwWWNTNHRwcjc2LTBmWUxqTzdVOGowTF9HakYxWlFvekRNVl92dmQybExqcWVXYjVjMk0zeFZXVVlnVVdTWms3ZnViWUZPMUpDOVExenl0UWphcVVFLWF0dTl2ZUd3S1NmcHF2aS1PMmxTZ2o4UUdwWVhMRlBJc3R6YlRCUjl3bGtYOEZXTWNkRTJMbkRyOUsx?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T03:42:52+00:00",
+       "id": "h75",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Bucks Had a Clear Reason to Promptly Part With GM Jon Horst in NBA Investigation Fallout",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWUpuTWNQbEVVZmVINElvTnE3bVNfRTdPaU5kWE5vcUZ2U1RHT1B5N1VGNzRXbGpwaVdLM0tLVkFtQkY1X2xOZ2hRbF9oZzJCVVZJakMtekduSDdwbkZoaE54Nmp3cHNjUjBWWFFXV3ZUVGlITnhDQ3MwVVBSc3N4QjNiM19oNFQ2dTQtQnFwU20zR3BxMjQ2d0dua0lGNFNNWDBpSE1LbzU?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T02:56:26+00:00",
+       "id": "h76",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Waymond Jordan's Latest Comments Speak Volumes About USC Trojans Culture",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHRQcGoyUlRXbEJqUjVYQzBzNkU5ZnVZR2c3LThZM2E3VnZEeTlheEp6bE5ubUpnbmtWNFNJdDFVS0ZvQXlMVWtjLXVnX1BrZF96WG83YUdNM01kRlZfOUVFYVowLXlYaW5CZExLemw2QVNLSU9Kb09ZSXJLQnl4VW1HRXBhek1IUjVTQWxwenBsTXZHSXRTQ2s0U2x0MXJQWFlCZVM2SQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-23T02:00:00+00:00",
+       "id": "h77",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      }
+     ]
+    },
+    {
+     "name": "The Hockey News",
+     "site": "thehockeynews.com",
+     "lang": "en",
+     "feeds": [
+      "https://thehockeynews.com/.rss/full/"
+     ],
+     "items": [
+      {
+       "title": "IIHF Responds To Hockey Canada Amid Jersey Dispute For World Junior Championship",
+       "link": "https://thehockeynews.com/news/latest-news/iihf-responds-to-hockey-canada-amid-jersey-dispute-for-world-junior-championship",
+       "summary": "The IIHF has released a statement in response to Hockey Canada after failing to reach a resolution over national team jersey rights.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/31c1ca04-c88b-4981-89cb-8d4433d180b1.webp",
+       "time": "2026-12-22T23:52:27+00:00",
+       "id": "h78",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Should The Boston Bruins Be Buyers Or Sellers?",
+       "link": "https://thehockeynews.com/news/latest-news/should-the-boston-bruins-be-buyers-or-sellers",
+       "summary": "The Boston Bruins have been in a slump for more than a month now, and the team's path to the playoffs is growing more difficult each day. Which direction should GM Don Sweeney take his team in?",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/575d8287-69f1-4dbe-8778-64967345a22d.jpeg",
+       "time": "2026-12-22T23:07:35+00:00",
+       "id": "h79",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "How Will The ‘Protect College Sports Act’ Impact NCAA Hockey?: The Hockey News Wraparound",
+       "link": "https://thehockeynews.com/news/podcast/how-will-the-protect-college-sports-act-impact-ncaa-hockey-the-hockey-news-wraparound",
+       "summary": "Chris Sinclair joins Emma Lingan and Michael Augello to discuss how the ‘Protect College Sports Act’ will impact college hockey on the women’s stage before Karine Hains joins to discuss William Nylander’s benching, Morgan Barron’s…",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/f7b807c9-50c2-4e8e-b338-6ce6867607a9.jpeg",
+       "time": "2026-12-22T20:54:22+00:00",
+       "id": "h80",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "NHL Jack Adams Award Rankings: Where Top Coaches Stand As Holiday Break Arrives",
+       "link": "https://thehockeynews.com/news/latest-news/nhl-jack-adams-award-rankings-where-top-coaches-stand-as-holiday-break-arrives",
+       "summary": "As the holidays approach, Andre Leal checks in on the NHL coaches who have the best chance at winning the Jack Adams award this season.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/37eaf4fc-7c83-404c-b0bb-98e329764b8e.jpeg",
+       "time": "2026-12-22T19:44:07+00:00",
+       "id": "h81",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "World Juniors 2027: One Prospect To Watch From Each Eastern Conference NHL Team",
+       "link": "https://thehockeynews.com/news/latest-news/world-juniors-2027-one-prospect-to-watch-from-each-eastern-conference-nhl-team",
+       "summary": "Tony Ferrari takes a look at the most intriguing NHL-drafted prospect to follow at the upcoming World Junior Championship from each Eastern Conference team.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/b1b9241e-bc07-483f-ae27-ca37f9837974.jpeg",
+       "time": "2026-12-22T17:59:36+00:00",
+       "id": "h82",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "'Once In A Lifetime Experience': Carter George Provides A Glimpse Of The Kings' Goaltending Future",
+       "link": "https://thehockeynews.com/news/latest-news/once-in-a-lifetime-experience-carter-george-provides-a-glimpse-of-the-kings-goaltending-future",
+       "summary": "While his NHL debut didn't go totally as planned, Los Angeles Kings goaltender Carter George provided fans with an opportunity to see what the franchise's future between the pipes could look like.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/ea3b64ab-638b-42dd-ae3b-39b45ff591b5.jpeg",
+       "time": "2026-12-22T16:33:04+00:00",
+       "id": "h83",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Morgan Barron's New Contract Is A Calculated Gamble For The Winnipeg Jets",
+       "link": "https://thehockeynews.com/news/latest-news/morgan-barrons-new-contract-is-a-calculated-gamble-for-the-winnipeg-jets",
+       "summary": "The 28-year-old has been enjoying a surge in offensive production this year, and signing him to a long-term pact at a very affordable number is a victory for Jets GM Kevin Cheveldayoff.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/bc1afd82-c2ac-4ceb-b08a-071c00a721d2.jpeg",
+       "time": "2026-12-22T15:43:23+00:00",
+       "id": "h84",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "What Needs To Change For The Maple Leafs In The New Year?: The Hockey News Morning Skate",
+       "link": "https://thehockeynews.com/news/latest-news/what-needs-to-change-for-the-maple-leafs-in-the-new-year-the-hockey-news-morning-skate",
+       "summary": "In this edition of The Hockey News Morning Skate, Eric Cruikshank and Michael Traikos break down the decision for Toronto Maple Leafs head coach Jim Hiller to bench William Nylander, what the Maple Leafs need to focus on improving after…",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/734fc65f-55f0-43c5-bc68-1e7961b9c4e5.jpeg",
+       "time": "2026-12-22T14:23:23+00:00",
+       "id": "h85",
+       "desk": "sport",
+       "source": "The Hockey News"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ai": {
+  "briefing": [],
+  "upcoming": []
+ }
+}
