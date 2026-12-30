@@ -1,0 +1,976 @@
+{
+ "desks": [
+  {
+   "id": "business",
+   "name": "Business & markets",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "site": "ft.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.ft.com/companies?format=rss",
+      "https://www.ft.com/markets?format=rss",
+      "https://www.ft.com/global-economy?format=rss"
+     ],
+     "items": [
+      {
+       "title": "How to thrive in volatile markets",
+       "link": "https://www.ft.com/content/6a94a2ee-cba9-410a-ad85-e7d09ef7e2d9?syn-25a6b1a6=1",
+       "summary": "Stoicism, diversification and taking a long view can all help",
+       "image": null,
+       "time": "2026-12-30T11:00:03+00:00",
+       "id": "h1",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Tech investors power record year for sports team takeovers",
+       "link": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+       "summary": "Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption",
+       "image": null,
+       "time": "2026-12-30T11:00:03+00:00",
+       "id": "h2",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "FirstFT: 2028 campaign impact of Trump’s Cuba strikes",
+       "link": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+       "summary": "Also in today’s newsletter: big year for large hedge funds",
+       "image": null,
+       "time": "2026-12-30T09:51:29+00:00",
+       "id": "h3",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+       "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+       "summary": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
+       "image": null,
+       "time": "2026-12-30T09:21:58+00:00",
+       "id": "h4",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "UK house prices fell this year for first time since 2023, says Nationwide",
+       "link": "https://www.ft.com/content/f74a379d-8591-478a-a71c-1516867e243e?syn-25a6b1a6=1",
+       "summary": "Higher mortgage rates and weak consumer confidence hit property market",
+       "image": null,
+       "time": "2026-12-30T08:42:41+00:00",
+       "id": "h5",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Five simple ways to reset your finances in 2027",
+       "link": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1",
+       "summary": "Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends",
+       "image": null,
+       "time": "2026-12-30T05:07:42+00:00",
+       "id": "h6",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
+       "link": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1",
+       "summary": "Investors worry that advances in AI and quantum computing could leave wallets open to attack",
+       "image": null,
+       "time": "2026-12-30T05:00:24+00:00",
+       "id": "h7",
+       "desk": "business",
+       "source": "Financial Times"
+      },
+      {
+       "title": "What drives Cuba’s economy?",
+       "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+       "summary": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
+       "image": null,
+       "time": "2026-12-30T05:00:24+00:00",
+       "id": "h8",
+       "desk": "business",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "name": "Wall Street Journal",
+     "site": "wsj.com",
+     "lang": "en",
+     "feeds": [
+      "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml"
+     ],
+     "items": [
+      {
+       "title": "Genmab, Long in Big Pharma’s Shadow, Charts Its Own Path",
+       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXhVdzhSS2VNTS1mbzRQQzlxRkRnNHVibjAzMjBCVUVUdEh5NzRlUnl3aE5NcHhtRU52WUhRWFBLTVFFTF9qUE1Mc1pyVkZ2Z25ZMlJLZVlyaEhOanZoeld0WFF6TTJTc0NUY0pJSFVNQ1JaUHlCWlVmUlpucVpjY0oxem1EOThtQ2duNkdxMkhJalBWbTRHOGY4YUI?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T11:10:07+00:00",
+       "id": "h9",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FGRkF1bXdnNG9wbWxxZE93c1ExSVFKdkxrVkQwY1RBSHZrT2lpbTRaTnNjMGVwd0hOa3BSSzU5NWFPUnBGN18tZXVIeENaNmIwYUN2b2lnb0VYckdyQ2pfelctb2FYY2puVVNGYldrRC1QT21xSkE0eDREYjBEdnJNU19tVXpKQVVxV21xcWc0TlNZNUwxc2dnMA?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T11:09:00+00:00",
+       "id": "h10",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Reckitt Benckiser to Pay Up to $425 Million to Settle Baby-Formula Lawsuits",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTWVSZmVTRzdFSFpPemFTdnBVX1N6QTdSa2VSY2tLdFNtbjFHSExxSlctdU5CUEZOdkdadzVhOXlBS2hRRUhHOG4zZXhzcHc1WUNxNXVxRlpfLURTRzBBRi1ueU1iZ0gxdG8tN1hoMzBBbF90cHdDVTg0NVdsZkFaUjllaExDVllSMV9fNnFkMmRpbUFodnZJN0ttVmJBR0p0WGY0WUFMeElLdktBMEdVRm53?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T10:50:45+00:00",
+       "id": "h11",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbjRSN2JmNE5feWFWR28zWktua1YwUF9mZ3RQUkJFempHSnIteW16OVZpRVdKUzlWZFZ0cGVzWVVTZC1ITzZHWGkwM204WWN6X09FbXVpRElSQ1Z5bm0zNzNXdjh4ZlFJd25icnZuRk9CWUFvbkU5Y0lKVmMzX3Y3RHFaRXJyWHdjdFRuM21mZHRSNGZtWEkxQ3A3YWttR0MzNjllMnk3NU5oV3hJUV9xRzlwd3FhMi1Lclc2eTRR?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T10:32:54+00:00",
+       "id": "h12",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "U.S. Dollar Strengthens to Nearly 22-Month High",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNFFYVVVQOThEelVFSjIzUXJyczk0N2ZxdlJzblRtMHFTR2pwV1FHUjhjQXgzY1JQbi1WS25GTEZiMDYzMFhfSGx4UUtqaFg4cm10NkJtR1hxZ1drNkxSbUVFaFU4RTAyYU1mYy1FTFFORFc0b3BWak54SXRJdzZKSFZ1Nk9RYnlNOVpWMg?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T09:40:00+00:00",
+       "id": "h13",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORjhqVXNDNVVZRElOQmNMcW1lUTNYcXViV3VMMGMweUZKZy12ckFrS0lmUDloZlFzQUdDdEQ3bS1BZks5RTgxa1ZiS2hhX2lFZFZTMEZ5OU9oYWJGVUtFQXR6WUo4R2lUVkRZT1AwNWsyMlNUb05ubXpaWksxTkJhcHhycjhua2hfRU5uSEZYUmRCc09RbkV2X3BDVUV3V0U?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T09:31:00+00:00",
+       "id": "h14",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Print Edition | Wall Street Journal",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00aTN1U2RVTjQwSkExd2NMWXFJLWtCUDVWWVQ3TlJ1UEY1bkYtRmxqUURMcnpJZ1plYXBibFZvUGxQYXlvNVB5bzlqcXNWbkUwQV9oOWlocEk0UHNrRWpGMGVEdFZ6bjFTR0pYQWpuYXQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T09:20:27+00:00",
+       "id": "h15",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      },
+      {
+       "title": "Karen Renaud",
+       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tQjI5eEkxX3R3T0l1RWo3aVJwVTFTYm01SHk5VmpqdlYycjdMa0ZLd0ZPNlRybGVMemFVM0d0VzdkNm9ZdWFfZU1IZjktNUowNUF6M2RVNA?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T09:20:27+00:00",
+       "id": "h16",
+       "desk": "business",
+       "source": "Wall Street Journal"
+      }
+     ]
+    },
+    {
+     "name": "Les Echos",
+     "site": "lesechos.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://syndication.lesechos.fr/rss/rss_une.xml"
+     ],
+     "items": [
+      {
+       "title": "« Démocratiser la création de richesse » : Aliko Dangote réinvente le capitalisme africain",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVzhya1dSdkQ4RnBWYmNsUTVvODhvSENZLThCM2hMam9TbU9HZlJacHI2cEZqa1BQNmlxenJuVUNYUkxnd2wxdTQ0cFMtMF9CTkVTUWViYUg3dndPb1Z4NzhKeS13RFlud2M3OWFCbXh1NEFZZHFSY1c4MzJKa0FqRWRJYW5ad0dHYWwxYUoyclZPLTVVYUg3YW5TeGY4X1EybmFNdzlhcWhfS3RMYWg3Zjl2eGUxYmwweHZFdm9DbVAyUTBmWWVIOGVKMjZZU2h2QjJFSG5B?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T11:30:09+00:00",
+       "id": "h17",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "« Humainement, je ne peux plus tenir la charge » : le blues des gardiens de la cybersécurité traumatisés par les attaques IA",
+       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOa0F6WUxwNlFDSERuV2U4RS05Y3RlNWFXblMzWERPWUlNdnFZUnN5cjUzZ2IzVmVnc09PWjZLYzY4TlJWTmZsZ3ZXNGtoc01CUjlwVlNFYndXeDVCeHpueHpmU1pvYWYyNUpwd3JtU2NNTGlBQV95RjZuVHFxTl9sU0I2VU1yakRnTVRBYVBlTnhlcDNHV1NiOVA4eEo5N1dULXZnbUd0LWw4Mi1WdEJKWk1JTkxtR1hfRlJUR3FpblpzbThabU1wU1IwcTZRWDBSdjVYLXM3RmFIb1E4S2xySzNyTWVvNkgzdDVOUE1nQmtyZFdXX1RtcTZ1WFdkZU0?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T11:28:13+00:00",
+       "id": "h18",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Frappes à Cuba : ces 61 parieurs un peu trop chanceux soupçonnés de délit d'initié",
+       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeGhXNlNwemhWVFgwOGx6MWkzUzJlejFQYWpJQUh2V1BxcGxsT0RRR2k5REJSQlREYnhtUFNyTEtDMXJwc2dpZkI0U1lFaWo2SFhBRzJFS3RlX1lqYUk3eXFJb1dsQ0ZmTVJiOUh4MnpsZ3oyY3A0TVMwT3dKdVhzdE52NnVFYlVXbmh4eF9ScnZkWTBFcmtkbzhmNWgwSWpackJRMzRIeWFNdWRCcG5MYlJvbHpLQVpUQ3hpRjhGTktob0NNTTJaRG1HSFdUNHkzaURKMlhpUWRGM3V1WmNJ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T11:18:28+00:00",
+       "id": "h19",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Cours négatifs, records de prix : la folle année du marché français de l'électricité",
+       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaHZJYzU0QnhLNl9KbHBISUdlY01XcGJxOU94RkpieFVLQW9TSnZDZEFhWEcyeUZqZVVSQ1RCYXBNSFpaaGhYRGR4N2NxVDdBalhWd0F4SGlhV0EtazF3ZlpHTXFIdURFdlI2ZkY2LTV0b0FQM29zSkZtdFhHckFlVHhhTXRWbXF5dzdhOWRZMzdaSDVPMjB1eWRWSEVhTWNFMWZhRVozbnVDbUI0d1J0Rko0VXhpV1B6SDI1dkdrTk5sYUlBSGc4NnJ0WnhMc28wVnZkbFpMdVJVXzJ0VXFlUVNHQmRNeU85?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T11:07:04+00:00",
+       "id": "h20",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Avec son nouveau robot, Temano veut s'ancrer dans les travaux sous-marins",
+       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUlQanozOXdpa1hhdldVZFRkZ1ZQR0lCMWZxZTJIaDJzNVBjcW5rbVhnOXBjd3g4ZXVCVE5QYTZ3eWpyWVFlcmNTcGFnZXZPQTlXSXFRQkJvT29rdWVVQ3gxTjktN1BILUx6YS1sNTgyYWZxbVZyc1UtQ3F6NDEtZFFiV2Z3NmJMcEtVcUM2Nmw4cVlsMEpuc0Q1VnBzSzJUbE52bXBudURiYjFNYzVSdFlVUzVleGRXWkNGLWpwQ1lfZw?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T11:00:08+00:00",
+       "id": "h21",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Sur le Plateau de Saclay, une filière pour valoriser l'urine en fertilisant agricole",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLUp5ZkJ6RFVVM2V1TEJtd3ppQVlnM3BFR3dVNGluRXo2Z2NGdk1xRWdKOTRENnJoVy1Vd2U1YmVSOEdZRnNhbHhLTFdxUjE3aW9tbU1wYUsyOVFlQVdMX3FIZ1NqUExuTEppQXFNLTRFakVubUFiVzgtYm54cnFwelFoZ0J4T1c1VHozWER0c2VYYzJIY2hhdEkzNjg4c3F3aDRUSjV3X2RMaGZpMk1Qd2FlQnZYakttb2k0WnZYNkNfZGloN0tQb0piM3lFWGhheS1EUVp2aw?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T10:52:08+00:00",
+       "id": "h22",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "« A Noël, les enfants chantent, et vous êtes là, à essayer de ne pas pleurer » : privés d'eau, de lumière et de chauffage, les habitants de Kiev à l'épreuve d'un cinquième hiver de guerre",
+       "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQQ05Wb2JYMjVqcUpROE5YRUNzTUVJQjZzcHlMNWYyNkE5RFNTT2V3VVNYYzNIWjZ6UVUxRDdwbUQxVW5ycFRybkNWQ3JZV3lPVHdmcHJnNkg0MXh1VTM3SUJuMTA2NWFHVWVuaWFQSXZvZVlJWS1wbFdqZmZkTmRFWHR2YmR3ZDJoZFh1bU42SmY0aGdrV042Wjh3ZnAtXzI5V0JZajZmTGNsVzNzR0tqUk4xd1ZNMVdxdWFrdFNkSkVYb1hfVW01S0F6RW5BcElyeE8ybXh6RW5OUk9hdDVmZ2ZGMEl4R2h5b3ZxYkJXUFpFWmpfcEx2Z1FXd0NBRlNrTWNSQ0tCeks0OVl3VC13eENyZDRqd2JreWdvSXpZOUNGeFVwbUlybzlrSzlfQWx3bEZvbXF0MDFFZWZWanpF?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T10:46:15+00:00",
+       "id": "h23",
+       "desk": "business",
+       "source": "Les Echos"
+      },
+      {
+       "title": "Michelin boucle 2026 par une quatrième acquisition dans les polymères pour se diversifier au-delà du pneu",
+       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZG9kVGUyYWNvQVdJOW9zaU1TVF9Ka0Q0Um04YmoyOFVtMC1uRF92VjNVSFNic2p0WURKV0ZOck1hc1lfanJtdU9Xc284b1pONU9ieWtKbXpFWW9LbF9BUmtCYjQ1bjNhZXk3UkZtVXNuVkQ0eGhpNm4teGhoaWw1SzVIbG1UQ3h4XzlBanhWbk1MVjZxaGt1TzBpSHM2ZmNsbjBwTXJKY0l6SE12eVB5VUR0Yktfb29PeXREZ3FWN2wwaFpzM3ZVV3BLejFDNXJUbTlMamVDYV91WHNBWDZJcklWbzlkN3Z6b0VqM0diUEhmMS1QSFU2Q212UjZwSlpuWDhWeXVNQ1Rjdw?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T10:43:51+00:00",
+       "id": "h24",
+       "desk": "business",
+       "source": "Les Echos"
+      }
+     ]
+    },
+    {
+     "name": "Challenges",
+     "site": "challenges.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://www.challenges.fr/rss.xml"
+     ],
+     "items": [
+      {
+       "title": "136 milliards de dollars pour 10 catastrophes climatiques : les chiffres inquiétants et sous-estimés d’une année 2026 hors normes",
+       "link": "https://www.challenges.fr/entreprise/green-economie/136-milliards-de-dollars-pour-10-catastrophes-climatiques-les-chiffres-inquietants-et-sous-estimes-dune-annee-2026-hors-normes_647840",
+       "summary": "Dans son 8e rapport publié ce week-end, l’association britannique Christian Aid a classé les dix catastrophes climatiques les plus coûteuses de l’année 2026. L’ONG souligne également que ces phénomènes continuent de se multiplier sous…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F67051.HR_0.jpg%3FVersionId%3D66EkNoHU.DGGajuR7A4ABuYpHyYbMMjX",
+       "time": "2026-12-30T11:30:00+00:00",
+       "id": "h25",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Cuba, l’heure de vérité pour Marco Rubio : et si un changement de régime à La Havane pesait sur son avenir politique ?",
+       "link": "https://www.challenges.fr/monde/cuba-lheure-de-verite-pour-marco-rubio-et-si-un-changement-de-regime-a-la-havane-pesait-sur-son-avenir-politique_647839",
+       "summary": "Après avoir été chargé par Donald Trump de peser sur l’avenir du Venezuela, le secrétaire d’État américain, fils d’immigrés cubains et « faucon » assumé, se retrouve au cœur de l’offensive contre le régime cubain. Un dossier qui pourrait…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F67052.HR_0.jpg%3FVersionId%3DC9Ok_1Yg9WTGLU.jDlU312ngOCKjdgDb",
+       "time": "2026-12-30T11:15:00+00:00",
+       "id": "h26",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Black Friday 2026 : comment le géant de la beauté Notino a expédié plus de 5 millions de commandes à travers l'Europe",
+       "link": "https://www.challenges.fr/partenaires/black-friday-2026-comment-le-geant-de-la-beaute-notino-a-expedie-plus-de-5-millions-de-commandes-a-travers-leurope_647838",
+       "summary": "Vendredi 27 novembre 2026, entre 21 h et 22 h. C'est dans ce créneau que le trafic de Notino a atteint son pic, au cours d'une journée qui s'est soldée par 326 973 commandes. Un record pour le distributeur européen de produits de beauté,…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2Fqimono-lipstick-2726989.jpg%3FVersionId%3DxLpd_TfWJKLZ6jOh_sT.nqys_hGofrkM",
+       "time": "2026-12-30T11:00:00+00:00",
+       "id": "h27",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Vacances au ski avec des enfants : ces stations qui multiplient les bons plans pour séduire les familles cet hiver",
+       "link": "https://www.challenges.fr/entreprise/tourisme/vacances-au-ski-avec-des-enfants-ces-stations-qui-multiplient-les-bons-plans-pour-seduire-les-familles-cet-hiver_647525",
+       "summary": "Séjour au ski. Rien de tel, pour attirer les parents, que de satisfaire les enfants. Les stations comme les hôtels ou les clubs l’ont bien compris. Petites attentions, activités ludiques… et parfois gratuites sont au rendez-vous.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66234.HR_1.jpeg%3FVersionId%3DI.qbuVoSjhrkupdWaWynOLmITzca7dZV",
+       "time": "2026-12-30T11:00:00+00:00",
+       "id": "h28",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Quel foie gras choisir pour les fêtes ? Quatre maisons françaises à connaître pour sublimer les repas de fêtes et régaler ses convives",
+       "link": "https://www.challenges.fr/luxe/quel-foie-gras-choisir-pour-noel-quatre-maisons-francaises-a-connaitre-pour-sublimer-les-repas-de-fetes-et-regaler-ses-convives_647579",
+       "summary": "Le foie gras est devenu un classique de Noël assez récemment. Canard ou oie, entier ou bloc, voici comment bien le choisir, et quatre maisons à connaître.",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F66424.HR_1.jpg%3FVersionId%3DKGnrn20Jcq4xheaCOS4uJ7BWDvnYoV7y",
+       "time": "2026-12-30T10:30:00+00:00",
+       "id": "h29",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Après une cession d’entreprise, placer la trésorerie de sa holding dans un contrat de capitalisation luxembourgeois",
+       "link": "https://www.challenges.fr/argent-et-placements/apres-une-cession-dentreprise-placer-la-tresorerie-de-sa-holding-dans-un-contrat-de-capitalisation-luxembourgeois_647837",
+       "summary": "La vente est signée, le prix est encaissé par la holding. Commence alors une question moins médiatisée que la cession elle-même, mais tout aussi lourde de conséquences : que faire de plusieurs millions d’euros de trésorerie logés dans une…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2Ftumisu-insurance-5238829.jpg%3FVersionId%3DsY5IRU5RNBQZuIEICxcSwL9PMldkc5KQ",
+       "time": "2026-12-30T10:00:00+00:00",
+       "id": "h30",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "PER et préparation de la retraite : ce qu'il faut comprendre avant de se lancer",
+       "link": "https://www.challenges.fr/partenaires/meilleurtaux-placement/per-et-preparation-de-la-retraite-ce-quil-faut-comprendre-avant-de-se-lancer_647651",
+       "summary": "La retraite se prépare rarement le jour où l'on y pense pour la première fois : entre le dernier salaire et la première pension, l'écart se creuse souvent plus qu'on ne l'imagine. Le plan d'épargne retraite (PER) permet de le combler à son…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2Fpexels-clement-proust-363898785-21624388.jpg%3FVersionId%3DXlNcSAkAwZ1o7HxctbzaZixzMLt7_hLw",
+       "time": "2026-12-30T09:00:00+00:00",
+       "id": "h31",
+       "desk": "business",
+       "source": "Challenges"
+      },
+      {
+       "title": "Les humains, des « attardés » bientôt remplacés par l’IA ? Ces propos choc du patron de l’intelligence artificielle de Meta",
+       "link": "https://www.challenges.fr/entreprise/tech-numerique/les-humains-des-attardes-bientot-remplaces-par-lia-ces-propos-choc-du-patron-de-lintelligence-artificielle-de-meta_647835",
+       "summary": "« L’IA sera meilleure que nous pour gagner de l’argent », a affirmé cet été Alexandr Wang, directeur de l’IA chez Meta, lors d’un séminaire de start-uppeurs de la Silicon Valley. « Nous sommes vraiment des attardés », a-t-il ajouté, selon…",
+       "image": "https://www.challenges.fr/_ipx/f_jpg&s_1200x630&enlarge_true/cha%2Fstatic%2F2026-12%2F67049.HR_1.jpg%3FVersionId%3D.WUuY_OnCmdCOquy32xPoOZ7StwH8E5g",
+       "time": "2026-12-30T08:31:00+00:00",
+       "id": "h32",
+       "desk": "business",
+       "source": "Challenges"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "World & politics",
+   "sources": [
+    {
+     "name": "New York Times",
+     "site": "nytimes.com",
+     "lang": "en",
+     "feeds": [
+      "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+      "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+     ],
+     "items": [
+      {
+       "title": "Le Pen’s Ascent in France Casts a Shadow Over the E.U.",
+       "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+       "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
+       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X.jpg",
+       "time": "2026-12-30T11:33:01+00:00",
+       "id": "h33",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Behind Trump’s Western Hemisphere Power Play",
+       "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+       "summary": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S.…",
+       "image": null,
+       "time": "2026-12-30T11:25:56+00:00",
+       "id": "h34",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "In a Ceaselessly Stormy Week, California Enters Its Messiest Stretch Yet",
+       "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+       "summary": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
+       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
+       "time": "2026-12-30T10:39:50+00:00",
+       "id": "h35",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+       "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+       "summary": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+       "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
+       "time": "2026-12-30T10:18:27+00:00",
+       "id": "h36",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+       "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+       "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+       "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
+       "time": "2026-12-30T10:17:27+00:00",
+       "id": "h37",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "He Helped Beat Back Heroin but Worries About the Next Drug War",
+       "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+       "summary": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
+       "image": "https://static01.nyt.com/images/2026/12/17/multimedia/int-portugal-drugs-promo/int-portugal-drugs-hzlb-mediumSquareAt3X.jpg",
+       "time": "2026-12-30T10:16:19+00:00",
+       "id": "h38",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+       "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+       "summary": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
+       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-dsa-cuba-01-zwft/30pol-dsa-cuba-01-zwft-mediumSquareAt3X.jpg",
+       "time": "2026-12-30T10:03:19+00:00",
+       "id": "h39",
+       "desk": "world",
+       "source": "New York Times"
+      },
+      {
+       "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+       "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
+       "summary": "At least nine regions of the country reported major power cuts as Russia tries to break the backs of cities by shutting off the heat and electricity.",
+       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-flbk/30int-ukraine-strikes-01-flbk-mediumSquareAt3X.jpg",
+       "time": "2026-12-30T10:03:04+00:00",
+       "id": "h40",
+       "desk": "world",
+       "source": "New York Times"
+      }
+     ]
+    },
+    {
+     "name": "Le Monde",
+     "site": "lemonde.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://www.lemonde.fr/rss/une.xml",
+      "https://www.lemonde.fr/rss/en_continu.xml"
+     ],
+     "items": [
+      {
+       "title": "Une partie du Brésil accablée par une étouffante vague de chaleur",
+       "link": "https://www.lemonde.fr/planete/article/2026/12/30/une-partie-du-bresil-accablee-par-une-etouffante-vague-de-chaleur_6826581_3244.html",
+       "summary": "Les fortes températures, situées entre 5 °C et 7 °C au-dessus des normales de saison, devraient durer jusqu’au 7 janvier. Le phénomène, dû à un blocage atmosphérique, est amplifié par le changement climatique et El Nino, particulièrement…",
+       "image": "https://img.lemde.fr/2026/12/23/158/0/6000/3000/644/322/60/0/3d303eb_ftp-1-5erted4mmumr-2026-12-23t162100z-1719320365-rc2rdpashrun-rtrmadp-3-brazil-weather-heatwave.JPG",
+       "time": "2026-12-30T11:30:05+00:00",
+       "id": "h41",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "L’Arménie choisit un groupe français pour concevoir la « Trump Route », un couloir commercial prévu pour contourner la Russie et l’Iran",
+       "link": "https://www.lemonde.fr/international/article/2026/12/30/l-armenie-choisit-un-groupe-francais-pour-concevoir-la-trump-route-un-couloir-commercial-prevu-pour-contourner-la-russie-et-l-iran_6826580_3210.html",
+       "summary": "Soutenue par Washington, cette voie vise également à relier l’Azerbaïdjan à son enclave du Nakhitchevan, ce qu’Erevan avait longtemps refusé mais accepte depuis la signature d’un accord avec Bakou.",
+       "image": "https://img.lemde.fr/2026/12/15/197/0/5500/2750/644/322/60/0/4e699f6_ftp-1-eyr136criimc-2026-12-15t145425z-2075253626-rc2e8pabncy6-rtrmadp-3-g20-summit.JPG",
+       "time": "2026-12-30T11:23:06+00:00",
+       "id": "h42",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
+       "link": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html",
+       "summary": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une régression…",
+       "image": "https://img.lemde.fr/2026/12/11/163/0/4724/2362/644/322/60/0/50fb0ef_upload-1-lvejnidb4zvo-mmagnin-lheure-de-verite-david-lisnard-2.jpg",
+       "time": "2026-12-30T11:00:02+00:00",
+       "id": "h43",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Boire de l’eau entre deux verres d’alcool permet-il d’éviter la gueule de bois ?",
+       "link": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/30/boire-de-l-eau-entre-deux-verres-d-alcool-permet-il-d-eviter-la-gueule-de-bois_6826576_6579630.html",
+       "summary": "Des pharmacologues japonais ont voulu savoir si le fait d’alterner verres d’alcool et verres d’eau épargnait les désagréments du lendemain.",
+       "image": "https://img.lemde.fr/2026/12/29/339/0/4074/2037/644/322/60/0/489a4b6_upload-1-1xpyy2bacsqb-alcool-sake-gueule-de-bois.jpg",
+       "time": "2026-12-30T10:40:40+00:00",
+       "id": "h44",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "« Dune. Troisième partie » sortira en Chine malgré la polémique autour du dalaï-lama et l’annulation de son avant-première",
+       "link": "https://www.lemonde.fr/culture/article/2026/12/30/dune-troisieme-partie-sortira-en-chine-malgre-la-polemique-autour-du-dalai-lama-et-l-annulation-de-son-avant-premiere_6826573_3246.html",
+       "summary": "Lors d’un entretien réalisé mi-décembre, la créatrice des costumes du film, Jacqueline West, avait évoqué le lien entre le chef spirituel tibétain et une robe portée par l’acteur principal, Timothée Chalamet.",
+       "image": "https://img.lemde.fr/2026/12/30/534/0/5522/2761/644/322/60/0/6c433f6_upload-1-7mp4c29hx7hd-afp-20261219-e2yw9vr-v1-highres-chinausentertainmentfilmdunepoliticstibet.jpg",
+       "time": "2026-12-30T10:06:16+00:00",
+       "id": "h45",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+       "link": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
+       "summary": "Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chaussures et linge de maison « ne faisant pas l’objet d’une collecte séparée par…",
+       "image": "https://img.lemde.fr/2026/12/30/244/0/1800/900/644/322/60/0/3262807_upload-1-kplb5qqhqogn-afp-20250722-67fu763-v1-midres-franceclothingtextilerecycling.jpg",
+       "time": "2026-12-30T10:01:01+00:00",
+       "id": "h46",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Un lot de saumon fumé vendu par Intermarché fait l’objet d’un rappel en raison d’un risque de listériose",
+       "link": "https://www.lemonde.fr/societe/article/2026/12/30/un-lot-de-saumon-fume-vendu-par-intermarche-fait-l-objet-d-un-rappel-en-raison-de-la-presence-possible-de-listeriose_6826570_3224.html",
+       "summary": "Vendu sous la marque « Capitaine Cook » dans toutes les enseignes du magasin en France, le lot a été commercialisé entre le 2 et le 18 décembre.",
+       "image": "https://img.lemde.fr/2026/12/30/241/0/6000/3000/644/322/60/0/fa9eefb_upload-1-tnq2c4qf7l6h-afp-20261012-d32a868-v1-highres-franceeconomyretailfoodcyber.jpg",
+       "time": "2026-12-30T09:57:22+00:00",
+       "id": "h47",
+       "desk": "world",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Allemagne : le bilan de l’effondrement d’un immeuble à Leverkusen s’alourdit à huit morts, une enquête a été ouverte contre un habitant",
+       "link": "https://www.lemonde.fr/international/article/2026/12/30/allemagne-le-bilan-de-l-effondrement-d-un-immeuble-a-leverkusen-s-alourdit-a-huit-morts-une-enquete-ouverte-contre-un-habitant_6826569_3210.html",
+       "summary": "L’homme de 56 ans est soupçonné d’avoir provoqué une explosion. Mais « la cause exacte de l’effondrement de l’immeuble tout comme les circonstances et les mobiles éventuels restent encore à éclaircir », selon la police.",
+       "image": "https://img.lemde.fr/2026/12/28/1128/0/8256/4128/644/322/60/0/1cbd7c7_ftp-1-bcifjmja8cdg-afp-e3hp498.jpg",
+       "time": "2026-12-30T09:02:12+00:00",
+       "id": "h48",
+       "desk": "world",
+       "source": "Le Monde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "defense",
+   "name": "Space & defense",
+   "sources": [
+    {
+     "name": "Payload",
+     "site": "payloadspace.com",
+     "lang": "en",
+     "feeds": [
+      "https://payloadspace.com/feed/"
+     ],
+     "items": [
+      {
+       "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T07:14:31+00:00",
+       "id": "h49",
+       "desk": "defense",
+       "source": "Payload"
+      },
+      {
+       "title": "Top 5 of 2026: Satcom",
+       "link": "https://payloadspace.com/top-5-of-2026-satcom/",
+       "summary": "The launch crunch and orbital data centers may have hogged the space spotlight this year, but satcom had a big 2026 of its own. The post Top 5 of 2026: Satcom appeared first on Payload .",
+       "image": "https://payloadspace.com/wp-content/uploads/2026/07/Screenshot-2026-07-27-at-10.09.52-PM-200x200.png",
+       "time": "2026-12-29T13:30:00+00:00",
+       "id": "h50",
+       "desk": "defense",
+       "source": "Payload"
+      }
+     ]
+    },
+    {
+     "name": "Tectonic",
+     "site": "tectonicdefense.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.tectonicdefense.com/feed/"
+     ],
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "sources": [
+    {
+     "name": "L'Équipe",
+     "site": "lequipe.fr",
+     "lang": "fr",
+     "feeds": [
+      "https://dwh.lequipe.fr/api/edito/rss?path=/"
+     ],
+     "items": [
+      {
+       "title": "Des clous sur les routes espagnoles contre les cyclistes",
+       "link": "https://www.lequipe.fr/Respire/Tendances/Actualites/Des-clous-sur-la-route-et-des-tags-go-home-les-cyclistes-pros-et-amateurs-crispent-la-population-en-espagne/1753678#at_medium=RSS_feeds",
+       "summary": "",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-12-30T11:05:00+00:00",
+       "id": "h51",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Découvrez les trois épisodes de la série «Luis Enrique : vous ne pouvez pas comprendre !»",
+       "link": "https://www.lequipe.fr/serie/luis-enrique-vous-ne-pouvez-pas-comprendre/#at_medium=RSS_feeds",
+       "summary": "",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-12-30T11:03:00+00:00",
+       "id": "h52",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Manchester City est-il meilleur avec ou sans Rayan Cherki ? Ce qu'en disent les statistiques",
+       "link": "https://www.lequipe.fr/Football/Actualites/Manchester-city-est-il-meilleur-avec-ou-sans-rayan-cherki-ce-qu-en-disent-les-statistiques/1753828#at_medium=RSS_feeds",
+       "summary": "Même s'il reste apprécié par ses supporters, Rayan Cherki dispose toujours d'un temps de jeu inégal avec Manchester City. Alors que son équipe affronte Everton ce mardi soir (21h15), quel est le bilan des Citizens avec et sans le meneur de…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/rayan-cherki-ici-avant-le-match-contre-le-psg-p-lahalle-l-equipe/1500000002693081/0:0,1500:1000-828-552-75/92aad.jpg",
+       "time": "2026-12-30T11:02:39+00:00",
+       "id": "h53",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Comment Luis Enrique a imprimé sa marque au PSG",
+       "link": "https://www.lequipe.fr/explore/video/l-equipe-explore-serie-video-vous-ne-pouvez-pas-comprendre-episode-2-catastrophique/20248374#at_medium=RSS_feeds",
+       "summary": "",
+       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+       "time": "2026-12-30T11:01:00+00:00",
+       "id": "h54",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Votre équipe type de l'année en Top 14 : Toulouse et l'UBB en force",
+       "link": "https://www.lequipe.fr/Rugby/Actualites/Votre-equipe-type-de-l-annee-en-top-14-toulouse-et-l-ubb-en-force/1753827#at_medium=RSS_feeds",
+       "summary": "En cette fin d'année 2026, les internautes de « L'Équipe » ont élu leur équipe type de l'année en Top 14. Le Stade Toulousain, champion sortant, et Bordeaux-Bègles, huitième de l'exercice 2025-2026 et actuellement 4e du Championnat, sont…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/louis-bielle-biarrey-thomas-ramos-et-antoine-dupont-lionel-hahn-alain-mounic-l-equipe/1500000002693079/0:0,1500:1000-828-552-75/4f4cb.jpg",
+       "time": "2026-12-30T10:59:38+00:00",
+       "id": "h55",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "« Pendant deux semaines, je n'ai parlé à personne » : Matthieu Jalibert était « limite en dépression » après la Coupe du monde 2023",
+       "link": "https://www.lequipe.fr/Rugby/Actualites/-pendant-deux-semaines-je-n-ai-parle-a-personne-matthieu-jalibert-etait-limite-en-depression-apres-la-coupe-du-monde-2023/1753825#at_medium=RSS_feeds",
+       "summary": "Invité du podcast Joli Mindset, Matthieu Jalibert a évoqué l'après-Coupe du monde 2023. Les semaines qui ont suivi l'élimination de l'équipe de France par l'Afrique du Sud ont été très compliquées à vivre pour le joueur de l'UBB.",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/matthieu-jalibert-a-mis-du-temps-a-digerer-la-defaite-contre-l-afrique-du-sud-en-quarts-de-finale-de-la-coupe-du-monde-f-faugere-l-equipe/1500000002693077/0:0,1999:1333-828-552-75/0ce73.jpg",
+       "time": "2026-12-30T10:56:33+00:00",
+       "id": "h56",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Un groupe d'investisseurs avec Ronaldo et Roberto Carlos prennent le contrôle d'un club de D2 brésilienne",
+       "link": "https://www.lequipe.fr/Football/Actualites/Un-groupe-d-investisseurs-avec-ronaldo-et-roberto-carlos-prennent-le-controle-d-un-club-de-d2-bresilienne/1753824#at_medium=RSS_feeds",
+       "summary": "L'Inter de Limeira, club de D2 brésilienne, est désormais contrôlée par Inter Holding Ltda, un groupe d'investisseurs dont Ronaldo et Roberto Carlos font partie. Le club de São Paulo devrait recevoir près de 76 millions d'euros sur les dix…",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/ronaldo-et-roberto-carlos-font-tous-les-deux-partie-du-groupe-d-investisseurs-qui-controle-l-inter-de-limeira-f-faugere-l-equipe/1500000002693072/0:0,2000:1333-828-552-75/974cb.jpg",
+       "time": "2026-12-30T10:50:16+00:00",
+       "id": "h57",
+       "desk": "sport",
+       "source": "L'Équipe"
+      },
+      {
+       "title": "Earvin Ngapeth sous le maillot de Tours, un effet considérable sur la visibilité de l'Alterna Volstar",
+       "link": "https://www.lequipe.fr/Volley-ball/Article/Earvin-ngapeth-sous-le-maillot-de-tours-un-effet-considerable-sur-la-visibilite-de-l-alterna-volstar/1753743#at_medium=RSS_feeds",
+       "summary": "Forfait sur blessure, la star de Tours Earvin Ngapeth sera tout de même présente ce mercredi lors du choc contre Poitiers, délocalisé à l'Arena d'Orléans. Sa notoriété est un atout essentiel pour son club et pour le Championnat.",
+       "image": "https://medias.lequipe.fr/img-photo-jpg/earvin-ngapeth-a-rejoint-tours-et-le-championnat-de-france-jusqu-en-2028-a-mounic-l-equipe/1500000002692816/5:125,1730:1275-828-552-75/39b15.jpg",
+       "time": "2026-12-30T10:48:00+00:00",
+       "id": "h58",
+       "desk": "sport",
+       "source": "L'Équipe"
+      }
+     ]
+    },
+    {
+     "name": "The Athletic",
+     "site": "nytimes.com/athletic",
+     "lang": "en",
+     "feeds": [
+      "https://www.nytimes.com/athletic/rss/news/"
+     ],
+     "items": [
+      {
+       "title": "Cooper Flagg's 'legend is rising.' His eye-popping December will be a month to remember",
+       "link": "https://www.nytimes.com/athletic/7897820/2026/12/30/cooper-flagg-win-mavericks-heat-december/",
+       "summary": "Flagg fought through an arm injury to notch a triple-double and lead the Mavs to a win, capping a spectacular December.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30023241/GettyImages-2312210149-scaled.jpg",
+       "time": "2026-12-30T11:31:24+00:00",
+       "id": "h59",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Quinn Hughes on his hockey inspirations, brother Luke and a message to Wild fans",
+       "link": "https://www.nytimes.com/athletic/7896909/2026/12/30/wild-quinn-hughes-luke-contract/",
+       "summary": "It has been impressive how both Hughes and the Wild have not let the superstar’s looming contract status become a distraction.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29191017/2026-11-07T010539Z_688668700_MT1USATODAY30293429_RTRMADP_3_NHL-SAN-JOSE-SHARKS-AT-MINNESOTA-WILD-scaled-e1798589445294.jpg",
+       "time": "2026-12-30T11:31:06+00:00",
+       "id": "h60",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Chiefs haven't had a big run in 2 months. Here's what they're doing instead",
+       "link": "https://www.nytimes.com/athletic/7896841/2026/12/30/chiefs-run-game-kenneth-walker-patrick-mahomes/",
+       "summary": "Here's how the Chiefs' run game — and running back Kenneth Walker III — have changed over the course of this season.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29180037/GettyImages-2311940323-scaled.jpg",
+       "time": "2026-12-30T11:30:39+00:00",
+       "id": "h61",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Chicago Bears' reasons for optimism and pessimism ahead of the NFL playoffs",
+       "link": "https://www.nytimes.com/athletic/7896837/2026/12/30/bears-nfl-playoffs-optimism-pessimism/",
+       "summary": "The Bears have shown they’re good enough to make a Super Bowl run but also vulnerable to an early playoff exit. Let’s explore the debate.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29162419/GettyImages-2311697669-scaled.jpg",
+       "time": "2026-12-30T11:30:36+00:00",
+       "id": "h62",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Behind Jameis Winston, Giants weigh options for quarterback depth",
+       "link": "https://www.nytimes.com/athletic/7897522/2026/12/30/giants-jameis-winston-jake-haener-quarterback-mccarthy/",
+       "summary": "Also looking at how the team needs to recover on a short week after a brutal game, the kicking situation and more.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29222605/2026-12-13T183828Z_1062955845_MT1USATODAY30584211_RTRMADP_3_NFL-NEW-YORK-GIANTS-AT-SEATTLE-SEAHAWKS1-scaled.jpg",
+       "time": "2026-12-30T11:30:09+00:00",
+       "id": "h63",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Your CFP quarterfinals primer, plus the blockbuster AD-for-Draymond deal",
+       "link": "https://www.nytimes.com/athletic/7897757/2026/12/30/cfp-quarterfinals-preview-the-pulse/",
+       "summary": "This is The Pulse, The Athletic's daily newsletter.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30004107/GettyImages-2304659894.jpg",
+       "time": "2026-12-30T11:20:21+00:00",
+       "id": "h64",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "The angst of Wake Forest fans, from 'euphoric' to 'devastation' in the midst of magical season",
+       "link": "https://www.nytimes.com/athletic/7896388/2026/12/30/wake-forest-fans-jake-dickert-rose-bowl/",
+       "summary": "“It took me about a week to work through grief, devastation, sorrow, everything,” said Wake Forest fan Julie Griffin.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/29134838/GettyImages-2310073414-scaled.jpg",
+       "time": "2026-12-30T11:11:21+00:00",
+       "id": "h65",
+       "desk": "sport",
+       "source": "The Athletic"
+      },
+      {
+       "title": "Blackhawks' Ryan Donato reminds coach Jeff Blashill what he can do in the top six",
+       "link": "https://www.nytimes.com/athletic/7897674/2026/12/30/blackhawks-ryan-donato-scoring-blashill-loss-golden-knights/",
+       "summary": "Donato's line dominated against the Golden Knights, scoring both goals and putting up a 14-1 scoring chance differential.",
+       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/30003615/GettyImages-2312201438-scaled.jpg",
+       "time": "2026-12-30T11:10:37+00:00",
+       "id": "h66",
+       "desk": "sport",
+       "source": "The Athletic"
+      }
+     ]
+    },
+    {
+     "name": "Sports Illustrated",
+     "site": "si.com",
+     "lang": "en",
+     "feeds": [
+      "https://www.si.com/.rss/full/"
+     ],
+     "items": [
+      {
+       "title": "Week 17 Start ’Em, Sit ’Em Tight Ends",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DTmpuYWdpUXlQWDloUmxOSmp4VzBKMi1mNW4wR2E0cVJ5WmVqMGUxNVhWcXFwQm4wRG1MN1BKNGVNZFFSakZremNicXVBMGl4ZzFSbFY0ZlA4ME51aU1XR1ZEVGdOS0toQnpYaHRR?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T04:04:20+00:00",
+       "id": "h67",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Fantasy Football Week 17 Tight Ends to Start: Tyler Warren & T.J. Hockenson Leads the Way",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV1J5Z0pOTjhLb1dBLXJfcG1uZVJmZGE0Y2ZDQXNYRVp6dkpsMzVFdzJfdEp1NFVwY0ZHbzVZSGJQSHBwaTYwT2V3dnZPNml0c2ljOWVSZmIyNXlaM1h6U2F4OGJCSWlDX3pLNTVlZWZWNnRacXdEdkhBYXduWXM0cFpaNmNpZ0p1ZmFGenh1WHZzaTdvUnE4M24tSmNFanRpb0tiR1ZTSVFsRHlvWjV5bFFFbjUySGRjZU1ScG9OOEdpQnczcTlNNzJ6cHYyUQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T04:03:20+00:00",
+       "id": "h68",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Week 17 Start ’Em, Sit ’Em Team Defenses and Kickers",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5INDI2bk84Sk45VHRYZVVGakF0X0VINjIyZ2U1Tm10VFFxWUQ5eHhlR2dETzZPLWY1VXlZRWVNOWpkUHdxdGVfNXpBWHRNNm1XcUhHeVBHYmd1Y3hiOTdoeTl1dzFDUW5mNTFrT3hPcEZfN09PcHZkSmJGT20?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T04:03:08+00:00",
+       "id": "h69",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Cooper Flagg Makes MVP Statement Against Giannis Antetokounmpo as Mavs Beat Heat",
+       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOEtSMklRZnd0TnJzaHROWG5aQ1dNTzhCZUFzZ0gwSU4yQkVuYjBaQWJhN09fRXZKcXdqUjdRbUxTYTFVWXdBOU9yVFh2cHhVaENnZWoyWHZnMXpCZDlSNnVvX2JMYjNCT3o3ZVp6YmtfQ25LNjNUM1lZcVl2ZHlxQm5HY2laREk3RC15Qk9uQ0hFUzQtcjM5Q2ZKNk1SZVh5TmpKcTVmdFZZOXJZOUdsajRPOTZ6dGVBTnpNMHdQNVBnMGNvV3hpLS1uNEpmNWc?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T03:49:41+00:00",
+       "id": "h70",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "No. 18 Miami Survives NC State's Three-Point Barrage, Adding First Win in Conference Play",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNG9LeW5SYTE2bE5xQmx2c2lTSWlWamFOUXlzdGJQX3d3RGpFb3AxSGQ3eTJGZmVoT1pSQ0htaGxQUTVGbTdwNXNobE9oa2YtWU5jZE9vZlZwX3hCWUZKQldhRk9IQkR6WTBsUV9hZkdYVjY0TVZ4d0RIR2ZxR0FCSC00N0dNZFlCSi0tSUpWMGRLRkFHMlRIbEhUMDhTeGloMzFpSTNzTEp4NXpQU1EwV3NvOU1qRnVuWW9HTW92bXQxNVNkS1BndA?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T03:39:21+00:00",
+       "id": "h71",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "No. 25 Nebraska Women's Basketball Falls Short Against No. 16 Washington",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeExRRWkzT3dMLUc3UDcxbzAwTGxmNmZ1bkd2ZF9mT0RpYVc5WjdMN2pJZEJvZ0k2ZHdOdDNuUXI0d2N6MFdYLUdzczJSN0dyVDBBYmpOR18tX1V5QVRHRjU2RXRGelMyUHpyUXJUOVBmeXdxcVlDUVBUa0RURWpMSUdPUjNJcXF2eGJZWFllOXF5T3drSDFpQVE3TC1fblktZGdrWE1NaG5FdlN6aVhCcEh6VldUTHhEaDZiOTAzZw?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T03:08:49+00:00",
+       "id": "h72",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "3 Instant Takeaways from MSU's Impressive Showing vs. Penn",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdDRuazFocXRsQk4tb1F1Vm5NdlhXbFlOUjl6WGhhWFg3SW9CX3Foc0s2NXE0UUw1VEhLYWtDeE9CanVzbVFzNGM4TUR3Slh3VUpqOHNod2hra3d4SzVpaVlLNW9OM3YwQ3pxdU55SGVGUlJzQV9pZ2plc0FPRFhrUGExMmxuTV9wZmZPTE44dzd3aTBCR0dIUi1aY0VRd2ZIczlGV1E0bGE?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T03:07:34+00:00",
+       "id": "h73",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      },
+      {
+       "title": "Nine-Game Win Streak Snapped as Syracuse Stalls in 67-53 Loss at Florida State",
+       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWtLTmJZeW5fSFVmem5DaVpXYURmMGZIdEtEN0pYVFNYSEdYaVNydmVzUmdYWWZUVVBYZ1UxcGVDZTE5SVJyOThFdDZldHFnX1JpZnFNbVNfT3l4YWlvQ0dJRWVZX1JUS0NVT29nZElSLTVqMEZWVUxjSVZKa08tUHZmZHVXOWFCM0xva3NDaDdLUTh0WVBJSQ?oc=5",
+       "summary": "",
+       "image": null,
+       "time": "2026-12-30T02:11:34+00:00",
+       "id": "h74",
+       "desk": "sport",
+       "source": "Sports Illustrated"
+      }
+     ]
+    },
+    {
+     "name": "The Hockey News",
+     "site": "thehockeynews.com",
+     "lang": "en",
+     "feeds": [
+      "https://thehockeynews.com/.rss/full/"
+     ],
+     "items": [
+      {
+       "title": "Canada's William Lacelle Delivers Inspirational Effort In Dominant World Juniors Win Over Norway",
+       "link": "https://thehockeynews.com/news/latest-news/canadas-william-lacelle-delivers-inspirational-effort-in-dominant-world-juniors-win-over-norway",
+       "summary": "EDMONTON — Team Canada goaltender William Lacelle wrote another inspirational chapter in his hockey journey at Rogers Place on Tuesday.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/40418e74-d5b6-4f81-a3ea-22327bc9828d.webp",
+       "time": "2026-12-30T04:59:15+00:00",
+       "id": "h75",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "What Can The Maple Leafs Expect From Interim Head Coach Gerard Gallant?",
+       "link": "https://thehockeynews.com/news/latest-news/what-can-the-maple-leafs-expect-from-interim-head-coach-gerard-gallant",
+       "summary": "Returning to an NHL bench for the first time since 2023, Gerard Gallant is stepping back into coaching as Jim Hiller's replacement, making this the perfect opportunity to revisit some trends from his four previous head-coaching stints.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/7e35c981-3c94-49a0-b862-e3227ff91c2f.jpeg",
+       "time": "2026-12-29T22:21:12+00:00",
+       "id": "h76",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Do The Edmonton Oilers Need To Add Size As Mike Babcock Suggests?: The Hockey News Wraparound",
+       "link": "https://thehockeynews.com/news/latest-news/do-the-edmonton-oilers-need-to-add-size-as-mike-babcock-suggests-the-hockey-news-wraparound",
+       "summary": "Chris Sinclair joins Emma Lingan and Michael Augello to share some New Year's resolutions for some PWHL teams before Jim Parsons jumps on to discuss the world juniors, Mike Babcock's comments on the Edmonton Oilers' roster, and more.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/94f0e808-3954-4309-aa96-6bda55ed9c50.jpeg",
+       "time": "2026-12-29T21:59:39+00:00",
+       "id": "h77",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "NHL Hart Trophy Rankings: Macklin Celebrini Continues To Dominate For Sharks",
+       "link": "https://thehockeynews.com/news/latest-news/nhl-hart-trophy-rankings-macklin-celebrini-continues-to-dominate-for-sharks",
+       "summary": "As the calendar year comes to a close, which NHL players are poised to contend for the Hart Trophy?",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/f7d8e421-5f14-48e1-b96c-ee3623691e78.jpeg",
+       "time": "2026-12-29T20:38:51+00:00",
+       "id": "h78",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "'A Really Scary Few Days': Bruins' Swayman Shares Details Of Cardiac Scare",
+       "link": "https://thehockeynews.com/news/latest-news/a-really-scary-few-days-bruins-swayman-shares-details-of-cardiac-scare",
+       "summary": "The 28-year-old goaltender experienced a cardiac scare on towards the end of the Bruins' morning skate on Dec. 26.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/673f430c-b4ce-48a0-b506-fe522e07383b.jpeg",
+       "time": "2026-12-29T18:33:41+00:00",
+       "id": "h79",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "World Juniors 2027: DuPont, Neuenschwander Among Early NHL Draft-Eligible Standouts",
+       "link": "https://thehockeynews.com/news/latest-news/world-juniors-2027-dupont-neuenschwander-among-early-nhl-draft-eligible-standouts",
+       "summary": "Tony Ferrari takes a look at which NHL draft-eligible players for 2027 have stood out the most through the early stages of the World Junior Championship.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/94f290f2-c174-4e69-be5b-deca0c2f90a6.webp",
+       "time": "2026-12-29T17:01:13+00:00",
+       "id": "h80",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "Revisiting And Reflecting On Our 2026 NHL Predictions",
+       "link": "https://thehockeynews.com/news/latest-news/revisiting-and-reflecting-on-our-2026-nhl-predictions",
+       "summary": "At this time last season, we made some bold predictions. How did we do? Find out here as we revisit last year's predictions with just a few days until the new year.",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/b8ac1935-8c32-48e5-a118-ebdd486288fe.jpeg",
+       "time": "2026-12-29T16:19:49+00:00",
+       "id": "h81",
+       "desk": "sport",
+       "source": "The Hockey News"
+      },
+      {
+       "title": "NHL Rumor Roundup: Where Could Nikita Kucherov Land? Will The Blue Jackets Shop Dmitri Voronkov?",
+       "link": "https://thehockeynews.com/news/latest-news/nhl-rumor-roundup-where-could-nikita-kucherov-land-will-the-blue-jackets-shop-dmitri-voronkov",
+       "summary": "The Tampa Bay Lightning's recent slide in the standings has some pundits wondering if they'll reconsider their refusal to move Nikita Kucherov before the trade deadline. Meanwhile, Columbus Blue Jackets winger Dmitri Voronkov has…",
+       "image": "https://deweb-519a7.b-cdn.net/post-images/85676082-b082-4889-9509-9312a402e91c.jpeg",
+       "time": "2026-12-29T15:51:01+00:00",
+       "id": "h82",
+       "desk": "sport",
+       "source": "The Hockey News"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ai": {
+  "briefing": [],
+  "upcoming": []
+ }
+}
